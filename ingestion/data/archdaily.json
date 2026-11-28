@@ -43073,5 +43073,56 @@
     "material": [],
     "published_at": "2026-11-27T17:00:00.000Z",
     "ingested_at": "2026-11-28T09:59:54.666Z"
+  },
+  {
+    "id": "0db66436-cd1d-419e-a4f5-7190c1bc2b93",
+    "title": "Kiosk Tegelbacken",
+    "creator": "DinellJohansson",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson",
+    "image_url": "https://images.adsttc.com/media/images/6ae3/630d/3a16/4b00/01b5/dfeb/newsletter/10.jpg?1793286946",
+    "typology": [
+      "Small Scale"
+    ],
+    "material": [],
+    "published_at": "2026-11-28T10:00:00.000Z",
+    "ingested_at": "2026-11-28T18:09:45.318Z"
+  },
+  {
+    "id": "9b30b7e7-a263-413c-9a5b-702873f2dd18",
+    "title": "Nuuk Airport",
+    "creator": "ZESO Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1187745/nuuk-airport-zeso-architects",
+    "image_url": "https://images.adsttc.com/media/images/6ae3/2e44/3271/8400/01d0/fba0/newsletter/AD_Nuuk_1.jpg?1793273441",
+    "typology": [
+      "Airport"
+    ],
+    "material": [],
+    "published_at": "2026-11-28T06:00:00.000Z",
+    "ingested_at": "2026-11-28T18:09:45.319Z"
+  },
+  {
+    "id": "33e559c8-afb5-4fb5-b284-b0a772d2c5e7",
+    "title": "Shenzhen UDC Multifunctional Space",
+    "creator": "of gaaarden design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189267/shenzhen-udc-multifunctional-space-of-gaaarden-design",
+    "image_url": "https://images.adsttc.com/media/images/6b07/ceab/62b6/4801/886c/41f7/newsletter/shenzhen-udc-multifunctional-space-of-gaaarden-design_24.jpg?1795673787",
+    "typology": [
+      "Interior Design"
+    ],
+    "material": [],
+    "published_at": "2026-11-28T02:00:00.000Z",
+    "ingested_at": "2026-11-28T18:09:45.319Z"
   }
 ]
