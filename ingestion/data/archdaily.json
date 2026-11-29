@@ -43209,5 +43209,39 @@
     "material": [],
     "published_at": "2026-11-29T06:00:00.000Z",
     "ingested_at": "2026-11-29T17:32:06.638Z"
+  },
+  {
+    "id": "f0042fd9-9f25-4d71-a575-3e5bded347ee",
+    "title": "Halabja Commercial Building",
+    "creator": "Zêd Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189366/halabja-commercial-building-zed-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b09/b3b3/3a16/4b00/0109/32cd/newsletter/01.jpg?1795797973",
+    "typology": [
+      "Commercial Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-11-29T17:00:00.000Z",
+    "ingested_at": "2026-11-29T23:51:20.249Z"
+  },
+  {
+    "id": "b720397a-e1f9-4429-a3bd-6e47d2baef2d",
+    "title": "Be Advisor Headquarters",
+    "creator": "depaolidefranceschibaldan architetti",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1010607/be-advisor-headquarters-depaolidefranceschibaldan-architetti",
+    "image_url": "https://images.adsttc.com/media/images/656d/cdaf/e346/e801/7c80/9785/newsletter/be-advisor-headquarters-depaolidefranceschibaldan-architetti_15.jpg?1701694931",
+    "typology": [
+      "Office buildings"
+    ],
+    "material": [],
+    "published_at": "2026-11-29T15:00:00.000Z",
+    "ingested_at": "2026-11-29T23:51:20.250Z"
   }
 ]
