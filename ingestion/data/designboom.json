@@ -15450,5 +15450,26 @@
     "material": [],
     "published_at": "2026-11-27T17:15:48.000Z",
     "ingested_at": "2026-11-28T01:21:29.863Z"
+  },
+  {
+    "id": "440c5ed0-1b86-4af1-bdb5-eb9855a38199",
+    "title": "cattelan in a locomotive factory: how former factories have been transformed by culture",
+    "creator": "annalise kamegawa",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/cattelan-in-a-locomotive-factory-how-former-factories-have-been-transformed-by-culture/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/factories-turned-museums-designboom-700-500x400-22b08q85r847.jpg",
+    "typology": [
+      "architecture",
+      "adaptive architecture",
+      "architecture in shanghai",
+      "HangarBicocca",
+      "STATES OF MOTION"
+    ],
+    "material": [],
+    "published_at": "2026-11-29T15:15:16.000Z",
+    "ingested_at": "2026-11-29T17:32:07.807Z"
   }
 ]

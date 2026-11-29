@@ -2075,5 +2075,28 @@
     "material": [],
     "published_at": "2026-11-25T11:30:00.000Z",
     "ingested_at": "2026-11-25T12:23:05.952Z"
+  },
+  {
+    "id": "5a33c512-1bf2-4f62-a0d2-4b612b1c4542",
+    "title": "Recycled plastic shingles cover Dutch swimming centre",
+    "creator": "Slangen+Koenis Architects",
+    "location": "Plastic",
+    "country": "Netherlands",
+    "year": null,
+    "source": "dezeen",
+    "source_url": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2026/11/tongelreep-slangen-koenis-architects-swimming-pool-architecture-netherlands-burg_dezeen_2364_sq-1024x1024.jpg",
+    "typology": [
+      "Architecture",
+      "Shingles",
+      "Renovations",
+      "Swimming pools",
+      "Wooden architecture",
+      "Recycled plastic",
+      "Pretty Plastic"
+    ],
+    "material": [],
+    "published_at": "2026-11-29T11:00:00.000Z",
+    "ingested_at": "2026-11-29T17:32:06.944Z"
   }
 ]

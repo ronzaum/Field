@@ -43175,5 +43175,39 @@
     "material": [],
     "published_at": "2026-11-28T21:00:00.000Z",
     "ingested_at": "2026-11-29T08:28:33.210Z"
+  },
+  {
+    "id": "1b54fdf4-c135-433f-b13a-b6d7a400bd6d",
+    "title": "Mühle Flagship Store",
+    "creator": "Atelier ST",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188649/muhle-flagship-store-atelier-st",
+    "image_url": "https://images.adsttc.com/media/images/6af7/eef6/eabd/2a00/0192/f291/newsletter/AtelierST_Muehle_Store_Berlin_Clemens_Poloczek-10.jpg?1794633510",
+    "typology": [
+      "Retail Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-11-29T10:00:00.000Z",
+    "ingested_at": "2026-11-29T17:32:06.638Z"
+  },
+  {
+    "id": "2656ccb3-060c-4da7-92d8-3db838acfc74",
+    "title": "Electric Studio by Sony Music",
+    "creator": "Ewa Latoszek Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188041/electric-studio-by-sony-music-ewa-latoszek-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6aea/32f6/1f37/4900/010d/0b0d/newsletter/ES_15.jpg?1793733441",
+    "typology": [
+      "Interior Design"
+    ],
+    "material": [],
+    "published_at": "2026-11-29T06:00:00.000Z",
+    "ingested_at": "2026-11-29T17:32:06.638Z"
   }
 ]
