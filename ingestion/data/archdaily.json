@@ -43158,5 +43158,22 @@
     "material": [],
     "published_at": "2026-11-28T15:00:00.000Z",
     "ingested_at": "2026-11-29T00:18:30.985Z"
+  },
+  {
+    "id": "bee42366-ac98-4233-bf33-5c85bf18c1e7",
+    "title": "Private Villa Ten KUMANO",
+    "creator": "Horibe Associates",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+    "image_url": "https://images.adsttc.com/media/images/6b04/89e5/dd54/ea01/8880/ef4f/newsletter/private-villa-ten-kumano-horibe-associates_1.jpg?1795459574",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-11-28T21:00:00.000Z",
+    "ingested_at": "2026-11-29T08:28:33.210Z"
   }
 ]
