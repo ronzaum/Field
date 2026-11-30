@@ -43260,5 +43260,158 @@
     "material": [],
     "published_at": "2026-11-30T00:00:00.000Z",
     "ingested_at": "2026-11-30T07:23:28.994Z"
+  },
+  {
+    "id": "ce0a4d3f-20b5-4f8d-9c87-2b683644ef21",
+    "title": "Ciprés de Agua House",
+    "creator": "Joaquín Soffia Vega Arquitectura / Joaquín Soffia Vega Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189469/cipres-de-agua-house-joaquin-soffia-vega-arquitectura-joaquin-soffia-vega-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/a7cf/098c/a801/8ad3/49c9/newsletter/casa-cipres-de-agua-joaquin-soffia-vega-arquitectura_12.jpg?1796057073",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T15:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.038Z"
+  },
+  {
+    "id": "c6530859-04ca-4c66-ba69-9171ed8de1a2",
+    "title": "Occupational Centre for Disabled People CACI 5.3.8",
+    "creator": "Salto Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189434/occupational-centre-for-disabled-people-caci-8-salto-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/7a97/3a16/4b00/0109/3747/newsletter/CACI_Alexander_Bogorodskiy-30.jpg?1796045604",
+    "typology": [
+      "rehabilitation center"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T13:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.038Z"
+  },
+  {
+    "id": "0e4fae0f-1d60-4e50-864c-50e405eb6b81",
+    "title": "Twin House",
+    "creator": "Leckie Studio Architecture + Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188948/twin-house-leckie-studio-architecture-plus-design",
+    "image_url": "https://images.adsttc.com/media/images/6aff/086e/eabd/2a00/0193/252b/newsletter/12-LeckieStudio_OHN_1786-Pano.jpg?1795098876",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T12:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.039Z"
+  },
+  {
+    "id": "de10fc4c-322f-42ed-8a91-415dfe519d7e",
+    "title": "Zvonica House",
+    "creator": "gmb.",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/991514/zvonica-house-gmb",
+    "image_url": "https://images.adsttc.com/media/images/6361/4f7d/bd13/2540/d067/f946/newsletter/zvonica-house-gmb_2.jpg?1667321778",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T11:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.039Z"
+  },
+  {
+    "id": "549e5e89-1c54-4f59-be8e-37429e24e581",
+    "title": "Stålberg House",
+    "creator": "Claesson Koivisto Rune  Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188645/stalberg-house-claesson-koivisto-rune-architects",
+    "image_url": "https://images.adsttc.com/media/images/6af7/d051/eabd/2a00/0192/f218/newsletter/1_Featured_Image_Sta_lberg_house_Photo_A_ke_E-son_Lindman.jpg?1794625699",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T10:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.039Z"
+  },
+  {
+    "id": "fab7d946-d9b1-481a-8c0a-cb28bb55f2a8",
+    "title": "KiN - KJL Innovation Campus",
+    "creator": "DesireSynthesis",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189362/kin-kjl-innovation-campus-desiresynthesis",
+    "image_url": "https://images.adsttc.com/media/images/6b09/aeab/3a16/4b00/0109/329b/newsletter/DJI_20260726084145_0424_D.jpg?1795797762",
+    "typology": [
+      "Mixed Use Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T07:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.039Z"
+  },
+  {
+    "id": "13c509e4-b068-4e25-8338-029a885cea7e",
+    "title": "Kanal - Centre Pompidou",
+    "creator": "Atelier Kanal",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189390/kanal-centre-pompidou-atelier-kanal",
+    "image_url": "https://images.adsttc.com/media/images/6b0c/ddaf/098c/a801/8ad3/45e7/newsletter/kanal-atelier-kanal_7.jpg?1796005350",
+    "typology": [
+      "Cultural Center"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T06:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.039Z"
+  },
+  {
+    "id": "9fbc1ead-2bdb-4a4c-9280-189fc04ba9b5",
+    "title": "Haebangchon's Red Alleys Neighborhood Commercial Building",
+    "creator": "TEXOD Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189340/haebangchons-red-alleys-neighborhood-commercial-building-texod-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b09/9566/3a16/4b00/0109/3141/newsletter/1_main_image.jpg?1795790201",
+    "typology": [
+      "Commercial Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T02:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.040Z"
+  },
+  {
+    "id": "ae066415-8e9a-43f8-9e46-1c9ef5d11340",
+    "title": "BROWN BRICK  HOUSE",
+    "creator": "SDeG",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189358/brown-brick-house-sdeg",
+    "image_url": "https://images.adsttc.com/media/images/6b09/aa32/3a16/4b00/0109/3251/newsletter/RN-08.jpg?1795795544",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-11-29T21:00:00.000Z",
+    "ingested_at": "2026-11-30T21:00:14.040Z"
   }
 ]

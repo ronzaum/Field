@@ -15471,5 +15471,52 @@
     "material": [],
     "published_at": "2026-11-29T15:15:16.000Z",
     "ingested_at": "2026-11-29T17:32:07.807Z"
+  },
+  {
+    "id": "d2f39259-7a89-494b-a6dd-29a23be97a3c",
+    "title": "petrol-blue boxes and champagne metal spiral stair reorganize prague duplex",
+    "creator": "esté architekti",
+    "location": "Břevnov",
+    "country": "Czech Republic",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/petrol-blue-boxes-champagne-metal-spiral-stair-prague-brevnov-duplex-este-architekti/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/este-architekti-apartment-prague-brevnov-petrol-blue-boxes-champagne-spiral-stair-designboom-700-500x400-22b08q85r820.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in the czech republic",
+      "renovation and restoration architecture and design",
+      "residential architecture and interiors"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T19:10:07.000Z",
+    "ingested_at": "2026-11-30T21:00:16.745Z"
+  },
+  {
+    "id": "df9e1d16-ea3c-4c1a-b401-9341f1402447",
+    "title": "studio Mc+G uncovers the forgotten architecture of miami beach’s iconic delano hotel",
+    "creator": "Studio Mc+G with Elastic Architects",
+    "location": "1685 Collins Ave",
+    "country": "FL",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/studio-mcg-uncovers-the-forgotten-architecture-of-miami-beachs-iconic-delano-hotel/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/delano-miami-restoration-miami-studio-mcg-architects-designboom-700-500x400-22b08q85r028.jpg",
+    "typology": [
+      "architecture",
+      "highlights",
+      "interiors",
+      "interviews",
+      "architecture in miami",
+      "architecture in the US",
+      "architecture interviews",
+      "designer boutique hotels",
+      "hotel architecture and design",
+      "renovation and restoration architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-11-30T14:07:18.000Z",
+    "ingested_at": "2026-11-30T21:00:16.754Z"
   }
 ]
