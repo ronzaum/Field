@@ -15541,5 +15541,72 @@
     "material": [],
     "published_at": "2026-12-01T02:45:05.000Z",
     "ingested_at": "2026-12-01T09:52:42.127Z"
+  },
+  {
+    "id": "80457028-7586-4f30-9c08-f18014cc6d6d",
+    "title": "glass roof tiles draw daylight into tato architects’ tiny machiya renovation in kyoto",
+    "creator": "COCA-Z (Tatsuya Kokaji)",
+    "location": "Kyoto",
+    "country": "Japan",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/glass-roof-tiles-daylight-tato-architects-yo-shimada-tiny-machiya-renovation-kyoto-house-sanjo/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/kyoto-tato-architects-yo-shimada-house-sanjo-machiya-designboom-700-500x400-22b08q85r222.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in japan",
+      "renovation and restoration architecture and design",
+      "residential architecture and interiors",
+      "spaces under 50 sqm",
+      "tato architects / yo shimada",
+      "wood and timber architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T02:45:59.000Z",
+    "ingested_at": "2026-12-02T07:43:34.211Z"
+  },
+  {
+    "id": "2c68315a-473c-4da7-b4dc-25720e80f80b",
+    "title": "how marek reichman brings right to slowness to aston martin in architecture",
+    "creator": "tim spears",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/marek-reichman-aston-martin-architecture/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/marek-reichman-aston-martin-architecture-designboom700-500x400-22b08q85r282.jpg",
+    "typology": [
+      "architecture",
+      "interviews",
+      "architecture interviews",
+      "aston martin",
+      "STATES OF MOTION"
+    ],
+    "material": [],
+    "published_at": "2026-12-01T21:35:59.000Z",
+    "ingested_at": "2026-12-02T07:43:34.223Z"
+  },
+  {
+    "id": "45c82564-e810-4e39-a758-ffde995cbcfc",
+    "title": "thibault drutel on staying still in a place built for movement",
+    "creator": "Thibault Drutel",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/thibault-drutel-place-movement-photography-symmetric-subway-guest-essay/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/thibault-drutel-place-movement-photography-guest-essay-designboom-700-500x400-22b08q85r081.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "architectural photography",
+      "guest essays",
+      "STATES OF MOTION",
+      "subway architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-01T11:15:26.000Z",
+    "ingested_at": "2026-12-02T07:43:34.231Z"
   }
 ]
