@@ -15608,5 +15608,89 @@
     "material": [],
     "published_at": "2026-12-01T11:15:26.000Z",
     "ingested_at": "2026-12-02T07:43:34.231Z"
+  },
+  {
+    "id": "c439423d-a8ee-4065-8c7d-615c03d11ddd",
+    "title": "PLP Architecture’s maritime-inspired facade shapes NYK’s new tokyo headquarters",
+    "creator": "PLP architecture",
+    "location": "2-3-2 Marunouchi",
+    "country": "Japan",
+    "year": 2033,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/plp-architecture-nyk-tokyo-headquarters-designboom-700-1-500x400-22b08q85r506.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in tokyo",
+      "PLP architecture",
+      "where people work"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T19:10:39.000Z",
+    "ingested_at": "2026-12-03T10:01:16.096Z"
+  },
+  {
+    "id": "337c7d75-ba5b-4433-9696-c958e6613350",
+    "title": "who gets to move freely through the city?",
+    "creator": "thomai tsimpou",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/freely-city-urban-mobility-right/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/11/freely-city-urban-mobility-right-designboom-700-500x400-22b08q85r172.jpg",
+    "typology": [
+      "architecture",
+      "masterplans and urban revitalization",
+      "STATES OF MOTION"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T15:50:31.000Z",
+    "ingested_at": "2026-12-03T10:01:16.109Z"
+  },
+  {
+    "id": "e18df8a5-5402-460d-9d8f-12c3c3a727df",
+    "title": "electric blue punctuates ale estudio’s madrid apartment with two equal bedrooms",
+    "creator": "Iñaki Laguardia",
+    "location": "Madrid",
+    "country": "Spain",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/ale-estudio-casa-ricardos-madrid-apartment-twin-bedrooms/",
+    "image_url": "https://www.designboom.com/wp-content/dbsub/467890/2026-11-11/casa-ricardos-700-6af445e83b1a8-500x400-22b08q85r352.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "architecture in spain",
+      "renovation and restoration architecture and design",
+      "residential architecture and interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T14:56:39.000Z",
+    "ingested_at": "2026-12-03T10:01:16.119Z"
+  },
+  {
+    "id": "2378d432-2415-477b-95a9-ead82fde3de8",
+    "title": "herzog & de meuron’s memphis art museum opens on the mississippi riverfront",
+    "creator": "Herzog & de Meuron",
+    "location": "Downtown Memphis",
+    "country": "USA",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-700-500x400-22b08q85r668.jpg",
+    "typology": [
+      "architecture",
+      "highlights",
+      "architecture in the US",
+      "herzog and de meuron",
+      "iwan baan",
+      "museums and galleries",
+      "OLIN"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T09:01:40.000Z",
+    "ingested_at": "2026-12-03T10:01:16.134Z"
   }
 ]

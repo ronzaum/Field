@@ -43719,5 +43719,209 @@
     "material": [],
     "published_at": "2026-11-30T15:00:00.000Z",
     "ingested_at": "2026-12-02T07:43:33.486Z"
+  },
+  {
+    "id": "49543bfb-a282-4a69-a153-b30775468ba1",
+    "title": "House in Tatsuno",
+    "creator": "Akio Isshiki Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189542/house-in-tatsuno-akio-isshiki-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/e4e5/3a16/4b00/0109/3e77/newsletter/Hon_Tatsuno_Isshiki_0034.jpg?1796138480",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T03:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.210Z"
+  },
+  {
+    "id": "f81f7ed0-dd2f-4aa3-950c-484abd7d78b5",
+    "title": "House of Stepped Gardens",
+    "creator": "Spaces Architects@ka",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189545/house-of-stepped-gardens-spaces-architects-at-ka",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/e8d7/3a16/4b00/0109/3ecf/newsletter/46._Aerial_View_of_Front_Elevation.jpg?1796139394",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T02:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.210Z"
+  },
+  {
+    "id": "c60880f3-8f2e-4200-a250-5396f5289205",
+    "title": "Ningbo One Central Mixed-Use Complex",
+    "creator": "P&T Group",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189497/ningbo-one-central-mixed-use-complex-p-and-t-group",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/6faf/098c/a801/8ad3/4c68/newsletter/ningbo-one-central-tower-p-and-t-group_16.jpg?1796108225",
+    "typology": [
+      "Retail"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T00:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.211Z"
+  },
+  {
+    "id": "b1d40c9a-7c2f-4e17-aa98-146b751a1464",
+    "title": "MRCA Patio Apartment",
+    "creator": "Rodrigo Nuñez Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189489/mrca-patio-apartment-rodrigo-nunez-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/e49c/3a16/4b00/0109/3b93/newsletter/03.jpg?1796072636",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T19:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.211Z"
+  },
+  {
+    "id": "a9db7fce-8361-459d-b075-3a705de4a34a",
+    "title": "Bowi Concept Hotel",
+    "creator": "L-ARA Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189455/bowi-concept-hotel-l-ara-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/9d7f/3a16/4b00/0109/382e/newsletter/FA07_-_BOWI_-_ANDRE_CORONHA.jpg?1796055298",
+    "typology": [
+      "Hotels"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T17:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.211Z"
+  },
+  {
+    "id": "4ae665d2-29b7-47a8-81da-887dae5f370b",
+    "title": "Mareas Homes",
+    "creator": "K10 Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189660/mareas-homes-k10-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b10/4d1f/c1e6/c900/01d6/3dae/newsletter/Mareas_1-K10-Aicon-Hacienda_Pinilla_AlvaroFonseca_DepthLens-22.jpg?1796230588",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T15:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.211Z"
+  },
+  {
+    "id": "f7a67e23-cec8-432d-b4a9-9a3f407192d6",
+    "title": "Estoril 3 House",
+    "creator": "Fragmentos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189460/estoril-3-house-fragmentos",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/a66a/3a16/4b00/0109/3858/newsletter/2026_Fragmentos_Estoril_3_F_bio_Cunha_13.jpg?1796056719",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T13:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.212Z"
+  },
+  {
+    "id": "c00e65b2-f752-43ad-aa6a-433c907b62c3",
+    "title": "Bethesda Residence",
+    "creator": "Desai Chia Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189642/bethesda-residence-desai-chia-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b10/2af6/c1e6/c900/01d6/3bad/newsletter/26.008.004AA_JB_CROP.jpg?1796221736",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T12:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.212Z"
+  },
+  {
+    "id": "190d18ff-1d1a-4ffc-b09b-890ada3e7624",
+    "title": "Fraganter Youth Hut",
+    "creator": "Imgang Architekten",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1013370/fraganter-youth-hut-imgang-architekten",
+    "image_url": "https://images.adsttc.com/media/images/65cd/2bae/b451/ce1c/094e/bddc/newsletter/fraganter-youth-hut-imgang-architekten_11.jpg?1707944902",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T11:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.212Z"
+  },
+  {
+    "id": "395ce985-a393-4068-af5f-30928f8b8fe3",
+    "title": "Bessenhof",
+    "creator": "VLOT architecten",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1187921/bessenhof-vlot-architecten",
+    "image_url": "https://images.adsttc.com/media/images/6ae6/21fa/bfbd/4c00/01ee/5e36/newsletter/3.260825_Leiden_VLOT_Anna-Odulinska-6.jpg?1793466893",
+    "typology": [
+      "Housing"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T10:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.213Z"
+  },
+  {
+    "id": "72075bb1-75aa-4ca2-ade5-539b3e774990",
+    "title": "Théâtre Royal de Rabat",
+    "creator": "ZHA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189424/theatre-royal-de-rabat-zha",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/8013/098c/a807/96ee/e124/newsletter/theatre-royal-de-rabat-zha_12.jpg?1796047074",
+    "typology": [
+      "performing arts center"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T07:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.213Z"
+  },
+  {
+    "id": "e9b98688-2e97-4c71-8a7a-211befee7973",
+    "title": "House Laaben",
+    "creator": "Baukooperative",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189057/house-laaben-baukooperative",
+    "image_url": "https://images.adsttc.com/media/images/6b04/35ff/94d7/ea00/019d/0138/newsletter/01_House-Laaben_Baukooperative_David-Schreyer_138.jpg?1795438111",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-02T06:00:00.000Z",
+    "ingested_at": "2026-12-03T10:01:15.213Z"
   }
 ]
