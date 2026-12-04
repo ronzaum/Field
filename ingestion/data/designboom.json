@@ -15753,5 +15753,46 @@
     "material": [],
     "published_at": "2026-12-03T07:15:29.000Z",
     "ingested_at": "2026-12-04T07:18:48.284Z"
+  },
+  {
+    "id": "9ef7f725-472c-4a57-a5c8-1fcaaea2e737",
+    "title": "bjarke ingels group wins competition to design new sant’anselmo church in rome",
+    "creator": "thomai tsimpou",
+    "location": "Cecchignola",
+    "country": "Italy",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/bjarke-ingels-group-big-competition-new-santanselmo-church-rome-b15a-architettura-designboom-700-500x400-22b08q85r116.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "architecture in italy",
+      "bjarke ingels group / BIG",
+      "church architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T13:51:54.000Z",
+    "ingested_at": "2026-12-04T16:45:01.145Z"
+  },
+  {
+    "id": "583b4cd4-c03d-4d70-9809-2860d64dfd5e",
+    "title": "OMA designs yeonhoji media art gallery around former reservoir in south korea",
+    "creator": "OMA / AMO",
+    "location": "Daegu",
+    "country": "South Korea",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn-designboom-700-500x400-22b08q85r306.jpg",
+    "typology": [
+      "architecture",
+      "architecture in korea",
+      "museums and galleries",
+      "OMA / rem koolhaas"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T10:40:17.000Z",
+    "ingested_at": "2026-12-04T16:45:01.148Z"
   }
 ]

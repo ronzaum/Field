@@ -44093,5 +44093,107 @@
     "material": [],
     "published_at": "2026-12-03T04:00:00.000Z",
     "ingested_at": "2026-12-04T07:18:47.102Z"
+  },
+  {
+    "id": "e703acce-2491-4afa-9945-3bde1a36aada",
+    "title": "Torrey View Buildings",
+    "creator": "Flad Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1019440/torrey-view-buildings-flad-architects",
+    "image_url": "https://images.adsttc.com/media/images/66a7/970b/c91a/f900/016e/2e4d/newsletter/8_Torrey_View_Photos_by_Jason_ORear_indesign.jpg?1722259294",
+    "typology": [
+      "Commercial Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T11:00:00.000Z",
+    "ingested_at": "2026-12-04T16:44:59.980Z"
+  },
+  {
+    "id": "e1448294-de77-498b-845b-14f1c7b4bed8",
+    "title": "Memel City",
+    "creator": "arches",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189714/memel-city-arches",
+    "image_url": "https://images.adsttc.com/media/images/6b11/913a/1c13/4b00/01b8/7743/newsletter/4.jpg?1796313477",
+    "typology": [
+      "Housing"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T10:00:00.000Z",
+    "ingested_at": "2026-12-04T16:44:59.980Z"
+  },
+  {
+    "id": "7eaee719-b877-4293-ae73-d08ab1a747ff",
+    "title": "Al Fahidi Fort Museum",
+    "creator": "TheLoveTriangle + ATELIER BRÜCKNER",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189655/al-fahidi-fort-museum-thelovetriangle-plus-atelier-bruckner",
+    "image_url": "https://images.adsttc.com/media/images/6b10/3fb5/85f0/4701/8a3d/c35c/newsletter/al-fahidi-fort-museum-thelovetriangle_1.jpg?1796227028",
+    "typology": [
+      "Museums & Exhibit"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T07:00:00.000Z",
+    "ingested_at": "2026-12-04T16:44:59.981Z"
+  },
+  {
+    "id": "5e3e351e-7a47-4545-b96f-dfdb058869e6",
+    "title": "House in Process",
+    "creator": "SOMAA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189204/house-in-process-somaa",
+    "image_url": "https://images.adsttc.com/media/images/6b06/9dde/94d7/ea00/019d/0b52/newsletter/ZB785-40.jpg?1795595782",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T06:00:00.000Z",
+    "ingested_at": "2026-12-04T16:44:59.981Z"
+  },
+  {
+    "id": "0d5384cb-03a9-40b4-9688-839734e1c706",
+    "title": "Onchae House",
+    "creator": "Patio Livity",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189535/onchae-house-patio-livity",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/e14f/3a16/4b00/0109/3db1/newsletter/1.jpg?1796137351",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T03:00:00.000Z",
+    "ingested_at": "2026-12-04T16:44:59.982Z"
+  },
+  {
+    "id": "17acb10f-3926-46f3-8456-c113fc1438f1",
+    "title": "Bogsha Offices",
+    "creator": "AO Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189540/bogsha-offices-ao-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/e368/3a16/4b00/0109/3e41/newsletter/BOGSHA-1.jpg?1796137931",
+    "typology": [
+      "Offices"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T02:00:00.000Z",
+    "ingested_at": "2026-12-04T16:44:59.982Z"
   }
 ]
