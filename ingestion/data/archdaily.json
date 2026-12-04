@@ -43923,5 +43923,175 @@
     "material": [],
     "published_at": "2026-12-02T06:00:00.000Z",
     "ingested_at": "2026-12-03T10:01:15.213Z"
+  },
+  {
+    "id": "f004160d-6fab-4c00-bbc6-9b7a6dc5a1dc",
+    "title": "GLP A16 Integrated Service Center",
+    "creator": "JJP Architects & Planners",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189595/glp-a16-integrated-service-center-jjp-architects-and-planners",
+    "image_url": "https://images.adsttc.com/media/images/6b0f/bce5/c1e6/c900/01d6/388f/newsletter/East_Elevation-2.jpg?1796193826",
+    "typology": [
+      "Offices"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T00:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.101Z"
+  },
+  {
+    "id": "96f55e40-5b58-472d-b32e-6fef5e178e52",
+    "title": "Skyline House",
+    "creator": "Luciano Kruk",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189751/skyline-house-luciano-kruk",
+    "image_url": "https://images.adsttc.com/media/images/6b11/e781/1c13/4b00/01b8/7941/newsletter/CE_019.jpg?1796335607",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T19:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.101Z"
+  },
+  {
+    "id": "f3fd67af-b289-452b-8c23-98749942384f",
+    "title": "São Roque House",
+    "creator": "Tiago Wright van Deursen Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189563/sao-roque-house-tiago-wright-van-deursen-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/fb5a/c1e6/c900/01d6/35c8/newsletter/CASA_SAO_ROQUE_TIAGO_WRIGHT_NOVEMBRO_2026_PEDRO_NAPOLITANO_PRATA_102.jpg?1796144002",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T17:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.101Z"
+  },
+  {
+    "id": "d1552e32-1c16-4b8a-8051-022cd7692cb5",
+    "title": "Climate under Construction Installation",
+    "creator": "Natura Futura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189728/climate-under-construction-installation-natura-futura",
+    "image_url": "https://images.adsttc.com/media/images/6b11/c444/1c72/c901/8964/4a90/newsletter/instalacion-clima-en-construccion-natura-futura_12.jpg?1796326499",
+    "typology": [
+      "Temporary installations"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T15:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.101Z"
+  },
+  {
+    "id": "5dc330fc-8afa-484a-a683-7aaee235d41f",
+    "title": "Cacos Apartment",
+    "creator": "Mana arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189479/cacos-apartment-mana-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/c55d/3a16/4b00/0109/39d8/newsletter/de552fb4-554e-4d07-81f3-52d8535b5314.jpg?1796064640",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T13:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.102Z"
+  },
+  {
+    "id": "21a971ac-2265-4efe-9209-3e8e569e24df",
+    "title": "New Office Building Carbonera",
+    "creator": "Carlana Mezzalira Pentimalli",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1026569/new-office-building-carbonera-carlana-mezzalira-pentimalli",
+    "image_url": "https://images.adsttc.com/media/images/67a3/f466/1e52/8158/f44a/4879/newsletter/new-office-building-carbonera-carlana-mezzalira-pentimalli_17.jpg?1738798198",
+    "typology": [
+      "Office buildings"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T11:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.102Z"
+  },
+  {
+    "id": "b4769f89-3978-41b6-9162-8b0128b8cf29",
+    "title": "The Long House + Grain Store",
+    "creator": "SOUP Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189271/the-long-house-plus-grain-store-soup-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b07/f344/6c38/4800/0147/426b/newsletter/036_DSF0286.jpg?1795683214",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T10:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.102Z"
+  },
+  {
+    "id": "bb31e838-b4d2-4685-a571-97d348d4624a",
+    "title": "&Matcha Three Yards - Tea House",
+    "creator": "MLA at Home",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189403/and-matcha-three-yards-tea-house-mla-at-home",
+    "image_url": "https://images.adsttc.com/media/images/6b0d/51fb/3a16/4b00/0109/34eb/newsletter/_MATCHA_THREE_YARDS-MLA-5.jpg?1796035094",
+    "typology": [
+      "Coffee Shop"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T07:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.102Z"
+  },
+  {
+    "id": "94ce1ab7-fd67-47fd-870b-62d0aaa45939",
+    "title": "House AROUND a Tree",
+    "creator": "PL.Architekci",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189518/house-around-a-tree-prchitekci",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/cc60/3a16/4b00/0109/3ce2/newsletter/Modern_minimalist_concrete_house_around_tree_plarchitekci___11_.jpg?1796132002",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T06:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.102Z"
+  },
+  {
+    "id": "6f2d0185-19d9-4ae7-b0b5-e0b864a22533",
+    "title": "AD Classics: The Lovell Beach House",
+    "creator": "Rudolph M. Schindler",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189029/ad-classics-the-lovell-beach-house-rudolph-m-schindler",
+    "image_url": "https://images.adsttc.com/media/images/6b05/e4f7/2bc2/8501/8901/2e83/newsletter/ad-classics-the-lovell-beach-house-rudolph-m-schindler_13.jpg?1795548439",
+    "typology": [
+      "Heritage"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T04:00:00.000Z",
+    "ingested_at": "2026-12-04T07:18:47.102Z"
   }
 ]

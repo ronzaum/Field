@@ -15692,5 +15692,66 @@
     "material": [],
     "published_at": "2026-12-02T09:01:40.000Z",
     "ingested_at": "2026-12-03T10:01:16.134Z"
+  },
+  {
+    "id": "2d02e887-9012-427d-8581-c357feda95b6",
+    "title": "folding new york reimagines manhattan’s central park as vertical public skyscraper",
+    "creator": "Atelier BXW – Xiaowei Bai",
+    "location": "Manhattan",
+    "country": "US",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/folding-new-york-manhattan-central-park-vertical-public-skyscraper-atelier-bxw/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/folding-new-york-central-park-vertical-public-skyscraper-manhattan-designboom-700-500x400-22b08q85r207.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in new york",
+      "skyscraper architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T07:15:16.000Z",
+    "ingested_at": "2026-12-04T07:18:48.276Z"
+  },
+  {
+    "id": "abed7bf4-d655-405c-95da-a01c849f3da0",
+    "title": "twin steeply pitched roofs anchor studio 1408’s near-zero energy U House in romanian forest",
+    "creator": "studio 1408",
+    "location": "Dumbrava Vlăsiei",
+    "country": "Romania",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/twin-steeply-pitched-roofs-anchor-studio-1408s-near-zero-energy-u-house-in-romanian-forest/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/romania-u-house-studio-1408-pitched-roofs-designboom-700-500x400-22b08q85r934.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "residential architecture and interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T19:10:20.000Z",
+    "ingested_at": "2026-12-04T07:18:48.280Z"
+  },
+  {
+    "id": "a679ba6d-aaa4-4063-b4fd-32dd70fca0e9",
+    "title": "charred wood sculpts timber undulating installation and sheltered civic seating in norway",
+    "creator": "POETIC",
+    "location": "Averøy",
+    "country": "Norway",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic-designboom-700-500x400-22b08q85r333.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in norway",
+      "interactive installation",
+      "sculpture",
+      "wood and timber architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-03T07:15:29.000Z",
+    "ingested_at": "2026-12-04T07:18:48.284Z"
   }
 ]
