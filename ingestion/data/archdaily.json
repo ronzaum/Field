@@ -44280,5 +44280,39 @@
     "material": [],
     "published_at": "2026-12-04T19:00:00.000Z",
     "ingested_at": "2026-12-05T06:58:32.432Z"
+  },
+  {
+    "id": "22dcb756-b960-44bb-9528-4426864b8524",
+    "title": "Villa Argentina",
+    "creator": "3LHD",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188644/villa-argentina-3lhd",
+    "image_url": "https://images.adsttc.com/media/images/6af7/cf6a/eabd/2a00/0192/f1e7/newsletter/18.jpg?1794625488",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T10:00:00.000Z",
+    "ingested_at": "2026-12-05T16:16:35.044Z"
+  },
+  {
+    "id": "2ab95c0f-528a-47b3-bced-18798b4a2d0c",
+    "title": "Community Cricket Pavilion",
+    "creator": "Andy Matthews Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1187740/community-cricket-pavilion-andy-matthews-studio",
+    "image_url": "https://images.adsttc.com/media/images/6ae3/273e/3271/8400/01d0/fb35/newsletter/SMCC_Dulwich_19___Jim_Stephenson.jpg?1793271657",
+    "typology": [
+      "Sports Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T06:00:00.000Z",
+    "ingested_at": "2026-12-05T16:16:35.045Z"
   }
 ]
