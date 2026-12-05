@@ -44246,5 +44246,39 @@
     "material": [],
     "published_at": "2026-12-04T13:00:00.000Z",
     "ingested_at": "2026-12-04T23:42:08.787Z"
+  },
+  {
+    "id": "88eab09b-cea3-4d74-916d-3452c6fca9d8",
+    "title": "KAI - Water Culture House",
+    "creator": "Kengo Kuma and Associates",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189767/kai-water-culture-house-kengo-kuma-and-associates",
+    "image_url": "https://images.adsttc.com/media/images/6b12/a901/1c72/c901/8964/4de1/newsletter/kai-water-culture-house-kengo-kuma-and-associates_6.jpg?1796385044",
+    "typology": [
+      "Cultural Center"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T00:00:00.000Z",
+    "ingested_at": "2026-12-05T06:58:32.432Z"
+  },
+  {
+    "id": "5ce02844-5310-4ad5-b815-174b56e3b031",
+    "title": "La Huella House",
+    "creator": "MARTORANA Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189810/la-huella-house-martorana-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/6b11/eda9/1c13/4b00/01b8/7a21/newsletter/Copia_de_07.jpg?1796337131",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-04T19:00:00.000Z",
+    "ingested_at": "2026-12-05T06:58:32.432Z"
   }
 ]
