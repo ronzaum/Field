@@ -44314,5 +44314,90 @@
     "material": [],
     "published_at": "2026-12-05T06:00:00.000Z",
     "ingested_at": "2026-12-05T16:16:35.045Z"
+  },
+  {
+    "id": "caac1697-6d21-4932-995b-5c0c1b51dce7",
+    "title": "House in Sanjo",
+    "creator": "Tato Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189357/house-in-sanjo-tato-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b09/a609/3a16/4b00/0109/323d/newsletter/18_House_in_Sanjo.jpg?1795794493",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T17:00:00.000Z",
+    "ingested_at": "2026-12-05T22:58:27.892Z"
+  },
+  {
+    "id": "a17e39f1-f812-4f92-bb75-e0ee3be4cb25",
+    "title": "House A",
+    "creator": "Uso estudio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189744/house-a-uso-estudio",
+    "image_url": "https://images.adsttc.com/media/images/6b11/c00e/1c13/4b00/01b8/78b3/newsletter/Panorama_4.jpg?1796325507",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T16:00:00.000Z",
+    "ingested_at": "2026-12-05T22:58:27.893Z"
+  },
+  {
+    "id": "42b8aa98-c91e-4e1f-b645-f4f1dbed6398",
+    "title": "Odiseo Gastronomic and Leisure Center",
+    "creator": "Clavel Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/960992/odiseo-gastronomic-and-leisure-center-clavel-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/608c/9348/f91c/816f/5300/0086/newsletter/02_Photo_by_David_Frutos_(BIS_images).jpg?1619825463",
+    "typology": [
+      "Lighting"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T15:00:00.000Z",
+    "ingested_at": "2026-12-05T22:58:27.893Z"
+  },
+  {
+    "id": "cce6d400-d8bd-416f-92f3-8730bbc4cc3a",
+    "title": "Studio 4",
+    "creator": "Gil Mello Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189585/studio-4-gil-mello-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b0f/0735/c1e6/c900/01d6/367c/newsletter/selecionadas__23_.jpg?1796147312",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T13:00:00.000Z",
+    "ingested_at": "2026-12-05T22:58:27.893Z"
+  },
+  {
+    "id": "f27b4308-cf57-4293-a78f-9224b0e9ffe6",
+    "title": "CL Residence",
+    "creator": "Jaime Arena",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188419/cl-residence-jaime-arena",
+    "image_url": "https://images.adsttc.com/media/images/6af3/3b32/eabd/2a00/0192/bffb/newsletter/L27_003.jpg?1794325323",
+    "typology": [
+      "House Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T11:00:00.000Z",
+    "ingested_at": "2026-12-05T22:58:27.893Z"
   }
 ]
