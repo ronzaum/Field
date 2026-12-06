@@ -44416,5 +44416,22 @@
     "material": [],
     "published_at": "2026-12-05T21:00:00.000Z",
     "ingested_at": "2026-12-06T03:50:58.318Z"
+  },
+  {
+    "id": "bc595b95-f450-4f5e-8e7f-23728c5cd1eb",
+    "title": "Tiny House R",
+    "creator": "KMD Architekten AG",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189055/tiny-house-r-kmd-architekten-ag",
+    "image_url": "https://images.adsttc.com/media/images/6b04/351c/94d7/ea00/019d/0103/newsletter/Fotograf_Stefan_K_ng__Mark_GmbH__2_.jpg?1795437931",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T06:00:00.000Z",
+    "ingested_at": "2026-12-06T13:04:30.917Z"
   }
 ]
