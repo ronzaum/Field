@@ -44399,5 +44399,22 @@
     "material": [],
     "published_at": "2026-12-05T11:00:00.000Z",
     "ingested_at": "2026-12-05T22:58:27.893Z"
+  },
+  {
+    "id": "077c2827-f66f-49bb-974a-4aa2d73769d0",
+    "title": "Community Pavilion",
+    "creator": "studio sādrśya",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189533/community-pavilion-studio-sadrsya",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/e017/3a16/4b00/0109/3d89/newsletter/8.jpg?1796137031",
+    "typology": [
+      "Cultural Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-05T21:00:00.000Z",
+    "ingested_at": "2026-12-06T03:50:58.318Z"
   }
 ]
