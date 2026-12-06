@@ -44433,5 +44433,73 @@
     "material": [],
     "published_at": "2026-12-06T06:00:00.000Z",
     "ingested_at": "2026-12-06T13:04:30.917Z"
+  },
+  {
+    "id": "9ae9ac7f-a30d-4009-8fe8-1f73c65e7320",
+    "title": "The House that Splits",
+    "creator": "Voluar Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1021676/the-house-that-splits-voluar-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/66f4/da99/2684/7b18/b6f9/25b0/newsletter/la-casa-que-se-bifurca-voluar-arquitectura_2.jpg?1727322903",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T15:00:00.000Z",
+    "ingested_at": "2026-12-06T21:41:06.762Z"
+  },
+  {
+    "id": "ebd52216-32be-448e-8f9f-b9b0b750ada9",
+    "title": "Rancho 106",
+    "creator": "Granatti Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189674/rancho-106-granatti-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b10/586b/c1e6/c900/01d6/3e2c/newsletter/IMG_1325-alta.jpg?1796233352",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T13:00:00.000Z",
+    "ingested_at": "2026-12-06T21:41:06.762Z"
+  },
+  {
+    "id": "292a659e-e78e-47e9-8daa-270b01790c5d",
+    "title": "Fysika — Within the Earth",
+    "creator": "Alexandre Pavlidis Architect",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1187774/fysika-within-the-earth-alexandre-pavlidis-architect",
+    "image_url": "https://images.adsttc.com/media/images/6ae3/67b9/3a16/4b00/01b5/e023/newsletter/6_SIMONE_BOSSI___2026-112.jpg?1793288187",
+    "typology": [
+      "House Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T11:00:00.000Z",
+    "ingested_at": "2026-12-06T21:41:06.762Z"
+  },
+  {
+    "id": "ccb2a0b9-fd7d-49d3-8350-e0f611f3a089",
+    "title": "Cabanon",
+    "creator": "bardo",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188201/cabanon-bardo",
+    "image_url": "https://images.adsttc.com/media/images/6aee/0012/1f37/4900/010d/1ec8/newsletter/Bardo-021.jpg?1793982537",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T10:00:00.000Z",
+    "ingested_at": "2026-12-06T21:41:06.762Z"
   }
 ]
