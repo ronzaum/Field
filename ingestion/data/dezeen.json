@@ -2098,5 +2098,25 @@
     "material": [],
     "published_at": "2026-11-29T11:00:00.000Z",
     "ingested_at": "2026-11-29T17:32:06.944Z"
+  },
+  {
+    "id": "a48b2764-b9a3-4578-8ac5-f736a565b41c",
+    "title": "Norman Foster-designed skyscraper struck",
+    "creator": "drone in Riyadh",
+    "location": "News",
+    "country": "Saudi Arabia",
+    "year": null,
+    "source": "dezeen",
+    "source_url": "https://www.dezeen.com/2026/12/07/foster-faisaliah-tower-riyadh-damage/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2026/12/sq-faisaliah-tower-damage_dezeen_2364_col_0-1024x1024.jpg",
+    "typology": [
+      "Architecture",
+      "Foster + Partners",
+      "Riyadh",
+      "Skyscrapers"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T10:45:00.000Z",
+    "ingested_at": "2026-12-07T14:54:59.619Z"
   }
 ]
