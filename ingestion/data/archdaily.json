@@ -44501,5 +44501,56 @@
     "material": [],
     "published_at": "2026-12-06T10:00:00.000Z",
     "ingested_at": "2026-12-06T21:41:06.762Z"
+  },
+  {
+    "id": "e10b320e-5f7b-4d3d-b2e0-9e1d81a46e2d",
+    "title": "Roket BTM",
+    "creator": "INS Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189786/roket-btm-ins-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b12/b730/205a/8d01/89a6/e41e/newsletter/roket-btm-ins-studio_17.jpg?1796388755",
+    "typology": [
+      "Hospitality Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T21:00:00.000Z",
+    "ingested_at": "2026-12-07T03:09:08.902Z"
+  },
+  {
+    "id": "7858533c-488f-4756-a0d1-f824e2636fbb",
+    "title": "Evanescence Residency",
+    "creator": "hahn_hanh",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189154/evanescence-residency-hahn-hanh",
+    "image_url": "https://images.adsttc.com/media/images/6b05/9b9a/dd54/ea01/8880/f365/newsletter/evanescence-residency-hahn-hanh_16.jpg?1795529658",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T17:00:00.000Z",
+    "ingested_at": "2026-12-07T03:09:08.902Z"
+  },
+  {
+    "id": "30aef5a3-8314-4a06-a853-fcd257f86198",
+    "title": "El Pozo House",
+    "creator": "Vagón Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189864/el-pozo-house-vagon-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/6b15/688f/1c13/4b00/01b8/7ffe/newsletter/08.jpg?1796565152",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-06T16:00:00.000Z",
+    "ingested_at": "2026-12-07T03:09:08.903Z"
   }
 ]
