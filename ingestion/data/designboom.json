@@ -15836,5 +15836,42 @@
     "material": [],
     "published_at": "2026-12-05T21:35:36.000Z",
     "ingested_at": "2026-12-06T21:41:07.502Z"
+  },
+  {
+    "id": "dc3cf6dd-f819-4465-9136-bf20a3bdeb4e",
+    "title": "counterspace founder sumayya vally becomes first architect to receive art basel awards gold medal",
+    "creator": "kat barandy",
+    "location": "Johannesburg",
+    "country": "UK",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/counterspace-founder-sumayya-vally-first-architect-receive-art-basel-awards-gold-medal/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/sumayya-vally-art-basel-awards-miami-beach-designboom-700-500x400-22b08q85r809.jpg",
+    "typology": [
+      "architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T21:35:12.000Z",
+    "ingested_at": "2026-12-08T04:08:12.995Z"
+  },
+  {
+    "id": "48603bf1-0b3e-441d-a502-a7df47c55d1d",
+    "title": "symmetrical plan and doubled perimeter walls carve casa do cordeiro in brazil",
+    "creator": "Matteo Arnone",
+    "location": "São Miguel do Gostoso",
+    "country": "Brazil",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/symmetrical-plan-doubled-perimeter-walls-casa-do-cordeiro-brazil-matteo-arnone/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/matteo-arnone-casa-do-cordeiro-brazil-symmetrical-geometric-plan-double-walls-designboom-700-500x400-22b08q85r663.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in brazil",
+      "residential architecture and interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T19:10:35.000Z",
+    "ingested_at": "2026-12-08T04:08:13.004Z"
   }
 ]

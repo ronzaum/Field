@@ -44652,5 +44652,124 @@
     "material": [],
     "published_at": "2026-12-07T00:00:00.000Z",
     "ingested_at": "2026-12-07T14:54:59.396Z"
+  },
+  {
+    "id": "66d6213c-7b36-4e88-818d-035015dd5208",
+    "title": "Stone and Water House",
+    "creator": "Manuel Silva Zurita + Kalibra Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189817/stone-and-water-house-manuel-silva-zurita-plus-kalibra-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/6b12/e6f1/1c13/4b00/01b8/7d9f/newsletter/03_Piedra_y_Agua___Ulrich_Stockhaus.jpg?1796400942",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T19:00:00.000Z",
+    "ingested_at": "2026-12-08T04:08:12.138Z"
+  },
+  {
+    "id": "d8e14657-bda3-4156-b475-1a2bc4659392",
+    "title": "Figueira House",
+    "creator": "Andrade Morettin Arquitetos Associados",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189711/figueira-house-andrade-morettin-arquitetos-associados",
+    "image_url": "https://images.adsttc.com/media/images/6b11/7dde/1c13/4b00/01b8/76d9/newsletter/0450.AndradeMorettin.CasaFigueira-PKOK0402.jpg?1796308569",
+    "typology": [
+      "Cultural Center"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T17:00:00.000Z",
+    "ingested_at": "2026-12-08T04:08:12.139Z"
+  },
+  {
+    "id": "c8d95f12-2e42-4c8d-a245-066158d68302",
+    "title": "UMAI House",
+    "creator": "Veö estudio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189813/umai-house-veo-estudio",
+    "image_url": "https://images.adsttc.com/media/images/6b11/ed63/1c13/4b00/01b8/79e6/newsletter/Umai-01-Daniel_V_squez_Estrada.jpg?1796337025",
+    "typology": [
+      "Residential Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T15:00:00.000Z",
+    "ingested_at": "2026-12-08T04:08:12.139Z"
+  },
+  {
+    "id": "b80209eb-5051-4a9e-bd35-9b5d86a476e1",
+    "title": "Cookie Cutter Retreat",
+    "creator": "fala",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189724/cookie-cutter-retreat-fala",
+    "image_url": "https://images.adsttc.com/media/images/6b11/b62b/1c72/c921/1e0d/5c5d/newsletter/cookie-cutter-retreat-fala_26.jpg?1796322878",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T13:00:00.000Z",
+    "ingested_at": "2026-12-08T04:08:12.139Z"
+  },
+  {
+    "id": "049b8918-d876-4ac0-b9e4-c93a33357ab7",
+    "title": "The Chatham Residence",
+    "creator": "Desai Chia Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189680/the-chatham-residence-desai-chia-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b10/c603/1c72/c901/8964/47c0/newsletter/the-chatham-residence-desai-chia-architecture_1.jpg?1796261390",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T12:00:00.000Z",
+    "ingested_at": "2026-12-08T04:08:12.139Z"
+  },
+  {
+    "id": "ba0aa18f-9bc1-4b88-b6b7-043f88930fb9",
+    "title": "House NM",
+    "creator": "CFDS Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1032989/house-nm-cfds-architecture",
+    "image_url": "https://images.adsttc.com/media/images/689a/23ec/5ee9/5700/013f/6639/newsletter/interiores-casa-nm-penafiel-cfds-architecture24.jpg?1754932281",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T11:00:00.000Z",
+    "ingested_at": "2026-12-08T04:08:12.140Z"
+  },
+  {
+    "id": "cde626ec-b42c-4c22-a527-278a1eead29a",
+    "title": "The Linhay",
+    "creator": "Charles Gillespie Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189272/the-linhay-charles-gillespie-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b07/f387/6c38/4800/0147/4275/newsletter/CGAJul26-6297_copy.jpg?1795683240",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-07T10:00:00.000Z",
+    "ingested_at": "2026-12-08T04:08:12.140Z"
   }
 ]
