@@ -15873,5 +15873,51 @@
     "material": [],
     "published_at": "2026-12-07T19:10:35.000Z",
     "ingested_at": "2026-12-08T04:08:13.004Z"
+  },
+  {
+    "id": "51684002-26df-453e-a0ec-b7e446c341bb",
+    "title": "growing up in louis kahn’s final house: max korman shares the stories behind his childhood home",
+    "creator": "Louis I. Kahn",
+    "location": "Fort Washington",
+    "country": "USA",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/louis-kahn-final-house-max-korman-stories-childhood-home-joy-will-prevail-film-interview-designboom-700-500x400-22b08q85r882.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "interviews",
+      "architecture in the US",
+      "architecture interviews",
+      "films",
+      "louis kahn",
+      "residential architecture and interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T08:45:29.000Z",
+    "ingested_at": "2026-12-08T16:25:32.446Z"
+  },
+  {
+    "id": "061d4840-8e57-4968-a4d9-2cc0ac02392a",
+    "title": "blackened steel, channel glass, and mirrored columns frame stylem’s shanghai showroom",
+    "creator": "UCHIDA SHANGHAI / Mitsuhiro Shoji",
+    "location": "Shanghai",
+    "country": "China",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/blackened-steel-channel-glass-mirrored-columns-stylem-showroom-uchida-shanghai/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/stylem-office-showroom-mitsuhiro-shoji-uchida-shanghai-designboom-700-500x400-22b08q85r852.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "readers",
+      "architecture in shanghai",
+      "uchida shanghai",
+      "where people work"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T05:26:28.000Z",
+    "ingested_at": "2026-12-08T16:25:32.453Z"
   }
 ]

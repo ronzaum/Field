@@ -44771,5 +44771,90 @@
     "material": [],
     "published_at": "2026-12-07T10:00:00.000Z",
     "ingested_at": "2026-12-08T04:08:12.140Z"
+  },
+  {
+    "id": "c5d56981-a2ca-4eda-92e1-0c82342258b8",
+    "title": "Metro Tunnel",
+    "creator": "RSHP + Hassell + WW+P Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189561/metro-tunnel-rshp-plus-hassell-plus-ww-plus-p-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/ff85/e442/ec01/8a49/a4b8/newsletter/metro-tunnel-hassell-plus-ww-plus-p-architects-plus-rshp_23.jpg?1796145047",
+    "typology": [
+      "Metro Station"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T07:00:00.000Z",
+    "ingested_at": "2026-12-08T16:25:31.359Z"
+  },
+  {
+    "id": "94c6c09a-0672-44d8-8a85-79c62e73015d",
+    "title": "Courtyard house adjacent to Ancient Woodland",
+    "creator": "Angela Marquito Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189716/courtyard-house-adjacent-to-ancient-woodland-angela-marquito-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b11/9158/1c13/4b00/01b8/7781/newsletter/AMA_Courtyard_House__Sta_le_Eriksen_03.jpg?1796313515",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T06:00:00.000Z",
+    "ingested_at": "2026-12-08T16:25:31.359Z"
+  },
+  {
+    "id": "115d8d16-05e2-4070-b1fa-18aca74a750f",
+    "title": "Commercial Complex prism gate",
+    "creator": "Yuko Nagayama & Associates",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189930/commercial-complex-prism-gate-yuko-nagayama-and-associates",
+    "image_url": "https://images.adsttc.com/media/images/6b16/f6de/1c72/c96d/fef3/b66a/newsletter/commercial-complex-prism-gate-yuko-nagayama-and-associates_5.jpg?1796667115",
+    "typology": [
+      "Commercial Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T03:00:00.000Z",
+    "ingested_at": "2026-12-08T16:25:31.360Z"
+  },
+  {
+    "id": "b38e14ac-58d9-47a9-ab7c-af808c2a9add",
+    "title": "House of Volumes",
+    "creator": "MAP IT",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189925/house-of-volumes-map-it",
+    "image_url": "https://images.adsttc.com/media/images/6b16/ddff/1c72/c96d/fef3/b617/newsletter/house-of-volumes-map-it_1.jpg?1796660762",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T02:00:00.000Z",
+    "ingested_at": "2026-12-08T16:25:31.360Z"
+  },
+  {
+    "id": "b16e115e-362b-4d72-b5e9-a06f8ffa540c",
+    "title": "Changsha Lushan Songhu Primary School",
+    "creator": "Perform Design Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189684/changsha-lushan-songhu-primary-school-perform-design-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b11/07ea/1c13/4b00/01b8/74b4/newsletter/Playgound_view_Lian_He.jpg?1796278351",
+    "typology": [
+      "Educational Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T00:00:00.000Z",
+    "ingested_at": "2026-12-08T16:25:31.360Z"
   }
 ]
