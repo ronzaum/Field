@@ -44975,5 +44975,90 @@
     "material": [],
     "published_at": "2026-12-08T10:00:00.000Z",
     "ingested_at": "2026-12-09T02:22:41.720Z"
+  },
+  {
+    "id": "4a625bc7-b161-407c-b3f6-e6dd153d794e",
+    "title": "House in Avers",
+    "creator": "Valerio Olgiati",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190009/house-in-avers-valerio-olgiati",
+    "image_url": "https://images.adsttc.com/media/images/6b19/231b/205a/8d71/0ca2/1419/newsletter/house-in-avers-valerio-olgiati_1.jpg?1796809530",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T07:00:00.000Z",
+    "ingested_at": "2026-12-09T16:12:56.977Z"
+  },
+  {
+    "id": "1395a893-2f0a-46b2-8186-a3f09d7fe2b6",
+    "title": "La Maison du Lac, Biarritz",
+    "creator": "Atelier d'Architecture Gardera-Pastre",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189701/la-maison-du-lac-biarritz-atelier-darchitecture-gardera-pastre",
+    "image_url": "https://images.adsttc.com/media/images/6b11/5cce/1c13/4b00/01b8/765d/newsletter/20_MG_3435_HD__emmymartens.jpg?1796300019",
+    "typology": [
+      "Residential Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T06:00:00.000Z",
+    "ingested_at": "2026-12-09T16:12:56.978Z"
+  },
+  {
+    "id": "374f889d-fa78-45f8-8999-3d216c15980d",
+    "title": "Detura Park (Taman Kejiranan PPR Desa Tun Razak)",
+    "creator": "Eleena Jamil Architect",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189983/detura-park-taman-kejiranan-ppr-desa-tun-razak-eleena-jamil-architect",
+    "image_url": "https://images.adsttc.com/media/images/6b18/4ba9/1c13/4b00/01b8/89a5/newsletter/PPR_Desa_Tun_Razak_13.jpg?1796754535",
+    "typology": [
+      "Public Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T03:00:00.000Z",
+    "ingested_at": "2026-12-09T16:12:56.978Z"
+  },
+  {
+    "id": "13ed7e56-5d89-4380-a934-115e939e23b0",
+    "title": "Adobe Vault",
+    "creator": "Esfahk Mud Center",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189929/adobe-vault-esfahk-mud-center",
+    "image_url": "https://images.adsttc.com/media/images/6b16/efb8/1c13/4b00/01b8/852e/newsletter/004_Adobe_Vault.jpg?1796665292",
+    "typology": [
+      "Cultural Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T02:00:00.000Z",
+    "ingested_at": "2026-12-09T16:12:56.978Z"
+  },
+  {
+    "id": "0c080b45-dd6c-4b3d-8440-f6fec5e94fff",
+    "title": "Nanjing Taogu Hub Plaza Renovation",
+    "creator": "Modum Atelier",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188991/nanjing-taogu-hub-plaza-renovation-modum-atelier",
+    "image_url": "https://images.adsttc.com/media/images/6aff/d412/eabd/2a00/0193/28b4/newsletter/04Overall_Facade_Liu_Guowei.jpg?1795150924",
+    "typology": [
+      "Public Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T00:00:00.000Z",
+    "ingested_at": "2026-12-09T16:12:56.978Z"
   }
 ]

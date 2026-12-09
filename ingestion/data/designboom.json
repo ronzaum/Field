@@ -15986,5 +15986,25 @@
     "material": [],
     "published_at": "2026-12-08T19:10:30.000Z",
     "ingested_at": "2026-12-09T02:22:42.980Z"
+  },
+  {
+    "id": "d029c290-bfee-427b-8e35-cf859d251110",
+    "title": "not a simple coffee table book, built99 gathers indian architecture practices into a curated permanent archive",
+    "creator": "mariana rodrigues",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/built99-coffee-table-book-indian-architecture/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/built99-coffee-table-book-designboom-700-1-500x400-22b08q85r876.jpg",
+    "typology": [
+      "architecture",
+      "featured",
+      "architecture in india",
+      "Built99"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T11:00:05.000Z",
+    "ingested_at": "2026-12-09T16:12:58.102Z"
   }
 ]

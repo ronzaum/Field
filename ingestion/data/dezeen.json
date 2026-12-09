@@ -2118,5 +2118,46 @@
     "material": [],
     "published_at": "2026-12-07T10:45:00.000Z",
     "ingested_at": "2026-12-07T14:54:59.619Z"
+  },
+  {
+    "id": "ddd1185e-3713-4796-8297-07f205a7e426",
+    "title": "Curving glass walls wrap minimalist cafe on Chinese lake",
+    "creator": "LZA",
+    "location": "Cafes",
+    "country": "China",
+    "year": null,
+    "source": "dezeen",
+    "source_url": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2026/12/lza-luner-coffee-cafe-pavilion-china-sq2_dezeen_2364_col_0-1024x1024.jpg",
+    "typology": [
+      "Architecture",
+      "Exclusives",
+      "Chinese architecture",
+      "Glass",
+      "Pavilions",
+      "Public and leisure"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T11:30:00.000Z",
+    "ingested_at": "2026-12-09T16:12:57.329Z"
+  },
+  {
+    "id": "a4cceedd-781f-4cf0-bf97-9db3d601d3f7",
+    "title": "Kingdom Tower in Riyadh damaged",
+    "creator": "Houthi strike",
+    "location": "News",
+    "country": "Saudi Arabia",
+    "year": null,
+    "source": "dezeen",
+    "source_url": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2026/12/kingdom-tower-riyadh-houthi-strike-sq_dezeen_2364_col_0-1024x1024.jpg",
+    "typology": [
+      "Architecture",
+      "Riyadh",
+      "Skyscrapers"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T10:45:00.000Z",
+    "ingested_at": "2026-12-09T16:12:57.329Z"
   }
 ]
