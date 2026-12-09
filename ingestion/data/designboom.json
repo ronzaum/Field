@@ -15919,5 +15919,72 @@
     "material": [],
     "published_at": "2026-12-08T05:26:28.000Z",
     "ingested_at": "2026-12-08T16:25:32.453Z"
+  },
+  {
+    "id": "5ad23896-bc53-4c64-9e7e-a54e12da28a9",
+    "title": "andaz miami beach reimagines a 1940s art deco hotel through the movement of the ocean",
+    "creator": "location: 4041 Collins Ave, Miami Beach, FL 33140",
+    "location": "4041 Collins Ave",
+    "country": "FL 33140",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/andaz-miami-beach-art-deco-hotel-eoa-group/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/andaz-miami-beach-resort-spa-designboom-700-500x400-22b08q85r047.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "architecture in miami",
+      "hotel architecture and design",
+      "miami art week 2026"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T00:55:00.000Z",
+    "ingested_at": "2026-12-09T02:22:42.963Z"
+  },
+  {
+    "id": "8e8bebdd-e729-4a74-9c24-82c74b29c337",
+    "title": "sweeping limestone facades weave 3XN GXN’s congress center into the old city of nîmes",
+    "creator": "3XN GXN Chabanne Architecte",
+    "location": "Nîmes",
+    "country": "France",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/limestone-facades-3xn-gxn-congress-center-nimes-france-chabanne/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/3xn-gxn-nimes-congress-centre-nimes-france-designboom-700-500x400-22b08q85r850.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "3XN",
+      "architecture in france",
+      "facades",
+      "marble and stone design"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T21:35:58.000Z",
+    "ingested_at": "2026-12-09T02:22:42.971Z"
+  },
+  {
+    "id": "0a29f980-c70d-4651-aa88-a3313161aeda",
+    "title": "hand-split guajará shingles clad timber ring pavilion raised on stilts among trees in brazil",
+    "creator": "Alan Chu",
+    "location": "São Jorge",
+    "country": "Brazil",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/hand-split-guajara-shingles-timber-ring-pavilion-stilts-trees-brazil-alan-chu-mirante-de-sao-jorge/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/alan-chu-mirante-de-sao-jorge-circular-timber-restaurant-ring-courtyard-brazil-designboom-700-500x400-22b08q85r945.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "video",
+      "architecture in brazil",
+      "bar architecture and design",
+      "private courtyards",
+      "restaurant and café design",
+      "wood and timber architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-08T19:10:30.000Z",
+    "ingested_at": "2026-12-09T02:22:42.980Z"
   }
 ]
