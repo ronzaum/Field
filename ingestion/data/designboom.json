@@ -16051,5 +16051,47 @@
     "material": [],
     "published_at": "2026-12-09T21:35:48.000Z",
     "ingested_at": "2026-12-10T06:39:30.603Z"
+  },
+  {
+    "id": "cda5ed9b-10bb-467e-ac22-a732735eaedb",
+    "title": "inside the guggenheim abu dhabi, created by late architect frank gehry",
+    "creator": "Frank Gehry (Gehry Partners)",
+    "location": "Saadiyat Cultural District",
+    "country": "United Arab Emirates",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/inside-the-guggenheim-abu-dhabi-created-by-late-architect-frank-gehry/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-abu-dhabi-designboom-700-01-500x400-22b08q85r111.jpg",
+    "typology": [
+      "architecture",
+      "art and architecture in abu dhabi",
+      "art and architecture in the united arab emirates",
+      "frank gehry",
+      "guggenheim"
+    ],
+    "material": [],
+    "published_at": "2026-12-10T21:30:37.000Z",
+    "ingested_at": "2026-12-10T23:53:26.554Z"
+  },
+  {
+    "id": "efacc3b4-12d1-4a5d-bc2f-7750b688f93c",
+    "title": "zyva studio makes bad weather look good inside a boutique inspired by cloudy skies",
+    "creator": "Anthony Authié, Zyva Studio",
+    "location": "Bordeaux",
+    "country": "France",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/zyva-studio-flotte-rainwear-store-bordeaux-france/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/Zyva-Studio_Flotte-Bordeaux_03_Photo-Yohann-Fontaine-500x400-22b08q85r013.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "architecture in france",
+      "retail interiors",
+      "zyva studio"
+    ],
+    "material": [],
+    "published_at": "2026-12-10T11:36:59.000Z",
+    "ingested_at": "2026-12-10T23:53:26.559Z"
   }
 ]
