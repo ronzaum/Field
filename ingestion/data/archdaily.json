@@ -45060,5 +45060,141 @@
     "material": [],
     "published_at": "2026-12-09T00:00:00.000Z",
     "ingested_at": "2026-12-09T16:12:56.978Z"
+  },
+  {
+    "id": "748e650e-81f4-454e-ab92-8a7c6b95e244",
+    "title": "Lingjiatan Archaeological Site Museum",
+    "creator": "GAD Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189942/lingjiatan-archaeological-site-museum-gad-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b17/a72f/1c13/4b00/01b8/8617/newsletter/11.jpg?1796712277",
+    "typology": [
+      "Cultural Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-10T00:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.484Z"
+  },
+  {
+    "id": "99294b9e-abbe-404e-8b8a-a3a69ad32be7",
+    "title": "Refurbishment Alqueria in Valencia",
+    "creator": "mmarq arquitectura y urbanismo",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189842/refurbishment-alqueria-in-valencia-mmarq-arquitectura-y-urbanismo",
+    "image_url": "https://images.adsttc.com/media/images/6b15/637f/1c13/4b00/01b8/7f87/newsletter/Refurbishment_Alqueria_Valencia_10.jpg?1796563852",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T19:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.485Z"
+  },
+  {
+    "id": "46d156da-7336-4000-8c29-b0a28bfc9825",
+    "title": "Energia das Nascentes Environmental Reserve Community Center",
+    "creator": "Pablo Patriota Arquitetos Associados",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189582/energia-das-nascentes-environmental-reserve-community-center-pablo-patriota-arquitetos-associados",
+    "image_url": "https://images.adsttc.com/media/images/6b0f/08b2/c1e6/c900/01d6/3690/newsletter/WALTER_DIAS_2025.10.18_PABLO_PATRIOTA_CENTRO_ALTA_07.jpg?1796147419",
+    "typology": [
+      "Learning"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T17:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.485Z"
+  },
+  {
+    "id": "17f4755a-7dbf-43c4-b547-863b9c435db8",
+    "title": "Casa Black",
+    "creator": "Garton Group Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189849/casa-black-garton-group-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b15/6a4c/1c13/4b00/01b8/8070/newsletter/Casa_Black-8.jpg?1796565596",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T15:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.485Z"
+  },
+  {
+    "id": "fc8f4251-d133-44de-b822-c6e1d0fa0c7c",
+    "title": "Patio House",
+    "creator": "BIRI",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189971/patio-house-biri",
+    "image_url": "https://images.adsttc.com/media/images/6b18/1138/1c13/4b00/01b8/8795/newsletter/_G5A8545_copyright_manuel_sa.jpg?1796739404",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T13:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.486Z"
+  },
+  {
+    "id": "5216cb2d-9910-4706-8243-b8d7be05a271",
+    "title": "Rock Cove Cabin",
+    "creator": "Brunner Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189959/rock-cove-cabin-brunner-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b18/0976/1c13/4b00/01b8/8767/newsletter/11-Brunner_Architecture_Rock_Cove_Katya_Grozovskaya.jpg?1796737492",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T12:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.486Z"
+  },
+  {
+    "id": "0b34c41b-c46f-468f-a6e9-f0add4b4ce51",
+    "title": "University of Pretoria - Akanyang",
+    "creator": "Two Five Five Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/960965/university-of-pretoria-akanyang-two-five-five-architects",
+    "image_url": "https://images.adsttc.com/media/images/608c/3f90/5191/7901/64d9/60b6/newsletter/fi-akanyang-shoot-2-21.jpg?1619804094",
+    "typology": [
+      "University"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T11:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.486Z"
+  },
+  {
+    "id": "017a2f92-7b17-4880-b7f8-a431124b58a0",
+    "title": "Baobab - ISM",
+    "creator": "Agence d’Architecture Bechu & Associés",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189125/baobab-ism-agence-darchitecture-bechu-and-associes",
+    "image_url": "https://images.adsttc.com/media/images/6b18/1988/205a/8d2b/3d81/e1a9/newsletter/baobab-ism-agence-darchitecture-bechu-and-associes_9.jpg?1796741566",
+    "typology": [
+      "Higher Education"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T10:00:00.000Z",
+    "ingested_at": "2026-12-10T06:39:29.486Z"
   }
 ]

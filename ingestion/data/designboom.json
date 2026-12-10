@@ -16006,5 +16006,50 @@
     "material": [],
     "published_at": "2026-12-09T11:00:05.000Z",
     "ingested_at": "2026-12-09T16:12:58.102Z"
+  },
+  {
+    "id": "a446e015-eb4b-4e67-9e4f-4734a7be13b3",
+    "title": "SHAWADS anchors shanghai wine bar with raw metallic textures and rhizome-like metal signage",
+    "creator": "SHAW Architecture & Design Studio – SHAWADS",
+    "location": "Shanghai",
+    "country": "China",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/shawads-shanghai-wine-bar-raw-metallic-textures-rhizome-like-metal-signage-bar-bleue/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/shaw-shawads-interior-renovation-bar-bleue-wine-bar-restaurant-shanghai-designboom-700-500x400-22b08q85r038.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in shanghai",
+      "bar architecture and design",
+      "interiors",
+      "renovation and restoration architecture and design",
+      "restaurant and café design"
+    ],
+    "material": [],
+    "published_at": "2026-12-10T03:10:39.000Z",
+    "ingested_at": "2026-12-10T06:39:30.594Z"
+  },
+  {
+    "id": "251a0aad-8ae6-4523-b4cd-ee4923601040",
+    "title": "a floating ceramic-lined roof crowns JKMM’s national museum of finland extension",
+    "creator": "JKMM Architects",
+    "location": "Helsinki",
+    "country": "Finland",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/floating-ceramic-roof-jkmm-national-museum-finland-extension-helsinki/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/national-museum-finland-JKMM-helsinki-designboom-700-500x400-22b08q85r363.jpg",
+    "typology": [
+      "architecture",
+      "architecture in finland",
+      "ceramic art and design",
+      "JKMM architects",
+      "museums and galleries",
+      "rooftop architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-09T21:35:48.000Z",
+    "ingested_at": "2026-12-10T06:39:30.603Z"
   }
 ]
