@@ -45366,5 +45366,90 @@
     "material": [],
     "published_at": "2026-12-10T02:00:00.000Z",
     "ingested_at": "2026-12-10T23:53:25.293Z"
+  },
+  {
+    "id": "14a53242-ba1f-4b83-9f00-deee2713f15b",
+    "title": "Sąvaržėlė Office Building",
+    "creator": "RSHP",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189659/savarzele-office-building-rshp",
+    "image_url": "https://images.adsttc.com/media/images/6b10/4e49/85f0/4701/8a3d/c39b/newsletter/savarzele-rshp_4.jpg?1796230752",
+    "typology": [
+      "Sustainability"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T07:00:00.000Z",
+    "ingested_at": "2026-12-11T14:27:49.271Z"
+  },
+  {
+    "id": "ed8400ad-4fd5-4aff-a0bc-6efcdd6c3139",
+    "title": "Turku Music Centre Fuuga",
+    "creator": "PES-Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190024/turku-music-centre-fuuga-pes-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b19/54e7/1c72/c96d/fef3/bcbb/newsletter/turku-music-centre-fuuga-pes-architects_1.jpg?1796822273",
+    "typology": [
+      "Music Venue"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T06:00:00.000Z",
+    "ingested_at": "2026-12-11T14:27:49.271Z"
+  },
+  {
+    "id": "b1a52ed1-cc66-4d50-bfcc-c59d59424063",
+    "title": "KNM House",
+    "creator": "Ken Workshop",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190048/knm-house-ken-workshop",
+    "image_url": "https://images.adsttc.com/media/images/6b1a/d8ec/1c72/c96d/fef3/c323/newsletter/knm-house-ken-workshop_17.jpg?1796921682",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T02:00:00.000Z",
+    "ingested_at": "2026-12-11T14:27:49.271Z"
+  },
+  {
+    "id": "5a380b4c-063a-4490-990b-3487dc3b5b96",
+    "title": "WEILI Transmission Main Gearbox Smart Factory",
+    "creator": "ZZT Industrial Buildings",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189946/weili-transmission-main-gearbox-smart-factory-zzt-industrial-buildings",
+    "image_url": "https://images.adsttc.com/media/images/6b17/b157/1c13/4b00/01b8/864c/newsletter/18.jpg?1796714965",
+    "typology": [
+      "Industrial Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T00:00:00.000Z",
+    "ingested_at": "2026-12-11T14:27:49.272Z"
+  },
+  {
+    "id": "7c32e65d-8783-4564-98d3-0450085e7f80",
+    "title": "7x01 Youth Hostel",
+    "creator": "XStudio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189876/7x01-youth-hostel-xstudio",
+    "image_url": "https://images.adsttc.com/media/images/6b15/68c6/1c13/4b00/01b8/8036/newsletter/48_7x01.jpg?1796565252",
+    "typology": [
+      "Hospitality Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-10T19:00:00.000Z",
+    "ingested_at": "2026-12-11T14:27:49.272Z"
   }
 ]

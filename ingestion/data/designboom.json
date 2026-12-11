@@ -16093,5 +16093,48 @@
     "material": [],
     "published_at": "2026-12-10T11:36:59.000Z",
     "ingested_at": "2026-12-10T23:53:26.559Z"
+  },
+  {
+    "id": "09a8fb2c-8611-4944-86ec-ff7799df430e",
+    "title": "the architecture of moving without moving: constance guisset’s cinema interiors in paris",
+    "creator": "Constance Guisset Studio",
+    "location": "Paris",
+    "country": "France",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/constance-guisset-cinema-paris-mk2-bibliotheque-france/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/constance-guisset-mk2-bibliotheque-cinema-paris-france-designboom-700-500x400-22b08q85r049.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "architecture in france",
+      "architecture in paris",
+      "cinemas",
+      "constance guisset",
+      "STATES OF MOTION"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T11:50:29.000Z",
+    "ingested_at": "2026-12-11T14:27:50.390Z"
+  },
+  {
+    "id": "ab951830-4d0b-4943-bd45-58ab9f2a583f",
+    "title": "steel-and-timber roof marks rural rest station tucked between rice terraces in yunnan",
+    "creator": "Xiang Nan",
+    "location": "Jiangjiazhai",
+    "country": "China",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/steel-timber-roof-rural-rest-station-rice-terraces-yunnan-yangtianwa-terraced-paddy-field-station-xiang-architects/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/yangtianwa-terraced-paddy-field-station-xiang-architects-designboom-700-500x400-22b08q85r683.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in china",
+      "rooftop architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T00:55:34.000Z",
+    "ingested_at": "2026-12-11T14:27:50.393Z"
   }
 ]
