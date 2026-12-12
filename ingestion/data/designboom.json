@@ -16136,5 +16136,47 @@
     "material": [],
     "published_at": "2026-12-11T00:55:34.000Z",
     "ingested_at": "2026-12-11T14:27:50.393Z"
+  },
+  {
+    "id": "af97fcce-6b69-4284-8fd5-985bbb3468a6",
+    "title": "perforated terracotta wraps bechu & associés’ vertical university campus in senegal",
+    "creator": "Bechu & Associés",
+    "location": "Dakar",
+    "country": "Senegal",
+    "year": 2025,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/perforated-terracotta-bechu-associes-university-campus-senegal-dakar-baobab/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/baobab-ism-agence-darchitecture-bechu-associes-senegal-designboom-700-500x400-22b08q85r748.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "architecture in senegal",
+      "facades",
+      "school architecture and design",
+      "terracotta"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T21:35:50.000Z",
+    "ingested_at": "2026-12-12T07:30:35.143Z"
+  },
+  {
+    "id": "eec5a4e4-04fc-4a51-b73f-1e7b50052dbd",
+    "title": "sprayed cork envelope and catalan brick vaults shape rural residence in spain",
+    "creator": "L’AURA ORTÍN Arquitectura",
+    "location": "Murcia",
+    "country": "Spain",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/sprayed-cork-envelope-catalan-brick-vaults-rural-residence-spain-casa-vereda-laura-ortin-arquitectura/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/laura-ortin-arquitectura-murcia-spain-casa-vereda-catalan-brick-vaults-cork-aluminum-designboom-700-500x400-22b08q85r533.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in spain",
+      "residential architecture and interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T19:10:56.000Z",
+    "ingested_at": "2026-12-12T07:30:35.147Z"
   }
 ]

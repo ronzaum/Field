@@ -45451,5 +45451,141 @@
     "material": [],
     "published_at": "2026-12-10T19:00:00.000Z",
     "ingested_at": "2026-12-11T14:27:49.272Z"
+  },
+  {
+    "id": "b3ddd73d-f85f-4acc-8c57-47e442a96a49",
+    "title": "Arce Apartment",
+    "creator": "Fallone Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189843/arce-apartment-fallone-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b15/666f/1c13/4b00/01b8/7f9f/newsletter/ALB_5758.jpg?1796564632",
+    "typology": [
+      "Interior Design"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T19:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.694Z"
+  },
+  {
+    "id": "d4d3c84b-f26c-48e8-9187-add5b718a891",
+    "title": "Praia Brava House",
+    "creator": "Studio Arthur Casas",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190117/praia-brava-house-studio-arthur-casas",
+    "image_url": "https://images.adsttc.com/media/images/6b1a/f09c/1c13/4b00/01b8/9d7b/newsletter/Praia_Brava_House__24_.jpg?1796928543",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T17:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.695Z"
+  },
+  {
+    "id": "6f6b93b0-aac7-4205-9721-66e2075589ec",
+    "title": "Refugio Calfuco",
+    "creator": "Tomás de Iruarrizaga",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1032188/refugio-calfuco-tomas-de-iruarrizaga",
+    "image_url": "https://images.adsttc.com/media/images/6876/e4ed/6df6/fa14/b590/71df/newsletter/refugio-calfuco-tomas-de-iruarrizaga_9.jpg?1752622341",
+    "typology": [
+      "Cabins & Lodges"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T15:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.695Z"
+  },
+  {
+    "id": "b55e5183-87ab-4b39-b970-4114d654dfd6",
+    "title": "Arcos Apartment",
+    "creator": "PS | Pascali Semerdjian Arquitetos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190184/arcos-apartment-ps-pascali-semerdjian-arquitetos",
+    "image_url": "https://images.adsttc.com/media/images/6b1a/e55f/1c13/4b00/01b8/9b12/newsletter/_DSF4067_-_Copia.jpg?1796924896",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T13:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.695Z"
+  },
+  {
+    "id": "af33659e-eadc-4f25-8eb1-e83fd14f9626",
+    "title": "Lantern House",
+    "creator": "Leckie Studio Architecture + Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190121/lantern-house-leckie-studio-architecture-plus-design",
+    "image_url": "https://images.adsttc.com/media/images/6b1a/f537/1c13/4b00/01b8/9dbe/newsletter/02_-_Lantern_House_South_Elevation_copy.jpg?1796929104",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T12:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.695Z"
+  },
+  {
+    "id": "8ad15dc6-189d-4774-a998-0f72bb947dd0",
+    "title": "Cabanon 1005 House",
+    "creator": "estudio eyc",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/943784/cabanon-1005-house-estudio-eyc",
+    "image_url": "https://images.adsttc.com/media/images/5f0d/f85f/b357/65d3/3100/060e/newsletter/03_Sobre_la_arquitectura_1.jpg?1594751053",
+    "typology": [
+      "Other Structures"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T11:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.695Z"
+  },
+  {
+    "id": "b055cbf2-5db4-4520-8b52-f0879795d85c",
+    "title": "Pembroke Mill Lane",
+    "creator": "Haworth Tompkins",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190025/pembroke-mill-lane-haworth-tompkins",
+    "image_url": "https://images.adsttc.com/media/images/6b19/5b1a/205a/8d71/0ca2/1568/newsletter/pembroke-mill-lane-haworth-tompkins_34.jpg?1796823884",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T10:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.696Z"
+  },
+  {
+    "id": "7c3f4f64-73e3-4d91-a2d0-ce1180720256",
+    "title": "Laguna Bay Residence",
+    "creator": "SAOTA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190049/laguna-bay-residence-saota",
+    "image_url": "https://images.adsttc.com/media/images/6b19/bc3e/205a/8d52/a6f6/f34e/newsletter/laguna-bay-residence-saota_12.jpg?1796848724",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-11T03:00:00.000Z",
+    "ingested_at": "2026-12-12T07:30:33.696Z"
   }
 ]
