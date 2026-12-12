@@ -45587,5 +45587,90 @@
     "material": [],
     "published_at": "2026-12-11T03:00:00.000Z",
     "ingested_at": "2026-12-12T07:30:33.696Z"
+  },
+  {
+    "id": "96208f41-3f75-4261-9e6c-b7f45c02a59e",
+    "title": "Field House",
+    "creator": "Barchan Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188493/field-house-barchan-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6af4/6d41/eabd/2a00/0192/c57a/newsletter/1EXT_A.jpg?1794403714",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-12T17:00:00.000Z",
+    "ingested_at": "2026-12-12T23:52:43.862Z"
+  },
+  {
+    "id": "6ce3fdf0-8dbc-4530-b0de-843ba77b82dc",
+    "title": "The Centre for Combined Health",
+    "creator": "Sarah Lake Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1021708/the-centre-for-combined-health-sarah-lake-architects",
+    "image_url": "https://images.adsttc.com/media/images/66f5/a79c/3b5b/d500/010c/00fa/newsletter/SLA_THE_CENTRE_FINAL_DSC06049_RT_2_A3sm.jpg?1727375300",
+    "typology": [
+      "Wellbeing"
+    ],
+    "material": [],
+    "published_at": "2026-12-12T15:00:00.000Z",
+    "ingested_at": "2026-12-12T23:52:43.862Z"
+  },
+  {
+    "id": "e4269447-846d-45eb-9a11-e2482df36529",
+    "title": "YM House",
+    "creator": "Leo Romano",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189731/ym-house-leo-romano",
+    "image_url": "https://images.adsttc.com/media/images/6b0f/2921/c1e6/c900/01d6/3865/newsletter/260706_Casa_YM_0259.jpg?1796155707",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-12T13:00:00.000Z",
+    "ingested_at": "2026-12-12T23:52:43.862Z"
+  },
+  {
+    "id": "451955d9-1c51-44b8-ba66-9ab401f6e14e",
+    "title": "Oborishte 26",
+    "creator": "NiMa Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189056/oborishte-26-nima-design",
+    "image_url": "https://images.adsttc.com/media/images/6b04/35c6/94d7/ea00/019d/0113/newsletter/AENMOB-0030.jpg?1795438058",
+    "typology": [
+      "Housing"
+    ],
+    "material": [],
+    "published_at": "2026-12-12T10:00:00.000Z",
+    "ingested_at": "2026-12-12T23:52:43.863Z"
+  },
+  {
+    "id": "ede2922c-0c01-41f1-a3b1-63841c16919e",
+    "title": "Rhythm Barns",
+    "creator": "Julius Taminiau Architects T.A.O.",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188646/rhythm-barns-julius-taminiau-architects-tao",
+    "image_url": "https://images.adsttc.com/media/images/6af7/d2fd/eabd/2a00/0192/f23a/newsletter/Julius-Taminiau-Architects-Rhythm-Barn-54.jpg?1794626334",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-12T06:00:00.000Z",
+    "ingested_at": "2026-12-12T23:52:43.863Z"
   }
 ]
