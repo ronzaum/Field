@@ -45672,5 +45672,39 @@
     "material": [],
     "published_at": "2026-12-12T06:00:00.000Z",
     "ingested_at": "2026-12-12T23:52:43.863Z"
+  },
+  {
+    "id": "57dec07d-84b7-4c75-9cf8-bcbb15253116",
+    "title": "Guest House Ericsson",
+    "creator": "DinellJohansson",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189215/guest-house-ericsson-dinelljohansson",
+    "image_url": "https://images.adsttc.com/media/images/6b06/afbf/94d7/ea00/019d/0be7/newsletter/15.jpg?1795600346",
+    "typology": [
+      "Small Scale"
+    ],
+    "material": [],
+    "published_at": "2026-12-13T06:00:00.000Z",
+    "ingested_at": "2026-12-13T12:42:50.599Z"
+  },
+  {
+    "id": "126fe0b2-4175-4557-9bff-4fc0d6446001",
+    "title": "Socar Terminal Jeju",
+    "creator": "BOUNDLESS Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189924/socar-terminal-jeju-boundless-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b16/d783/1c13/4b00/01b8/84c4/newsletter/BOUNDLESS_SOCAR_JEJU__3_.jpg?1796659099",
+    "typology": [
+      "Commercial Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-12T21:00:00.000Z",
+    "ingested_at": "2026-12-13T12:42:50.599Z"
   }
 ]

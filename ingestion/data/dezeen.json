@@ -2181,5 +2181,27 @@
     "material": [],
     "published_at": "2026-12-12T11:00:00.000Z",
     "ingested_at": "2026-12-12T23:52:44.708Z"
+  },
+  {
+    "id": "04dec713-9799-493b-a782-6263bc4b3d02",
+    "title": "Grey-green walls and wood accents add warmth to concrete hotel in Mexico",
+    "creator": "Espacio 18 Arquitectura",
+    "location": "Puerto Escondido",
+    "country": "Mexico",
+    "year": null,
+    "source": "dezeen",
+    "source_url": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2026/12/damajuana-hotel-espacio-18-oaxaca-sq_dezeen_2364_col_0-1024x1024.jpg",
+    "typology": [
+      "Architecture",
+      "Exclusives",
+      "Concrete",
+      "Hotels",
+      "Oaxaca",
+      "Espacio 18 Arquitectura"
+    ],
+    "material": [],
+    "published_at": "2026-12-13T11:00:00.000Z",
+    "ingested_at": "2026-12-13T12:42:50.862Z"
   }
 ]
