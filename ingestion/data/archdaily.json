@@ -45706,5 +45706,90 @@
     "material": [],
     "published_at": "2026-12-12T21:00:00.000Z",
     "ingested_at": "2026-12-13T12:42:50.599Z"
+  },
+  {
+    "id": "1652259e-9e34-475a-a861-a23c47c5fbc1",
+    "title": "HK’s House",
+    "creator": "TRAN TRUNG Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189537/hks-house-tran-trung-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/e29b/3a16/4b00/0109/3e09/newsletter/quang_tran__5_.jpg?1796137692",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-13T21:00:00.000Z",
+    "ingested_at": "2026-12-14T04:15:45.560Z"
+  },
+  {
+    "id": "f6a2c148-7205-4e16-9574-dc39aa1fa2a5",
+    "title": "House with CurvedWall",
+    "creator": "FujiwaraMuro Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189534/house-with-curvedwall-fujiwaramuro-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b19/b72a/205a/8d52/a6f6/f306/newsletter/house-with-curvedwall-fujiwaramuro-architects_17.jpg?1796847406",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-13T17:00:00.000Z",
+    "ingested_at": "2026-12-14T04:15:45.560Z"
+  },
+  {
+    "id": "24a8eb91-59fd-4b12-9df5-52c0a9a7bd9a",
+    "title": "Kronløb Island",
+    "creator": "Vilhelm Lauritzen Architects + Cobe",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1021423/kronlob-island-vilhelm-lauritzen-architects-plus-cobe",
+    "image_url": "https://images.adsttc.com/media/images/66ed/5eab/3b5b/d500/010b/fad1/newsletter/30_Kronl_bs_en_sommmer_2024_-___Vilhelm_Lauritzen_Arkitekter_-_Sjavit_Maestro-22.jpg?1726832315",
+    "typology": [
+      "Housing"
+    ],
+    "material": [],
+    "published_at": "2026-12-13T15:00:00.000Z",
+    "ingested_at": "2026-12-14T04:15:45.561Z"
+  },
+  {
+    "id": "5c1b8fbb-ef72-4fa7-a92e-6043c7c23acd",
+    "title": "Varda Apartment",
+    "creator": "Esquadra Arquitetos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189824/varda-apartment-esquadra-arquitetos",
+    "image_url": "https://images.adsttc.com/media/images/6b13/1554/205a/8d64/7895/1a2d/newsletter/apartamento-varda-esquadra-arquitetos_15.jpg?1796412782",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-13T13:00:00.000Z",
+    "ingested_at": "2026-12-14T04:15:45.561Z"
+  },
+  {
+    "id": "17429c43-38e2-47a2-834c-23526a32993f",
+    "title": "Sunset Apartment",
+    "creator": "Atelier d'Architecture Gardera-Pastre",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189715/sunset-apartment-atelier-darchitecture-gardera-pastre",
+    "image_url": "https://images.adsttc.com/media/images/6b11/914e/1c13/4b00/01b8/776f/newsletter/_MG_0410-HD__emmymartens.jpg?1796313491",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-13T10:00:00.000Z",
+    "ingested_at": "2026-12-14T04:15:45.561Z"
   }
 ]
