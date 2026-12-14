@@ -16178,5 +16178,70 @@
     "material": [],
     "published_at": "2026-12-11T19:10:56.000Z",
     "ingested_at": "2026-12-12T07:30:35.147Z"
+  },
+  {
+    "id": "d4e3679f-9c67-43a7-8f28-fb7f26864fde",
+    "title": "mirror-polished stainless steel and curved glazing merge chengdu café by LZA with lakeside foliage",
+    "creator": "LZA",
+    "location": "Plot A13",
+    "country": "China",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/mirror-polished-stainless-steel-curved-glazing-chengdu-cafe-lza-lakeside-foliage-luner-coffee/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/luner-coffee-lza-curved-glazing-mirrors-steel-interior-lake-china-designboom-700-500x400-22b08q85r090.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "readers",
+      "architecture in china",
+      "private courtyards",
+      "restaurant and café design"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T21:35:51.000Z",
+    "ingested_at": "2026-12-14T22:09:43.952Z"
+  },
+  {
+    "id": "0c91dc15-bc01-4127-8ac1-96153ea15b64",
+    "title": "built99 event brings 99 indian architecture practices into global conversation",
+    "creator": "tim spears",
+    "location": "ITC Maurya",
+    "country": "New Delhi",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/built99-event-india-global-conversations-architects/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/built99-event-india-global-conversations-architects-designboom700-2-500x400-22b08q85r550.gif",
+    "typology": [
+      "architecture",
+      "featured",
+      "video",
+      "architecture in india",
+      "Built99"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T11:00:13.000Z",
+    "ingested_at": "2026-12-14T22:09:43.963Z"
+  },
+  {
+    "id": "8bf93d75-6454-4963-b055-3ddf4e61d979",
+    "title": "alastair philip wiper on photographing the machinery of human life",
+    "creator": "Alastair Philip Wiper",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/alastair-philip-wiper-photographing-machinery-human-life-guest-essay/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/alastair-philip-wiper-photographing-machinery-human-life-guest-essay-designboom-700-500x400-22b08q85r904.jpg",
+    "typology": [
+      "architecture",
+      "video",
+      "alastair philip wiper",
+      "architectural photography",
+      "guest essays",
+      "STATES OF MOTION"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T08:32:32.000Z",
+    "ingested_at": "2026-12-14T22:09:43.968Z"
   }
 ]

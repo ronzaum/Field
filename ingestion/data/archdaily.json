@@ -45791,5 +45791,158 @@
     "material": [],
     "published_at": "2026-12-13T10:00:00.000Z",
     "ingested_at": "2026-12-14T04:15:45.561Z"
+  },
+  {
+    "id": "d9d04abd-0678-449a-bda8-150f4d0aa5ac",
+    "title": "NUHAUS Pavilion",
+    "creator": "Cazorla :: Minali",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190201/nuhaus-pavilion-cazorla-minali",
+    "image_url": "https://images.adsttc.com/media/images/6b1f/27d2/1c13/4b00/01b8/a3bc/newsletter/08_NUHAUS_-_JAG_Studio_-_9145.jpg?1797203963",
+    "typology": [
+      "Landscape Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T15:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.894Z"
+  },
+  {
+    "id": "a94746e9-7389-45d7-a4e8-93d9334c2b5f",
+    "title": "Dinalba Apartment",
+    "creator": "Canoa Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190111/dinalba-apartment-canoa-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b1a/e561/1c13/4b00/01b8/9b23/newsletter/_08A2631_copyright_manuel_sa.jpg?1796924902",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T13:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.895Z"
+  },
+  {
+    "id": "650acf1f-3c5c-4eda-9b5e-4d5adc9b6693",
+    "title": "The Albatross House",
+    "creator": "MU Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189921/the-albatross-house-mu-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b16/c31f/1c13/4b00/01b8/8471/newsletter/L_Albatros-StephaneGroleau-05_copie.jpg?1796653892",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T12:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.895Z"
+  },
+  {
+    "id": "721ad391-a16c-46c1-8aad-2612e0090a1e",
+    "title": "VOLSEM - A New Layer for a Brussels Family Home",
+    "creator": "NOTAN OFFICE",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189720/volsem-a-new-layer-for-a-brussels-family-home-notan-office",
+    "image_url": "https://images.adsttc.com/media/images/6b11/91b7/1c13/4b00/01b8/780e/newsletter/NO-VOLS-0118-_StijnBollaert-HR.jpg?1796313545",
+    "typology": [
+      "Extension"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T10:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.895Z"
+  },
+  {
+    "id": "463d6d23-4d3b-4860-b5fc-9666386f5310",
+    "title": "Bee Hive Residence",
+    "creator": "Wallmakers",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190081/bee-hive-residence-wallmakers",
+    "image_url": "https://images.adsttc.com/media/images/6b1a/9a44/1c72/c96d/fef3/c1f3/newsletter/bee-hive-residence-wallmakers_4.jpg?1796905570",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T07:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.895Z"
+  },
+  {
+    "id": "2bdab9b0-f767-48f7-95ec-303cbcf84fe6",
+    "title": "A Contemporary Signature in Brick",
+    "creator": "Engel Architecten",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189717/a-contemporary-signature-in-brick-engel-architecten",
+    "image_url": "https://images.adsttc.com/media/images/6b11/9168/1c13/4b00/01b8/77a7/newsletter/SP2026-Utrechtseweg-1.jpg?1796313508",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T06:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.895Z"
+  },
+  {
+    "id": "8ed85936-34e9-49e1-8051-d8e25d6e1370",
+    "title": "TAITAAN Restaurant",
+    "creator": "Unknown Surface Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190068/taitaan-restaurant-unknown-surface-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b19/c4be/1c13/4b00/01b8/97fd/newsletter/DJI_20261020110218_0473_D.jpg?1796850928",
+    "typology": [
+      "Restaurants & Bars"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T03:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.896Z"
+  },
+  {
+    "id": "6dae89b5-9e20-4fd0-b9b0-d73851332421",
+    "title": "Interstice House",
+    "creator": "Core Design Workshop",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190036/interstice-house-core-design-workshop",
+    "image_url": "https://images.adsttc.com/media/images/6b19/7ff8/1c13/4b00/01b8/95ed/newsletter/08_CDW_IntersticeHouse_DavidYeow_001.jpg?1796833346",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T02:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.896Z"
+  },
+  {
+    "id": "db9cd553-19c5-4633-9026-6d768fa55886",
+    "title": "Jiang Deng Lu House",
+    "creator": "SHISUO design office",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190213/jiang-deng-lu-house-shisuo-design-office",
+    "image_url": "https://images.adsttc.com/media/images/6b1f/58c3/1c13/4b00/01b8/a47a/newsletter/0-Jiang_Deng_Lu_Lv_Xiaobin.jpg?1797216476",
+    "typology": [
+      "Residential Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-14T00:00:00.000Z",
+    "ingested_at": "2026-12-14T22:09:41.896Z"
   }
 ]
