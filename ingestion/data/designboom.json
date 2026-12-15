@@ -16243,5 +16243,49 @@
     "material": [],
     "published_at": "2026-12-14T08:32:32.000Z",
     "ingested_at": "2026-12-14T22:09:43.968Z"
+  },
+  {
+    "id": "f4134290-25d6-4f92-a23f-f87c59b30f88",
+    "title": "lydia xynogala traces the architecture and politics of healing in greece’s thermal baths",
+    "creator": "thomai tsimpou",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/lydia-xynogala-architecture-politics-healing-greece-thermal-baths-take-care-park-books-interview-designboom-700-500x400-22b08q85r169.jpg",
+    "typology": [
+      "architecture",
+      "interviews",
+      "ALTARS AND APPETITES",
+      "architecture in greece",
+      "architecture interviews",
+      "designboom book reports",
+      "spas and resorts"
+    ],
+    "material": [],
+    "published_at": "2026-12-15T09:15:59.000Z",
+    "ingested_at": "2026-12-15T16:33:49.470Z"
+  },
+  {
+    "id": "046cd1ff-0f91-4063-8778-eefb430afb37",
+    "title": "a century of designing the kitchen: from laboratory to altar",
+    "creator": "kat barandy",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/century-designing-kitchen-laboratory-altar-midcentury/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/century-kitchen-design-laboratory-altar-designboom-700-500x400-22b08q85r521.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "video",
+      "ALTARS AND APPETITES",
+      "kitchen design"
+    ],
+    "material": [],
+    "published_at": "2026-12-15T07:15:54.000Z",
+    "ingested_at": "2026-12-15T16:33:49.485Z"
   }
 ]
