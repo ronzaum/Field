@@ -46182,5 +46182,73 @@
     "material": [],
     "published_at": "2026-12-15T10:00:00.000Z",
     "ingested_at": "2026-12-16T07:55:32.291Z"
+  },
+  {
+    "id": "30a36716-5278-46d6-9624-d80de3c8368a",
+    "title": "House JN109",
+    "creator": "SUAV",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1031250/house-jn109-suav",
+    "image_url": "https://images.adsttc.com/media/images/6850/8d04/2d5d/8901/7dbf/ac0a/newsletter/casa-jn109-suav_4.jpg?1750109478",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T10:00:00.000Z",
+    "ingested_at": "2026-12-16T18:46:53.942Z"
+  },
+  {
+    "id": "bfe42c1f-d215-4a95-866b-e918b138aa60",
+    "title": "Jaltarang House",
+    "creator": "PMA madhushala",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190000/jaltarang-house-pma-madhushala",
+    "image_url": "https://images.adsttc.com/media/images/6b18/99ce/1c72/c96d/fef3/bb1b/newsletter/jaltarang-pma-madhushala_23.jpg?1796774401",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T07:00:00.000Z",
+    "ingested_at": "2026-12-16T18:46:53.942Z"
+  },
+  {
+    "id": "c71de003-4585-43aa-a93b-c71432b3cf58",
+    "title": "Agriturismo laWanda",
+    "creator": "studio raro",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1188318/agriturismo-lawanda-studio-raro",
+    "image_url": "https://images.adsttc.com/media/images/6af1/e8de/4ba6/4700/01d0/839d/newsletter/80_Studio_RARO_Arch_LaWanda_DJI_20260615104221_0008_D_GW.jpg?1794238803",
+    "typology": [
+      "Landscape Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T06:00:00.000Z",
+    "ingested_at": "2026-12-16T18:46:53.943Z"
+  },
+  {
+    "id": "b14584c6-a4f4-44a0-8ec4-512d412b0733",
+    "title": "Mohammed VI Foundation for Science and Health University Hospital (HUIM6)",
+    "creator": "AIA Life Designers + YLA Studio + Pictogramme",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189981/mohammed-vi-foundation-for-science-and-health-university-hospital-huim6-aia-life-designers-plus-yla-studio-plus-pictogramme",
+    "image_url": "https://images.adsttc.com/media/images/6b18/208b/1c13/4b00/01b8/8985/newsletter/1._AIA-YLA-PICTOGRAMME.jpg?1796743380",
+    "typology": [
+      "Higher Education"
+    ],
+    "material": [],
+    "published_at": "2026-12-15T06:00:00.000Z",
+    "ingested_at": "2026-12-16T18:46:53.946Z"
   }
 ]
