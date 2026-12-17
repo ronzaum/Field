@@ -16417,5 +16417,48 @@
     "material": [],
     "published_at": "2026-12-17T07:05:18.000Z",
     "ingested_at": "2026-12-17T14:11:03.851Z"
+  },
+  {
+    "id": "96f69d74-c98d-4e41-81c4-faba98407721",
+    "title": "red-and-white curtains frame steel-and-timber stalls and open-air rooms for christmas market in brno",
+    "creator": "Peer Collective",
+    "location": "Římské náměstí",
+    "country": "Czech Republic",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/red-white-curtains-steel-timber-stalls-open-air-rooms-christmas-market-brno-peer-collective-katerina-seda/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/peer-collective-katerina-seda-brno-christmas-festival-bad-habits-designboom-700-500x400-22b08q85r553.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "video",
+      "architecture in the czech republic",
+      "modular design",
+      "public art",
+      "textile and fabric art"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T19:10:26.000Z",
+    "ingested_at": "2026-12-17T19:37:13.006Z"
+  },
+  {
+    "id": "8192d209-1af2-4bea-a80e-078be9aee1e1",
+    "title": "MVRDV completes solar-covered ‘sun rock’ shaped by the path of the sun in taiwan",
+    "creator": "Y.C. Hsu Architect & Associates",
+    "location": "Changhua County",
+    "country": "Taiwan",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/MVRDV-sun-rock-changhua-taiwan-designboom-700-500x400-22b08q85r346.jpg",
+    "typology": [
+      "architecture",
+      "architecture in taiwan",
+      "MVRDV",
+      "solar power"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T17:45:30.000Z",
+    "ingested_at": "2026-12-17T19:37:13.011Z"
   }
 ]

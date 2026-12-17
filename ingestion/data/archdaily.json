@@ -46403,5 +46403,56 @@
     "material": [],
     "published_at": "2026-12-17T02:00:00.000Z",
     "ingested_at": "2026-12-17T14:11:02.815Z"
+  },
+  {
+    "id": "ab7a42d9-a36f-4663-862d-3a861db11306",
+    "title": "Saint Joseph’s Oratory of Mount Royal Welcome Pavilion",
+    "creator": "Lemay",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190492/saint-josephs-oratory-of-mount-royal-welcome-pavilion-lemay",
+    "image_url": "https://images.adsttc.com/media/images/6b23/ee7e/3da7/2700/0111/135a/newsletter/3.jpg?1797516947",
+    "typology": [
+      "Praying Room"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T12:00:00.000Z",
+    "ingested_at": "2026-12-17T19:37:11.788Z"
+  },
+  {
+    "id": "fc7930ec-1b2e-40c1-b46c-fb37cb938dbc",
+    "title": "Guesthouse and National Monument",
+    "creator": "De Nieuwe Context",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1019853/guesthouse-and-national-monument-de-nieuwe-context",
+    "image_url": "https://images.adsttc.com/media/images/66bf/4afd/2e7d/e40e/aba9/4f9a/newsletter/guesthouse-and-national-monument-de-nieuwe-context_15.jpg?1723812629",
+    "typology": [
+      "House Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T10:00:00.000Z",
+    "ingested_at": "2026-12-17T19:37:11.788Z"
+  },
+  {
+    "id": "611132fd-f78e-4073-b86f-e22bc5f7fb78",
+    "title": "De Blikvanger - Corten Steel Housing Block",
+    "creator": "Bureau Fraai + Grosfeld Bekkers  van der Velde Architecten",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190180/de-blikvanger-corten-steel-housing-block-bureau-fraai-plus-grosfeld-bekkers-van-der-velde-architecten",
+    "image_url": "https://images.adsttc.com/media/images/6b1c/0f33/1c13/4b00/01b8/a282/newsletter/02_De_Blikvanger_Bureau_Fraai_Grosfeld_Bekkers_van_der_Velde_Architecten_08_3000x2000.jpg?1797001032",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T06:00:00.000Z",
+    "ingested_at": "2026-12-17T19:37:11.789Z"
   }
 ]
