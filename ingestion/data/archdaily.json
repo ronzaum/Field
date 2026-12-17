@@ -46250,5 +46250,56 @@
     "material": [],
     "published_at": "2026-12-15T06:00:00.000Z",
     "ingested_at": "2026-12-16T18:46:53.946Z"
+  },
+  {
+    "id": "3e8ff991-d18a-4315-b95c-054caad2c5ff",
+    "title": "Loma Sagrada House",
+    "creator": "Salagnac Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1013430/loma-sagrada-house-salagnac-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/65ce/5bc1/b451/ce25/8c47/2a52/newsletter/casa-loma-sagrada-salagnac-arquitectos_1.jpg?1708022781",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T15:00:00.000Z",
+    "ingested_at": "2026-12-17T00:48:40.670Z"
+  },
+  {
+    "id": "4b90d0e7-2e4a-459e-b46b-11bdff9e5933",
+    "title": "House in the City 02",
+    "creator": "JAPA Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190356/house-in-the-city-02-japa-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b21/2b41/79c5/e801/8ad1/b0a9/newsletter/casa-na-cidade-02-japa-studio_7.jpg?1797335897",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T13:00:00.000Z",
+    "ingested_at": "2026-12-17T00:48:40.670Z"
+  },
+  {
+    "id": "eb6c331c-2b16-42ce-b9d2-53703e3c2989",
+    "title": "Full House",
+    "creator": "Leckie Studio Architecture + Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190120/full-house-leckie-studio-architecture-plus-design",
+    "image_url": "https://images.adsttc.com/media/images/6b21/f9bc/992e/6101/899e/a0c2/newsletter/full-house-leckie-studio-architecture-plus-design_12.jpg?1797388746",
+    "typology": [
+      "Housing"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T12:00:00.000Z",
+    "ingested_at": "2026-12-17T00:48:40.671Z"
   }
 ]

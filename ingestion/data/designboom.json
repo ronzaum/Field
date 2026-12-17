@@ -16329,5 +16329,49 @@
     "material": [],
     "published_at": "2026-12-16T09:35:56.000Z",
     "ingested_at": "2026-12-16T18:46:54.980Z"
+  },
+  {
+    "id": "a780e893-553e-4d41-9565-eb3d105bdc0d",
+    "title": "inside shigeru ban’s self-designed retrospective at his own museum in france",
+    "creator": "Shigeru Ban",
+    "location": "Metz",
+    "country": "France",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/shigeru-ban-retrospective-france-centre-pompidou-metz-building-better-world/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/shigeru-ban-building-better-world-centre-pompidou-metz-exhibition-designboom-700-500x400-22b08q85r420.jpg",
+    "typology": [
+      "architecture",
+      "architecture in france",
+      "architecture in japan",
+      "centre pompidou",
+      "exhibitions",
+      "shigeru ban"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T21:35:20.000Z",
+    "ingested_at": "2026-12-17T00:48:41.824Z"
+  },
+  {
+    "id": "f89f023b-da25-457b-85a7-b8c4ab86fef1",
+    "title": "the perfect prefab house? this 102-year-old greek architect takes on the challenge",
+    "creator": "Nicos Valsamakis",
+    "location": "Metropolitan Expo",
+    "country": "Greece",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/nicos-valsamakis-prefabricated-modular-house-architect-show-athens-greece-designboom-1-500x400-22b08q85r671.jpg",
+    "typology": [
+      "architecture",
+      "architecture in greece",
+      "architecture interviews",
+      "modular design",
+      "prefabricated homes and buildings",
+      "residential architecture and interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T20:58:10.000Z",
+    "ingested_at": "2026-12-17T00:48:41.834Z"
   }
 ]
