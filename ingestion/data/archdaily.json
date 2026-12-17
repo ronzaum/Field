@@ -46301,5 +46301,39 @@
     "material": [],
     "published_at": "2026-12-16T12:00:00.000Z",
     "ingested_at": "2026-12-17T00:48:40.671Z"
+  },
+  {
+    "id": "79d4d926-4453-46bc-af50-1eeca858a993",
+    "title": "LUNER Coffee",
+    "creator": "LZA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190362/luner-coffee-lza",
+    "image_url": "https://images.adsttc.com/media/images/6b22/3a92/6815/5500/01df/fada/newsletter/1.jpg?1797405350",
+    "typology": [
+      "Hospitality Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T00:00:00.000Z",
+    "ingested_at": "2026-12-17T06:58:55.528Z"
+  },
+  {
+    "id": "0233555c-9517-4ef2-83b6-418e88149125",
+    "title": "House in Casilda",
+    "creator": "hg arquitecto",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1067594/house-in-casilda-hg-arquitecto",
+    "image_url": "https://images.adsttc.com/media/images/67f0/4819/2936/7001/88d6/c701/newsletter/casa-en-casilda-hg-arquitecto_2.jpg?1743800410",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-16T19:00:00.000Z",
+    "ingested_at": "2026-12-17T06:58:55.528Z"
   }
 ]
