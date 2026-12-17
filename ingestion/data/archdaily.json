@@ -46454,5 +46454,39 @@
     "material": [],
     "published_at": "2026-12-17T06:00:00.000Z",
     "ingested_at": "2026-12-17T19:37:11.789Z"
+  },
+  {
+    "id": "e4ca3078-86b3-493e-b362-3c6342b76dd4",
+    "title": "Yvyrupa Cabins for a Hotel in Cerrito",
+    "creator": "SD+A",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1025046/yvyrupa-cabins-for-a-hotel-in-cerrito-sd-plus-a",
+    "image_url": "https://images.adsttc.com/media/images/6758/d855/1ae9/7201/87e2/e6cd/newsletter/yvyrupa-cabanas-para-hotel-en-cerrito-sd-plus-a_4.jpg?1733875853",
+    "typology": [
+      "Cabins & Lodges"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T15:00:00.000Z",
+    "ingested_at": "2026-12-17T23:27:35.791Z"
+  },
+  {
+    "id": "7713f6ca-5322-4b3a-8c58-349df19238ef",
+    "title": "Mario Franco House",
+    "creator": "Ana Sawaia Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190433/mario-franco-house-ana-sawaia-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b23/d68a/3da7/2700/0111/10f8/newsletter/DJI_20260722104933_0855_D.jpg-EdM.jpg?1797511081",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T13:00:00.000Z",
+    "ingested_at": "2026-12-17T23:27:35.791Z"
   }
 ]
