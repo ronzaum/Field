@@ -46335,5 +46335,73 @@
     "material": [],
     "published_at": "2026-12-16T19:00:00.000Z",
     "ingested_at": "2026-12-17T06:58:55.528Z"
+  },
+  {
+    "id": "58a34fec-e452-4787-8791-ace75e30e93a",
+    "title": "Gut Angerhof – Horse Stables",
+    "creator": "adpa",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190041/gut-angerhof-horse-stables-adpa",
+    "image_url": "https://images.adsttc.com/media/images/6b19/a070/1c13/4b00/01b8/962c/newsletter/adpa_005-1_Gut-Angerhof_21_2006_SimonBurko.jpg?1796841647",
+    "typology": [
+      "Sports Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T07:00:00.000Z",
+    "ingested_at": "2026-12-17T14:11:02.814Z"
+  },
+  {
+    "id": "9bb139eb-08cc-4759-8dd5-ae10c8390353",
+    "title": "De Blikvanger - Corten Steel Housing Block",
+    "creator": "Bureau Fraai + Grosfeld van der Velde Architecten",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190180/de-blikvanger-corten-steel-housing-block-bureau-fraai-plus-grosfeld-van-der-velde-architecten",
+    "image_url": "https://images.adsttc.com/media/images/6b1c/0f33/1c13/4b00/01b8/a282/newsletter/02_De_Blikvanger_Bureau_Fraai_Grosfeld_Bekkers_van_der_Velde_Architecten_08_3000x2000.jpg?1797001032",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T06:00:00.000Z",
+    "ingested_at": "2026-12-17T14:11:02.815Z"
+  },
+  {
+    "id": "f189d1f2-52dc-45b3-a4cf-530f6068039b",
+    "title": "Ban Long School",
+    "creator": "1+1>2 Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190284/ban-long-school-1-plus-1-2-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b22/884f/79c5/e801/8ad1/b49d/newsletter/ban-long-school-1-plus-1-2-architects_21.jpg?1797425273",
+    "typology": [
+      "Schools"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T03:00:00.000Z",
+    "ingested_at": "2026-12-17T14:11:02.815Z"
+  },
+  {
+    "id": "c24c66ee-0cf0-4102-bf99-6cc059e79518",
+    "title": "Three Clinics Built out of Bamboo in Conflict",
+    "creator": "Blue Temple",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190370/three-clinics-built-out-of-bamboo-in-conflict-blue-temple",
+    "image_url": "https://images.adsttc.com/media/images/6b22/65ba/79c5/e801/8ad1/b41a/newsletter/three-clinics-built-out-of-bamboo-in-conflict-blue-temple_3.jpg?1797416575",
+    "typology": [
+      "Sustainability"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T02:00:00.000Z",
+    "ingested_at": "2026-12-17T14:11:02.815Z"
   }
 ]

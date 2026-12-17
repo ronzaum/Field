@@ -16373,5 +16373,49 @@
     "material": [],
     "published_at": "2026-12-16T20:58:10.000Z",
     "ingested_at": "2026-12-17T00:48:41.834Z"
+  },
+  {
+    "id": "24e5f936-20c2-4914-8e99-b41dda3da3be",
+    "title": "stefano boeri wraps 1980s brussels office building in 3,000 plants",
+    "creator": "Stefano Boeri Architetti",
+    "location": "Sint-Lambrechts-Woluwe",
+    "country": "Belgium",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest-designboom-700-500x400-22b08q85r507.jpg",
+    "typology": [
+      "architecture",
+      "architecture in belgium",
+      "facades",
+      "residential architecture and interiors",
+      "stefano boeri"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T08:45:46.000Z",
+    "ingested_at": "2026-12-17T14:11:03.843Z"
+  },
+  {
+    "id": "8c47044e-c3e4-43ce-aaaf-20b86761c69a",
+    "title": "discarded bottle caps, milk jugs, and industrial pallets become reconfigurable public pavilion in atlanta",
+    "creator": "Pre- and Post-",
+    "location": "LOOP",
+    "country": "USA",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/discarded-bottle-caps-milk-jugs-industrial-pallets-reconfigurable-public-pavilion-atlanta-shade-commons-pre-and-post/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/atlanta-shade-commons-reconfigurable-public-pavilion-waste-pre-and-post-designboom-700-500x400-22b08q85r616.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in the US",
+      "modular design",
+      "recycled plastic architecture",
+      "recycling",
+      "temporary pavilions"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T07:05:18.000Z",
+    "ingested_at": "2026-12-17T14:11:03.851Z"
   }
 ]
