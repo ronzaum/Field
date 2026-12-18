@@ -46573,5 +46573,56 @@
     "material": [],
     "published_at": "2026-12-17T19:00:00.000Z",
     "ingested_at": "2026-12-18T11:01:14.773Z"
+  },
+  {
+    "id": "f8ff4fde-b091-4d00-97b8-272e5eb41da4",
+    "title": "Hortensia Herrero Art Center",
+    "creator": "ERRE",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1013611/hortensia-herrero-art-center-erre-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/65d8/a154/d898/3c20/5b2d/56b9/newsletter/centro-de-arte-hortensia-herrero-erre-arquitectura_27.jpg?1708695934",
+    "typology": [
+      "Extension"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T10:00:00.000Z",
+    "ingested_at": "2026-12-18T17:33:16.163Z"
+  },
+  {
+    "id": "f0d4ae4f-8b8f-498a-a6c3-af4f04cd2234",
+    "title": "Centro Direzionale Metro Station",
+    "creator": "EMBT Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190098/centro-direzionale-metro-station-embt-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b1a/db05/205a/8d20/e151/4678/newsletter/centro-direzionale-metro-station-embt-architects_5.jpg?1796922127",
+    "typology": [
+      "Train Station"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T07:00:00.000Z",
+    "ingested_at": "2026-12-18T17:33:16.164Z"
+  },
+  {
+    "id": "a2d798a7-908d-4c8b-bcb6-cb1d789a12b2",
+    "title": "Leuven Bioscience Centre",
+    "creator": "Proof of the Sum + SVR-ARCHITECTS",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190039/leuven-bioscience-centre-proof-of-the-sum-plus-svr-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b19/73cb/205a/8d67/b936/4ec0/newsletter/leuven-bioscience-centre-proof-of-the-sum-plus-svr-architects_4.jpg?1796830162",
+    "typology": [
+      "Sustainability"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T06:00:00.000Z",
+    "ingested_at": "2026-12-18T17:33:16.164Z"
   }
 ]
