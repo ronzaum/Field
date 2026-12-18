@@ -46488,5 +46488,22 @@
     "material": [],
     "published_at": "2026-12-17T13:00:00.000Z",
     "ingested_at": "2026-12-17T23:27:35.791Z"
+  },
+  {
+    "id": "7894f16e-577e-42c6-86d4-894a5d4544f3",
+    "title": "Grama House",
+    "creator": "Studio Arthur Casas",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190453/grama-house-studio-arthur-casas",
+    "image_url": "https://images.adsttc.com/media/images/6b1b/03f0/1c13/4b00/01b8/9e32/newsletter/Grama_House__18_.jpg?1796932699",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-17T17:00:00.000Z",
+    "ingested_at": "2026-12-18T04:45:53.657Z"
   }
 ]
