@@ -46624,5 +46624,56 @@
     "material": [],
     "published_at": "2026-12-18T06:00:00.000Z",
     "ingested_at": "2026-12-18T17:33:16.164Z"
+  },
+  {
+    "id": "85108d45-73c3-4069-b3ad-65ac389ae8b0",
+    "title": "Villas Rosavento TH",
+    "creator": "TARA Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190208/villas-rosavento-th-tara-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/6b1f/2842/1c13/4b00/01b8/a3e0/newsletter/Rosavento-_02.jpg?1797204077",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T15:00:00.000Z",
+    "ingested_at": "2026-12-18T21:44:56.975Z"
+  },
+  {
+    "id": "e423e844-d05c-4d16-8a68-12454ff64506",
+    "title": "Sacavém Building",
+    "creator": "ÔCO",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190234/sacavem-building-oco",
+    "image_url": "https://images.adsttc.com/media/images/6b1f/ff95/6815/5500/01df/ed9b/newsletter/O_coEdifi_cioSacave_mLTA0103.jpg?1797259204",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T13:00:00.000Z",
+    "ingested_at": "2026-12-18T21:44:56.975Z"
+  },
+  {
+    "id": "39ed5a73-c8e9-42b0-80fe-fbd44ce7f909",
+    "title": "Waterview House",
+    "creator": "The Ranch Mine",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190571/waterview-house-the-ranch-mine",
+    "image_url": "https://images.adsttc.com/media/images/6b25/3f3f/3184/a500/0113/937d/newsletter/The_Ranch_Mine_-_Waterview_-_6.jpg?1797603232",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T12:00:00.000Z",
+    "ingested_at": "2026-12-18T21:44:56.975Z"
   }
 ]
