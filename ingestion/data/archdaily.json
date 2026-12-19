@@ -46675,5 +46675,39 @@
     "material": [],
     "published_at": "2026-12-18T12:00:00.000Z",
     "ingested_at": "2026-12-18T21:44:56.975Z"
+  },
+  {
+    "id": "6b651ec4-3513-4595-94ad-a7e7d8156250",
+    "title": "Gran Colombiano Park",
+    "creator": "DARP - De Arquitectura y Paisaje",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/997454/gran-colombiano-park-darp-de-arquitectura-y-paisaje",
+    "image_url": "https://images.adsttc.com/media/images/638f/d3f6/4a44/6001/71ca/025b/newsletter/parque-gran-colombiano-darp-de-arquitectura-y-paisaje_8.jpg?1670370323",
+    "typology": [
+      "Park"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T19:00:00.000Z",
+    "ingested_at": "2026-12-19T01:04:54.573Z"
+  },
+  {
+    "id": "c06f30d8-1482-43d6-82ec-36f5606f8c18",
+    "title": "Mirante Annex",
+    "creator": "Siqueira + Azul Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190468/mirante-annex-siqueira-plus-azul-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b23/e379/3da7/2700/0111/123e/newsletter/Anexo_do_Mirante_02.jpg?1797514302",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-18T17:00:00.000Z",
+    "ingested_at": "2026-12-19T01:04:54.573Z"
   }
 ]
