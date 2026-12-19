@@ -46743,5 +46743,56 @@
     "material": [],
     "published_at": "2026-12-19T10:00:00.000Z",
     "ingested_at": "2026-12-19T18:12:43.071Z"
+  },
+  {
+    "id": "ef9c33b5-31f4-431f-96cd-e9dbbc192652",
+    "title": "RF House",
+    "creator": "Sommet + Enciam",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1025257/rf-house-sommet-plus-enciam",
+    "image_url": "https://images.adsttc.com/media/images/66fa/246f/2684/7b14/f174/073c/newsletter/casa-rf-sommet-plus-enciam_17.jpg?1727669425",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T16:00:00.000Z",
+    "ingested_at": "2026-12-19T21:57:09.153Z"
+  },
+  {
+    "id": "2ccbd6a4-0e4c-4b8e-a3d8-5e7a10d36e2f",
+    "title": "Private Clinic in Anif",
+    "creator": "Steiner Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1012816/private-clinic-in-anif-steiner-architecture",
+    "image_url": "https://images.adsttc.com/media/images/65ba/cce7/11de/4837/dc2e/f73f/newsletter/private-clinic-in-anif-steiner-architecture_4.jpg?1706741042",
+    "typology": [
+      "clinic"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T15:00:00.000Z",
+    "ingested_at": "2026-12-19T21:57:09.154Z"
+  },
+  {
+    "id": "f0a4309c-1d36-46a3-a922-7e6ccb534f20",
+    "title": "Julião Sarmento Pavilion",
+    "creator": "Carrilho da Graça Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190528/juliao-sarmento-pavilion-carrilho-da-graca-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/6b23/ee58/3da7/2700/0111/133c/newsletter/FA_02.jpg?1797516937",
+    "typology": [
+      "visual arts center"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T13:00:00.000Z",
+    "ingested_at": "2026-12-19T21:57:09.154Z"
   }
 ]
