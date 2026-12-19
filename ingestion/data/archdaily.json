@@ -46709,5 +46709,22 @@
     "material": [],
     "published_at": "2026-12-18T17:00:00.000Z",
     "ingested_at": "2026-12-19T01:04:54.573Z"
+  },
+  {
+    "id": "26225093-35e9-4227-8892-53b7f8c2bf26",
+    "title": "Casolare B",
+    "creator": "arcangeli studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190154/casolare-b-arcangeli-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b1b/ea0e/1c13/4b00/01b8/a137/newsletter/1864_01.jpg?1796991524",
+    "typology": [
+      "Restoration"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T06:00:00.000Z",
+    "ingested_at": "2026-12-19T13:56:50.904Z"
   }
 ]

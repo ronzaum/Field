@@ -2221,5 +2221,24 @@
     "material": [],
     "published_at": "2026-12-17T08:00:00.000Z",
     "ingested_at": "2026-12-17T14:11:03.082Z"
+  },
+  {
+    "id": "51743f08-8fbd-4d29-a437-e0796988d59f",
+    "title": "Street bisects limestone-clad conference centre in Nîmes",
+    "creator": "3XN",
+    "location": "Conference centres",
+    "country": "France",
+    "year": null,
+    "source": "dezeen",
+    "source_url": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_sq-1024x1024.jpg",
+    "typology": [
+      "Architecture",
+      "3XN",
+      "Limestone"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T11:00:00.000Z",
+    "ingested_at": "2026-12-19T13:56:51.089Z"
   }
 ]

@@ -16482,5 +16482,29 @@
     "material": [],
     "published_at": "2026-12-18T07:15:15.000Z",
     "ingested_at": "2026-12-18T11:01:15.968Z"
+  },
+  {
+    "id": "033a582e-695a-4c41-b8ac-ab252623ff8b",
+    "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+    "creator": "CAN",
+    "location": "Catford",
+    "country": "UK",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/can-catford-london-house-tropicalia-designboom-700-500x400-22b08q85r336.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in london",
+      "brick architecture",
+      "concrete architecture and design",
+      "renovation and restoration architecture and design",
+      "residential architecture and interiors",
+      "wood and timber architecture and design"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T08:45:15.000Z",
+    "ingested_at": "2026-12-19T13:56:51.695Z"
   }
 ]
