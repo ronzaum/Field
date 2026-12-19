@@ -46726,5 +46726,22 @@
     "material": [],
     "published_at": "2026-12-19T06:00:00.000Z",
     "ingested_at": "2026-12-19T13:56:50.904Z"
+  },
+  {
+    "id": "3b756643-9d14-4c56-ae94-5dd47297a1a0",
+    "title": "An Open Archive",
+    "creator": "Studio Puglisi",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190299/an-open-archive-studio-puglisi",
+    "image_url": "https://images.adsttc.com/media/images/6b21/1ee5/6815/5500/01df/f3b1/newsletter/ArchMemory_Domus_006_exW.jpg?1797332771",
+    "typology": [
+      "Museum & Exhibition Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T10:00:00.000Z",
+    "ingested_at": "2026-12-19T18:12:43.071Z"
   }
 ]
