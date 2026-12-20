@@ -46811,5 +46811,22 @@
     "material": [],
     "published_at": "2026-12-19T17:00:00.000Z",
     "ingested_at": "2026-12-20T00:42:40.728Z"
+  },
+  {
+    "id": "dc0d3fa2-1c84-4494-96a3-29a187b81c3e",
+    "title": "Alkhalili Concrete house",
+    "creator": "Studio Hilal Zarzour",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189536/alkhalili-concrete-house-studio-hilal-zarzour",
+    "image_url": "https://images.adsttc.com/media/images/6b0e/e1ff/3a16/4b00/0109/3dec/newsletter/26.jpg?1796137641",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T21:00:00.000Z",
+    "ingested_at": "2026-12-20T05:58:30.810Z"
   }
 ]
