@@ -46862,5 +46862,22 @@
     "material": [],
     "published_at": "2026-12-20T06:00:00.000Z",
     "ingested_at": "2026-12-20T17:09:33.386Z"
+  },
+  {
+    "id": "5fa0a871-0088-43a4-8c7c-860e31b3c419",
+    "title": "Bossa Building",
+    "creator": "ARCHITECTS OFFICE",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190575/bossa-building-architects-office",
+    "image_url": "https://images.adsttc.com/media/images/6b19/45f6/1c72/c96d/fef3/bc76/newsletter/edificio-bossa-architects-office_15.jpg?1796818432",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-20T13:00:00.000Z",
+    "ingested_at": "2026-12-20T21:19:42.036Z"
   }
 ]
