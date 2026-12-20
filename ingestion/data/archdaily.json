@@ -46794,5 +46794,22 @@
     "material": [],
     "published_at": "2026-12-19T13:00:00.000Z",
     "ingested_at": "2026-12-19T21:57:09.154Z"
+  },
+  {
+    "id": "861bf434-9d41-4714-b658-afd11f0a821e",
+    "title": "Whiteleaf Office",
+    "creator": "ARK-architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190570/whiteleaf-office-ark-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b25/4641/b201/a301/8a6b/fa4c/newsletter/whiteleaf-office-ark-architecture_15.jpg?1797604950",
+    "typology": [
+      "Offices"
+    ],
+    "material": [],
+    "published_at": "2026-12-19T17:00:00.000Z",
+    "ingested_at": "2026-12-20T00:42:40.728Z"
   }
 ]
