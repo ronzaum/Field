@@ -46828,5 +46828,39 @@
     "material": [],
     "published_at": "2026-12-19T21:00:00.000Z",
     "ingested_at": "2026-12-20T05:58:30.810Z"
+  },
+  {
+    "id": "dbfa0f70-8b4f-4038-9e0f-a9ec9f1e3c68",
+    "title": "Kreisler Frankfurt",
+    "creator": "Architektenkontor Faller + Krück works GmbH",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190297/kreisler-frankfurt-architektenkontor-faller-plus-kruck-works-gmbh",
+    "image_url": "https://images.adsttc.com/media/images/6b21/1cb9/6815/5500/01df/f37e/newsletter/Architektenkontor_Kreisler_Lars-Gruber-01.jpg?1797332183",
+    "typology": [
+      "Office buildings"
+    ],
+    "material": [],
+    "published_at": "2026-12-20T10:00:00.000Z",
+    "ingested_at": "2026-12-20T17:09:33.386Z"
+  },
+  {
+    "id": "1c179eed-8bbe-49df-8f4e-93826128f2c2",
+    "title": "AUGUST Bakery & Espresso Bar",
+    "creator": "anna podroužková architekti",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190305/august-bakery-and-espresso-bar-anna-podrouzkova-architekti",
+    "image_url": "https://images.adsttc.com/media/images/6b21/30c1/6815/5500/01df/f3df/newsletter/05_anna_august__simonahorakova.jpg?1797337345",
+    "typology": [
+      "Coffee Shop Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-20T06:00:00.000Z",
+    "ingested_at": "2026-12-20T17:09:33.386Z"
   }
 ]
