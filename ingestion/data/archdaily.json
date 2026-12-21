@@ -46947,5 +46947,90 @@
     "material": [],
     "published_at": "2026-12-20T21:00:00.000Z",
     "ingested_at": "2026-12-21T07:08:07.449Z"
+  },
+  {
+    "id": "3a02433f-193b-4b0f-aa3b-59c233c08834",
+    "title": "Agrosys",
+    "creator": "Espírito Santo Arquitetos Associados",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/871249/agrosys-espirito-santo-arquitetos-associados",
+    "image_url": "https://images.adsttc.com/media/images/5918/936f/e58e/cea8/b300/0173/newsletter/feateure_image.jpg?1494782803",
+    "typology": [
+      "Office buildings"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T11:00:00.000Z",
+    "ingested_at": "2026-12-21T17:43:45.302Z"
+  },
+  {
+    "id": "2f3e03bd-dddf-49ea-8870-c6b784231a83",
+    "title": "Awai no Ya House",
+    "creator": "Nobuyasu Hattori + Shota Koga",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190372/awai-no-ya-house-nobuyasu-hattori-plus-shota-koga",
+    "image_url": "https://images.adsttc.com/media/images/6b22/6ebe/992e/6101/899e/a170/newsletter/awai-no-ya-nobuyasu-hattori-plus-shota-koga_2.jpg?1797418703",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T07:00:00.000Z",
+    "ingested_at": "2026-12-21T17:43:45.302Z"
+  },
+  {
+    "id": "38989bff-4711-41b7-882a-c58593ef12c5",
+    "title": "Kennedy School Complex in Lyon, France",
+    "creator": "Tectoniques",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190440/kennedy-school-complex-in-lyon-france-tectoniques",
+    "image_url": "https://images.adsttc.com/media/images/6b23/db0e/3da7/2700/0111/114e/newsletter/06-TECTONIQUES_KENNEDY__MVerret_0726-libre_de_droits.jpg?1797511975",
+    "typology": [
+      "Schools"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T06:00:00.000Z",
+    "ingested_at": "2026-12-21T17:43:45.303Z"
+  },
+  {
+    "id": "0c24135d-0cb5-4891-83da-a47056ae41f7",
+    "title": "House of Liquid Light",
+    "creator": "Craft Narrative",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190138/house-of-liquid-light-craft-narrative",
+    "image_url": "https://images.adsttc.com/media/images/6b1b/363e/1c72/c908/40da/b4ed/newsletter/house-of-liquid-light-craft-narrative_7.jpg?1796945489",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T03:00:00.000Z",
+    "ingested_at": "2026-12-21T17:43:45.303Z"
+  },
+  {
+    "id": "3d1370d8-1cd2-45dc-9dec-7427b0a5ed50",
+    "title": "Musalla Al Nakheel (Taqleem)",
+    "creator": "Rasha Saffarini",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190572/musalla-al-nakheel-taqleem-rasha-saffarini",
+    "image_url": "https://images.adsttc.com/media/images/6b25/4211/3184/a500/0113/939b/newsletter/2026_Nov_Taqleem_Selects-1.jpg?1797603948",
+    "typology": [
+      "Religious Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T02:00:00.000Z",
+    "ingested_at": "2026-12-21T17:43:45.303Z"
   }
 ]
