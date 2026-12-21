@@ -46879,5 +46879,39 @@
     "material": [],
     "published_at": "2026-12-20T13:00:00.000Z",
     "ingested_at": "2026-12-20T21:19:42.036Z"
+  },
+  {
+    "id": "b08cab59-8e98-42fb-b63e-83c826e89b4e",
+    "title": "Pavilion of Memory",
+    "creator": "Sthapotik",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190057/pavilion-of-memory-sthapotik",
+    "image_url": "https://images.adsttc.com/media/images/6b19/bfd2/1c13/4b00/01b8/96bc/newsletter/1.jpg?1796849647",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-20T17:00:00.000Z",
+    "ingested_at": "2026-12-21T00:59:49.322Z"
+  },
+  {
+    "id": "bcddab8f-66aa-4772-8a8b-29bd99be37a7",
+    "title": "Mezquite Apartments",
+    "creator": "VOID Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190607/mezquite-apartments-void-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b27/f6b7/3184/a500/0113/953a/newsletter/MEZQUITE_Foto-02.jpg?1797781208",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-20T16:00:00.000Z",
+    "ingested_at": "2026-12-21T00:59:49.322Z"
   }
 ]
