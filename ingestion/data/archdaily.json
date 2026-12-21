@@ -46913,5 +46913,39 @@
     "material": [],
     "published_at": "2026-12-20T16:00:00.000Z",
     "ingested_at": "2026-12-21T00:59:49.322Z"
+  },
+  {
+    "id": "b764cf69-5395-4522-ae28-dd399691928b",
+    "title": "Chillmore Wuhan Tiandi Store",
+    "creator": "Think in Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190533/chillmore-wuhan-tiandi-store-think-in-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b24/d446/3184/a500/0113/90b7/newsletter/Daytime_Exterior_02_Xianspace.jpg?1797576388",
+    "typology": [
+      "Interior Design"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T00:00:00.000Z",
+    "ingested_at": "2026-12-21T07:08:07.449Z"
+  },
+  {
+    "id": "19a0092e-e2fa-465b-a94b-6d7920c0606f",
+    "title": "Sasso Nero House",
+    "creator": "buck&simple",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190601/sasso-nero-house-buck-and-simple",
+    "image_url": "https://images.adsttc.com/media/images/6b25/b6ac/b201/a301/8a6b/fbc7/newsletter/sasso-nero-buck-and-simple_2.jpg?1797633746",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-20T21:00:00.000Z",
+    "ingested_at": "2026-12-21T07:08:07.449Z"
   }
 ]
