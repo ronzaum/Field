@@ -47100,5 +47100,56 @@
     "material": [],
     "published_at": "2026-12-21T12:00:00.000Z",
     "ingested_at": "2026-12-22T00:15:19.972Z"
+  },
+  {
+    "id": "55172efb-43c7-464f-998f-1e2434649c20",
+    "title": "Aamrah House",
+    "creator": "N&RD",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189984/aamrah-house-n-and-rd",
+    "image_url": "https://images.adsttc.com/media/images/6b18/4f28/1c13/4b00/01b8/89b3/newsletter/1._Turtle_Arts_Photography____2_.jpg?1796755272",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T02:00:00.000Z",
+    "ingested_at": "2026-12-22T07:25:15.160Z"
+  },
+  {
+    "id": "bd6a46a7-ece6-4fa0-9379-aa5d5c74896e",
+    "title": "ARCH & BENCH: Adaptive Reuse of Mock-Up Walls",
+    "creator": "2×2 Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190537/arch-and-bench-adaptive-reuse-of-mock-up-walls-2x2-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b24/e258/3184/a500/0113/90f3/newsletter/P02_Front_view_of_the_arcade___Luo_Lianbi.jpg?1797579439",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T00:00:00.000Z",
+    "ingested_at": "2026-12-22T07:25:15.160Z"
+  },
+  {
+    "id": "822153aa-ea4c-432f-8ed8-7fe0af2beafa",
+    "title": "Guido House",
+    "creator": "MASA + BA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190689/guido-house-masa-plus-ba",
+    "image_url": "https://images.adsttc.com/media/images/6b29/694a/3184/a500/0113/9b61/newsletter/schapochnik_513_guido_005_media.jpg?1797876064",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T19:00:00.000Z",
+    "ingested_at": "2026-12-22T07:25:15.161Z"
   }
 ]
