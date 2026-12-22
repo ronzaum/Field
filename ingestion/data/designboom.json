@@ -16546,5 +16546,25 @@
     "material": [],
     "published_at": "2026-12-21T21:35:56.000Z",
     "ingested_at": "2026-12-22T00:15:21.103Z"
+  },
+  {
+    "id": "6a527a73-37b2-4262-aa44-5c3174b0856d",
+    "title": "designboom readers mark 2026: meet the architecture winners voted by our community",
+    "creator": "tim spears",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/designboom-readers-mark-2026-architecture-winners/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/architecture_thumb_700x560-500x400-22b08q85r670.jpg",
+    "typology": [
+      "architecture",
+      "highlights",
+      "readers",
+      "designboom readers mark 2026 nominees and winners"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T10:55:52.000Z",
+    "ingested_at": "2026-12-22T15:41:02.659Z"
   }
 ]

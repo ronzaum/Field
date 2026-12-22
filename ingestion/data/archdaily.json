@@ -47151,5 +47151,56 @@
     "material": [],
     "published_at": "2026-12-21T19:00:00.000Z",
     "ingested_at": "2026-12-22T07:25:15.161Z"
+  },
+  {
+    "id": "64ba8f26-5a47-44c4-9e35-7d2668ae1bc7",
+    "title": "Centre des Congrès de Nîmes",
+    "creator": "3XN + GXN + Chabanne",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190407/centre-des-congres-de-nimes-3xn-plus-gxn-plus-chabanne",
+    "image_url": "https://images.adsttc.com/media/images/6b22/f1f4/5557/cb01/8a6a/12ea/newsletter/centre-des-congres-de-nimes-3xn-plus-gxn_2.jpg?1797452331",
+    "typology": [
+      "Public Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T07:00:00.000Z",
+    "ingested_at": "2026-12-22T15:41:01.615Z"
+  },
+  {
+    "id": "46747a00-e895-4657-92f6-ee6a9656ff1f",
+    "title": "Bather’s Cabin",
+    "creator": "Built Works",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190017/bathers-cabin-built-works",
+    "image_url": "https://images.adsttc.com/media/images/6b19/2e07/1c13/4b00/01b8/8c55/newsletter/BATHERS_TEASERS-5_WG.jpg?1796812447",
+    "typology": [
+      "Cabins & Lodges"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T06:00:00.000Z",
+    "ingested_at": "2026-12-22T15:41:01.615Z"
+  },
+  {
+    "id": "21de1581-c100-491f-a74f-b57b82f7611f",
+    "title": "Baat Boutique Hotel and Tarn Restaurant Ayutthaya",
+    "creator": "BodinChapa Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190641/baat-boutique-hotel-and-tarn-restaurant-ayutthaya-bodinchapa-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b29/37ef/3184/a500/0113/97f6/newsletter/B05_Witsawarut_Kekina.jpg?1797863436",
+    "typology": [
+      "Restaurants & Bars"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T03:00:00.000Z",
+    "ingested_at": "2026-12-22T15:41:01.615Z"
   }
 ]
