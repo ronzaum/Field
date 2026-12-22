@@ -47032,5 +47032,73 @@
     "material": [],
     "published_at": "2026-12-21T02:00:00.000Z",
     "ingested_at": "2026-12-21T17:43:45.303Z"
+  },
+  {
+    "id": "c1e20ada-bc6a-4537-8c4f-95e1209a0ffc",
+    "title": "Baroneza House",
+    "creator": "Studio Arthur Casas",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190511/baroneza-house-studio-arthur-casas",
+    "image_url": "https://images.adsttc.com/media/images/6b1b/03f4/1c13/4b00/01b8/9e56/newsletter/Baroneza_House_-_Studio_Arthur_Casas__16_.jpg?1796933498",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T17:00:00.000Z",
+    "ingested_at": "2026-12-22T00:15:19.971Z"
+  },
+  {
+    "id": "ef3a037c-9521-454c-a659-84207ce458e6",
+    "title": "El Jaguar Park",
+    "creator": "Colectivo C733",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190658/el-jaguar-park-colectivo-c733",
+    "image_url": "https://images.adsttc.com/media/images/6b29/4ffa/5068/a63b/4bff/2fc0/newsletter/parque-el-jaguar-colectivo-c733_1.jpg?1797869579",
+    "typology": [
+      "Park"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T15:00:00.000Z",
+    "ingested_at": "2026-12-22T00:15:19.971Z"
+  },
+  {
+    "id": "1ae9e1ab-4ea7-4da9-aaa9-23717f85bdf8",
+    "title": "Cortegaça Funeral Chapel",
+    "creator": "L.M.C.O. - Arquitetura & Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190308/cortegaca-funeral-chapel-lmco-arquitetura-and-design",
+    "image_url": "https://images.adsttc.com/media/images/6b21/33f3/79c5/e83c/e706/039c/newsletter/casa-mortuaria-de-cortegaca-lmco-arquitetura-and-design_2.jpg?1797338119",
+    "typology": [
+      "Burial"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T13:00:00.000Z",
+    "ingested_at": "2026-12-22T00:15:19.972Z"
+  },
+  {
+    "id": "3f0bbdf5-b977-4238-aafe-10a898491339",
+    "title": "Théâtre de Verdure",
+    "creator": "Lemay",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190499/theatre-de-verdure-lemay",
+    "image_url": "https://images.adsttc.com/media/images/6b23/f0b2/3da7/2700/0111/13a0/newsletter/01_Theatre_de_Verdure_Lemay_credit_AdrienWilliams.jpg?1797517503",
+    "typology": [
+      "theater"
+    ],
+    "material": [],
+    "published_at": "2026-12-21T12:00:00.000Z",
+    "ingested_at": "2026-12-22T00:15:19.972Z"
   }
 ]
