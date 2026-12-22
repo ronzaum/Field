@@ -47202,5 +47202,56 @@
     "material": [],
     "published_at": "2026-12-22T03:00:00.000Z",
     "ingested_at": "2026-12-22T15:41:01.615Z"
+  },
+  {
+    "id": "4dfdbf55-0846-457a-b553-e608688bf8c1",
+    "title": "Warehouse 44",
+    "creator": "Estúdio Central + Amma Ateliê",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190629/warehouse-44-estudio-central-plus-amma-atelie",
+    "image_url": "https://images.adsttc.com/media/images/6b24/7d92/3184/a500/0113/9063/newsletter/0464.Central.Amma.Galpa__o44-PKOK0201.jpg?1797553649",
+    "typology": [
+      "Warehouse"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T13:00:00.000Z",
+    "ingested_at": "2026-12-22T21:18:20.748Z"
+  },
+  {
+    "id": "4438f7e0-b011-4dc6-910d-8c92128af143",
+    "title": "Newkid, Office with a Long Table",
+    "creator": "Sarah Reid",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190715/newkid-office-with-a-long-table-sarah-reid",
+    "image_url": "https://images.adsttc.com/media/images/6b2a/7f3f/3184/a500/0113/a09f/newsletter/Newkid_by_Sarah_Reid__Photo_Copyright_Alex_Lesage_1.jpg?1797947215",
+    "typology": [
+      "Offices Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T12:00:00.000Z",
+    "ingested_at": "2026-12-22T21:18:20.749Z"
+  },
+  {
+    "id": "3e929b5a-463e-4344-9166-b992511b88c5",
+    "title": "CCI Offices",
+    "creator": "Taller MRD + Oioioi",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/998830/cci-offices-taller-mrd-plus-oioioi",
+    "image_url": "https://images.adsttc.com/media/images/6427/047a/ac33/8a4f/cdc3/7981/newsletter/oficinas-cci-taller-mrd-plus-oioioi_6.jpg?1680278686",
+    "typology": [
+      "Offices"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T10:00:00.000Z",
+    "ingested_at": "2026-12-22T21:18:20.749Z"
   }
 ]
