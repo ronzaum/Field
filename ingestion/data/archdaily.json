@@ -47253,5 +47253,56 @@
     "material": [],
     "published_at": "2026-12-22T10:00:00.000Z",
     "ingested_at": "2026-12-22T21:18:20.749Z"
+  },
+  {
+    "id": "7c4a5dc1-8972-4d77-bdc4-b574ee06275c",
+    "title": "Ébanos Service Pavilion",
+    "creator": "Maite García-Lascurain + Taller MGL",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190749/ebanos-service-pavilion-maite-garcia-lascurain-plus-taller-mgl",
+    "image_url": "https://images.adsttc.com/media/images/6b2b/00fc/5068/a657/02b8/9622/newsletter/pabellon-de-servicios-ebanos-maite-garcia-lascurain-plus-taller-mgl_7.jpg?1797980431",
+    "typology": [
+      "Landscape Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T19:00:00.000Z",
+    "ingested_at": "2026-12-23T02:00:53.426Z"
+  },
+  {
+    "id": "7cf2bb34-20e3-4d4a-886c-12e1a4cb34c1",
+    "title": "Casa da Rocha",
+    "creator": "HPA Arquitetura e Investimentos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190515/casa-da-rocha-hpa-arquitetura-e-investimentos",
+    "image_url": "https://images.adsttc.com/media/images/6b24/27d4/0e10/ec12/3c5b/ee5d/newsletter/casa-da-rocha-hpa-arquitetura-e-investimentos_1.jpg?1797531644",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T17:00:00.000Z",
+    "ingested_at": "2026-12-23T02:00:53.427Z"
+  },
+  {
+    "id": "d8337508-6233-4f02-aa56-bf7ee25f0b0b",
+    "title": "Dique Lujan House",
+    "creator": "Pieza + IR arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190666/dique-lujan-house-pieza-plus-ir-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/6b29/5ea0/b201/a301/8a6c/0070/newsletter/casa-dique-lujan-pieza-plus-ir-arquitectura_27.jpg?1797873333",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-22T15:00:00.000Z",
+    "ingested_at": "2026-12-23T02:00:53.427Z"
   }
 ]
