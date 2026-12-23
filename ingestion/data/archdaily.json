@@ -47304,5 +47304,39 @@
     "material": [],
     "published_at": "2026-12-22T15:00:00.000Z",
     "ingested_at": "2026-12-23T02:00:53.427Z"
+  },
+  {
+    "id": "5409618e-fba9-4dcb-b137-3d6a693410cb",
+    "title": "Hokuriku Residence No.4",
+    "creator": "Chidori Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190045/hokuriku-residence-n-chidori-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b19/bfd3/1c13/4b00/01b8/96db/newsletter/260414_inami_0242_3000px.jpg?1796849809",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T02:00:00.000Z",
+    "ingested_at": "2026-12-23T09:43:11.009Z"
+  },
+  {
+    "id": "36c9e84a-280a-43d9-83ec-ae438d5a90c7",
+    "title": "Yi Museum: Warehouse Conversion",
+    "creator": "JK DESIGN OFFICE",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190750/yi-museum-warehouse-conversion-jk-design-office",
+    "image_url": "https://images.adsttc.com/media/images/6b2b/331d/3184/a500/0113/a38b/newsletter/3________________-RUNZI_ZHU.jpg?1797993335",
+    "typology": [
+      "Adaptive reuse"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T00:00:00.000Z",
+    "ingested_at": "2026-12-23T09:43:11.009Z"
   }
 ]
