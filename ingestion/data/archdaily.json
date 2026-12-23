@@ -47406,5 +47406,39 @@
     "material": [],
     "published_at": "2026-12-23T03:00:00.000Z",
     "ingested_at": "2026-12-23T17:06:48.757Z"
+  },
+  {
+    "id": "6717f33d-af3d-4c77-9ca7-3233ff55cd99",
+    "title": "CEFE Las Cometas Cultural and Sports Center",
+    "creator": "aRE - Arquitectura en Estudio + OPUS",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190717/cefe-las-cometas-cultural-and-sports-center-are-arquitectura-en-estudio-plus-opus",
+    "image_url": "https://images.adsttc.com/media/images/6b2a/8503/3184/a500/0113/a12c/newsletter/13_CEFE_Cometas-LLANO_6907.jpg?1797948736",
+    "typology": [
+      "Cultural Center"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T15:00:00.000Z",
+    "ingested_at": "2026-12-23T22:43:10.173Z"
+  },
+  {
+    "id": "31d609ff-82b9-4683-aa7f-3bb341c72326",
+    "title": "House Without a Street",
+    "creator": "URBAstudios",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190600/house-without-a-street-urbastudios",
+    "image_url": "https://images.adsttc.com/media/images/6b25/aa88/b201/a301/8a6b/fba5/newsletter/casa-sem-rua-urbastudios_25.jpg?1797630647",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T13:00:00.000Z",
+    "ingested_at": "2026-12-23T22:43:10.174Z"
   }
 ]
