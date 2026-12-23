@@ -47338,5 +47338,73 @@
     "material": [],
     "published_at": "2026-12-23T00:00:00.000Z",
     "ingested_at": "2026-12-23T09:43:11.009Z"
+  },
+  {
+    "id": "f435a230-5c20-4ac8-aa75-c3e30a773fd0",
+    "title": "Villa K",
+    "creator": "KIRYU ATELIER + T Architects Co.",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1013776/villa-k-kiryu-atelier-plus-t-architects-co",
+    "image_url": "https://images.adsttc.com/media/images/65dc/a04f/d898/3c5e/912b/d892/newsletter/villa-k-kiryu-atelier-plus-t-architects-co_15.jpg?1708957789",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T10:00:00.000Z",
+    "ingested_at": "2026-12-23T17:06:48.755Z"
+  },
+  {
+    "id": "eedb1c0f-82cb-41cf-956c-e0b376ef0a79",
+    "title": "Dancing Turtle & Snail",
+    "creator": "Chiangmai Life Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190598/dancing-turtle-and-snail-chiangmai-life-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b25/6087/3184/a500/0113/94ef/newsletter/Dancing_Turtle_and_Snail_14.jpg?1797611695",
+    "typology": [
+      "Hospitality Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T07:00:00.000Z",
+    "ingested_at": "2026-12-23T17:06:48.756Z"
+  },
+  {
+    "id": "f2c245b9-ff59-4ba6-b6b6-885e555d7657",
+    "title": "Sun Rock",
+    "creator": "MVRDV",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190564/sun-rock-mvrdv",
+    "image_url": "https://images.adsttc.com/media/images/6b25/3b7d/b201/a301/8a6b/f9f2/newsletter/sun-rock-mvrdv_3.jpg?1797602205",
+    "typology": [
+      "Office buildings"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T06:00:00.000Z",
+    "ingested_at": "2026-12-23T17:06:48.756Z"
+  },
+  {
+    "id": "3c15e80e-63c1-40b9-ba53-ea9a3b272782",
+    "title": "Fidar Residence",
+    "creator": "Jemma Chidiac Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190649/fidar-residence-jemma-chidiac-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b29/3be6/3184/a500/0113/98e0/newsletter/WR03524.jpg?1797864523",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T03:00:00.000Z",
+    "ingested_at": "2026-12-23T17:06:48.757Z"
   }
 ]
