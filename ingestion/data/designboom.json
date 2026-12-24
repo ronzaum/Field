@@ -16587,5 +16587,27 @@
     "material": [],
     "published_at": "2026-12-23T10:56:15.000Z",
     "ingested_at": "2026-12-23T17:06:49.859Z"
+  },
+  {
+    "id": "bb2acde9-1315-4edd-b0d8-39e8d53c72d9",
+    "title": "TOP 10 public spaces of 2026",
+    "creator": "kat barandy",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/top-10-public-spaces-2026/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-public-spaces-designboom-700-500x400-22b08q85r417.jpg",
+    "typology": [
+      "architecture",
+      "library architecture and design",
+      "museums and galleries",
+      "spas and resorts",
+      "theaters",
+      "TOP 10 LISTS OF 2026 - BIG STORIES"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T21:35:27.000Z",
+    "ingested_at": "2026-12-24T23:22:50.049Z"
   }
 ]

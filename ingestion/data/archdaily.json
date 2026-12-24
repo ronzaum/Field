@@ -47576,5 +47576,39 @@
     "material": [],
     "published_at": "2026-12-24T06:00:00.000Z",
     "ingested_at": "2026-12-24T18:30:55.609Z"
+  },
+  {
+    "id": "ec9f0e13-265a-4555-b7be-0e032d329107",
+    "title": "IBSP II House",
+    "creator": "Ignacio Rojas Hirigoyen Arquitectos + Leonardo Guzmán Valencia",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190869/ibsp-ii-house-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia",
+    "image_url": "https://images.adsttc.com/media/images/6b2c/2455/5068/a657/02b8/9b38/newsletter/vivienda-ibsp-ii-ignacio-rojas-hirigoyen-arquitectos-plus-leonardo-guzman-valencia_11.jpg?1798055015",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T15:00:00.000Z",
+    "ingested_at": "2026-12-24T23:22:48.020Z"
+  },
+  {
+    "id": "d2ef294f-f03a-46f6-b2a0-ab6c1610cd78",
+    "title": "Earth House",
+    "creator": "Gávea Arquitetos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190330/earth-house-gavea-arquitetos",
+    "image_url": "https://images.adsttc.com/media/images/6b21/30de/6815/5500/01df/f404/newsletter/Gavea_Casa_de_terra_2.jpg?1797337334",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T13:00:00.000Z",
+    "ingested_at": "2026-12-24T23:22:48.020Z"
   }
 ]
