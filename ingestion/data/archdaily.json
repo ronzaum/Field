@@ -47525,5 +47525,56 @@
     "material": [],
     "published_at": "2026-12-24T00:00:00.000Z",
     "ingested_at": "2026-12-24T11:15:48.359Z"
+  },
+  {
+    "id": "d4e6be5f-10b0-4717-8342-136621c63888",
+    "title": "King’s Gate Caernarfon Castle",
+    "creator": "Buttress",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1005214/kings-gate-caernarfon-castle-buttress",
+    "image_url": "https://images.adsttc.com/media/images/64d3/8352/5e98/9401/7cfb/9e95/newsletter/kings-gate-caernarfon-castle-buttress_4.jpg?1691583361",
+    "typology": [
+      "Restoration"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T10:00:00.000Z",
+    "ingested_at": "2026-12-24T18:30:55.609Z"
+  },
+  {
+    "id": "d13268a0-41c5-456c-a5ec-330054ef2507",
+    "title": "Alaverdi Resort",
+    "creator": "Surgula Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190395/alaverdi-resort-surgula-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b22/b65e/6815/5500/01df/fd12/newsletter/facade___4_.jpg?1797437155",
+    "typology": [
+      "Hotels"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T07:00:00.000Z",
+    "ingested_at": "2026-12-24T18:30:55.609Z"
+  },
+  {
+    "id": "d5bfa23d-4a3c-4aa0-aa2c-bbc5f0c9e788",
+    "title": "Delft Student Rowing Association Laga | Circular clubhouse",
+    "creator": "de Architekten Cie",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190394/delft-student-rowing-association-laga-circular-clubhouse-de-architekten-cie",
+    "image_url": "https://images.adsttc.com/media/images/6b22/b5af/6815/5500/01df/fcea/newsletter/__de_Architekten_Cie_Laga_Fotograaf_Ernst_van_Raaphorst_2026_03.jpg?1797436897",
+    "typology": [
+      "Recreation & Training"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T06:00:00.000Z",
+    "ingested_at": "2026-12-24T18:30:55.609Z"
   }
 ]
