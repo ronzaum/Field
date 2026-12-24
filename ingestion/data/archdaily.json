@@ -47440,5 +47440,39 @@
     "material": [],
     "published_at": "2026-12-23T13:00:00.000Z",
     "ingested_at": "2026-12-23T22:43:10.174Z"
+  },
+  {
+    "id": "c698eb11-563f-40d7-a50b-2087f6fd1849",
+    "title": "Amina Wind Resort",
+    "creator": "Jaime Guzman Creative Group",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190813/amina-wind-resort-jaime-guzman-creative-group",
+    "image_url": "https://images.adsttc.com/media/images/6b2b/dfe0/3184/a500/0113/a708/newsletter/Jaime_Guzman_Creative_Group_Amina_01.jpg?1798037496",
+    "typology": [
+      "Hotels"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T19:00:00.000Z",
+    "ingested_at": "2026-12-24T03:04:02.022Z"
+  },
+  {
+    "id": "8ba97940-15b9-407a-ad39-b2880394e61c",
+    "title": "Estrela Azul House",
+    "creator": "Siqueira + Azul Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190624/estrela-azul-house-siqueira-plus-azul-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b23/e378/3da7/2700/0111/1234/newsletter/Blue_Star_House_04.jpg?1797514300",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-23T17:00:00.000Z",
+    "ingested_at": "2026-12-24T03:04:02.022Z"
   }
 ]
