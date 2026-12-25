@@ -47610,5 +47610,39 @@
     "material": [],
     "published_at": "2026-12-24T13:00:00.000Z",
     "ingested_at": "2026-12-24T23:22:48.020Z"
+  },
+  {
+    "id": "e1150dcf-f60e-43de-8121-16802542a945",
+    "title": "Aflora Tulum - Bamboo Reception",
+    "creator": "Arquitectura Mixta",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190870/aflora-tulum-bamboo-reception-arquitectura-mixta",
+    "image_url": "https://images.adsttc.com/media/images/6b2c/341c/3184/a500/0113/ab4a/newsletter/ArquitecturaMixtaAflora13PachamotherMedia.jpg?1798059074",
+    "typology": [
+      "Residential Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T19:00:00.000Z",
+    "ingested_at": "2026-12-25T05:22:16.812Z"
+  },
+  {
+    "id": "619ce61f-c153-4135-8428-32e3460ae6bf",
+    "title": "Amadora Public Library",
+    "creator": "Saraiva + Associados",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190674/amadora-public-library-saraiva-plus-associados",
+    "image_url": "https://images.adsttc.com/media/images/6b29/69d6/3184/a500/0113/9b82/newsletter/20261019-BibliotecaAmadora_SA-9376.jpg?1797876218",
+    "typology": [
+      "Library"
+    ],
+    "material": [],
+    "published_at": "2026-12-24T17:00:00.000Z",
+    "ingested_at": "2026-12-25T05:22:16.813Z"
   }
 ]
