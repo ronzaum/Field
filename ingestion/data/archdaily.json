@@ -47712,5 +47712,39 @@
     "material": [],
     "published_at": "2026-12-25T00:00:00.000Z",
     "ingested_at": "2026-12-25T13:24:07.460Z"
+  },
+  {
+    "id": "90cc1e33-80a0-46d2-86fe-a0638efe31c5",
+    "title": "Farmhouse Transformation",
+    "creator": "Wenink Holtkamp Architecten",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/997831/farmhouse-transformation-wenink-holtkamp-architecten",
+    "image_url": "https://images.adsttc.com/media/images/640e/88ef/5319/e118/bbb6/8af4/newsletter/farmhouse-transformation-wenink-holtkamp-architecten_1.jpg?1678674195",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-25T10:00:00.000Z",
+    "ingested_at": "2026-12-25T19:39:13.734Z"
+  },
+  {
+    "id": "cc2fbc90-5ef4-4608-9f0f-c8825fcf1263",
+    "title": "Vidhyashram Global School",
+    "creator": "Shanmugam Associates",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190633/vidhyashram-global-school-shanmugam-associates",
+    "image_url": "https://images.adsttc.com/media/images/6b2b/b362/70ad/ec54/dd7e/fa0f/newsletter/vidhyashram-global-school-shanmugam-associates_1.jpg?1798026115",
+    "typology": [
+      "Schools"
+    ],
+    "material": [],
+    "published_at": "2026-12-25T07:00:00.000Z",
+    "ingested_at": "2026-12-25T19:39:13.734Z"
   }
 ]
