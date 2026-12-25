@@ -47746,5 +47746,73 @@
     "material": [],
     "published_at": "2026-12-25T07:00:00.000Z",
     "ingested_at": "2026-12-25T19:39:13.734Z"
+  },
+  {
+    "id": "f995e438-b43a-4569-8198-d50b876f9537",
+    "title": "Tupin House",
+    "creator": "BLOCO Arquitetos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1068530/tupin-house-bloco-arquitetos",
+    "image_url": "https://images.adsttc.com/media/images/6949/a671/5053/3d01/8892/cd77/newsletter/casa-tupin-bloco-arquitetos_25.jpg?1766434429",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-25T17:00:00.000Z",
+    "ingested_at": "2026-12-25T23:47:58.604Z"
+  },
+  {
+    "id": "0017653d-0ba8-4c17-98ff-d00fff032f86",
+    "title": "129ELL Row House Renovation in Sabadell",
+    "creator": "Vallribera Noray Arquitectes",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190884/129ell-row-house-renovation-in-sabadell-vallribera-noray-arquitectes",
+    "image_url": "https://images.adsttc.com/media/images/6b2c/746f/70ad/ec25/a404/6743/newsletter/129ell-reforma-de-casa-entre-medianeras-en-sabadell-vallribera-noray-arquitectes_2.jpg?1798075518",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-25T15:00:00.000Z",
+    "ingested_at": "2026-12-25T23:47:58.604Z"
+  },
+  {
+    "id": "abd917c7-0452-4ca9-9335-33bc9723edb4",
+    "title": "House in Galamares",
+    "creator": "atelier RUA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1037610/house-in-galamares-atelier-rua",
+    "image_url": "https://images.adsttc.com/media/images/6949/9d65/9d4e/bd00/013b/c05b/newsletter/AtelierRUAGalamaresFN2730.jpg?1766432187",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-25T13:00:00.000Z",
+    "ingested_at": "2026-12-25T23:47:58.605Z"
+  },
+  {
+    "id": "f90cb8a2-91fd-47e9-a35e-2792d383131e",
+    "title": "Forest Edge House",
+    "creator": "Marc Thorpe Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1036677/forest-edge-house-mtd",
+    "image_url": "https://images.adsttc.com/media/images/6931/7257/e123/2a00/01c3/7fbe/newsletter/01.jpg?1764848239",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-25T12:00:00.000Z",
+    "ingested_at": "2026-12-25T23:47:58.605Z"
   }
 ]
