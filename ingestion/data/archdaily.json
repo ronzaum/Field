@@ -47831,5 +47831,39 @@
     "material": [],
     "published_at": "2026-12-25T19:00:00.000Z",
     "ingested_at": "2026-12-26T05:18:41.402Z"
+  },
+  {
+    "id": "e61d6c76-9c04-4e43-8125-fd0f6043c7bd",
+    "title": "The Green House: Lille Løren Park, Oslo",
+    "creator": "HRTB arkitekter",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190289/the-green-house-lille-loren-park-oslo-hrtb-arkitekter",
+    "image_url": "https://images.adsttc.com/media/images/6b21/13b4/6815/5500/01df/f28c/newsletter/01_Ivan_Zivanovic.jpg?1797329864",
+    "typology": [
+      "Housing"
+    ],
+    "material": [],
+    "published_at": "2026-12-26T10:00:00.000Z",
+    "ingested_at": "2026-12-26T17:57:25.717Z"
+  },
+  {
+    "id": "166c4175-5adc-4f14-bb3f-97e8c42114d3",
+    "title": "Cabin Karlsoy",
+    "creator": "Resell+Nicca",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190293/cabin-karlsoy-resell-plus-nicca",
+    "image_url": "https://images.adsttc.com/media/images/6b21/175c/6815/5500/01df/f319/newsletter/3.jpg?1797330810",
+    "typology": [
+      "Residential Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-26T06:00:00.000Z",
+    "ingested_at": "2026-12-26T17:57:25.717Z"
   }
 ]
