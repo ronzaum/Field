@@ -47814,5 +47814,22 @@
     "material": [],
     "published_at": "2026-12-25T12:00:00.000Z",
     "ingested_at": "2026-12-25T23:47:58.605Z"
+  },
+  {
+    "id": "a4af122a-b264-4a62-8e1f-1d9f1625f667",
+    "title": "ZuF Building",
+    "creator": "ALVMTR + Beltrán Miceli Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190887/zuf-building-alvmtr-plus-beltran-miceli-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/6b2c/3ad5/3184/a500/0113/abb5/newsletter/01-b.jpg?1798060811",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-25T19:00:00.000Z",
+    "ingested_at": "2026-12-26T05:18:41.402Z"
   }
 ]
