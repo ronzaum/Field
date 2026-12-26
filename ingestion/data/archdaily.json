@@ -47865,5 +47865,73 @@
     "material": [],
     "published_at": "2026-12-26T06:00:00.000Z",
     "ingested_at": "2026-12-26T17:57:25.717Z"
+  },
+  {
+    "id": "275fdde5-fe87-49b8-93cd-67eb839cc827",
+    "title": "Calasanz Apartment",
+    "creator": "Iterare arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190890/calasanz-apartment-iterare-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/6b2d/32b4/3184/a500/0113/ac7a/newsletter/ITERARE_ARQUITECTOS_CALASANZ_APARTMENT_01.jpg?1798124233",
+    "typology": [
+      "Apartment Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-26T16:00:00.000Z",
+    "ingested_at": "2026-12-26T21:38:58.774Z"
+  },
+  {
+    "id": "e28f26cf-3892-47b7-b716-858624c7bb94",
+    "title": "Maree House",
+    "creator": "Circle Studio Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1034333/maree-house-circle-studio-architects",
+    "image_url": "https://images.adsttc.com/media/images/68d1/33b2/0469/df00/01df/2876/newsletter/Maree_House_CSA-36.jpg?1758540892",
+    "typology": [
+      "Residential Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-26T15:00:00.000Z",
+    "ingested_at": "2026-12-26T21:38:58.775Z"
+  },
+  {
+    "id": "1da2badc-7665-47b2-b18f-2e1877e28fc0",
+    "title": "Casamirador Catarina Building",
+    "creator": "Gisele Borges Arquitetura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190679/casamirador-catarina-building-gisele-borges-arquitetura",
+    "image_url": "https://images.adsttc.com/media/images/6b29/7581/3184/a500/0113/9bee/newsletter/12-LEANDRO.jpg?1797879225",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-26T13:00:00.000Z",
+    "ingested_at": "2026-12-26T21:38:58.775Z"
+  },
+  {
+    "id": "3e16710b-890a-4565-886e-d4116ef83b30",
+    "title": "Casa Roca",
+    "creator": "PPAA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1036822/casa-roca-ppaa",
+    "image_url": "https://images.adsttc.com/media/images/693a/e89e/0943/f06f/a1b0/c9ff/newsletter/casa-roca-ppaa_24.jpg?1765468327",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-26T11:00:00.000Z",
+    "ingested_at": "2026-12-26T21:38:58.775Z"
   }
 ]
