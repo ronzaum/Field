@@ -47967,5 +47967,22 @@
     "material": [],
     "published_at": "2026-12-26T21:00:00.000Z",
     "ingested_at": "2026-12-27T08:30:12.028Z"
+  },
+  {
+    "id": "5afe9c80-7f59-4bf4-ace3-8c8f15bbcb48",
+    "title": "CITE LEOPARD",
+    "creator": "LOCALARCHITECTURE",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189955/cite-leopard-localarchitecture",
+    "image_url": "https://images.adsttc.com/media/images/6b17/ea3c/1c13/4b00/01b8/86f9/newsletter/Le_opard_MG_001_Archdaily.jpg?1796729426",
+    "typology": [
+      "Apartments"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T06:00:00.000Z",
+    "ingested_at": "2026-12-27T15:57:35.820Z"
   }
 ]
