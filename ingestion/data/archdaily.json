@@ -47984,5 +47984,73 @@
     "material": [],
     "published_at": "2026-12-27T06:00:00.000Z",
     "ingested_at": "2026-12-27T15:57:35.820Z"
+  },
+  {
+    "id": "dc5a98ee-61be-469b-ac26-7a12dd2ee506",
+    "title": "Vibra Caffé + Concept Store",
+    "creator": "Miguel Amado Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1024235/vibra-caffe-plus-concept-store-miguel-amado-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/674c/b891/5cc5/4b01/7a40/7f15/newsletter/vibra-caffe-plus-concept-store-miguel-amado-arquitectos_7.jpg?1733081284",
+    "typology": [
+      "Coffee Shop Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T15:00:00.000Z",
+    "ingested_at": "2026-12-27T20:31:31.109Z"
+  },
+  {
+    "id": "b08339fc-15fd-4617-ba36-5eb4d31ae765",
+    "title": "Itaara da Serra Houses",
+    "creator": "Pablo Patriota Arquitetos Associados",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1036921/itaara-da-serra-houses-pablo-patriota-arquitetos-associados",
+    "image_url": "https://images.adsttc.com/media/images/6938/572f/e123/2a00/01c3/8410/newsletter/WALTER_DIAS_2025.11.15_PABLO_PATRIOTA_A__15__copiar.jpg?1765300050",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T13:00:00.000Z",
+    "ingested_at": "2026-12-27T20:31:31.110Z"
+  },
+  {
+    "id": "ee91662c-b69d-43fc-b915-e1cd50f8946e",
+    "title": "Wass House",
+    "creator": "Studio MM Architect",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1037210/wass-house-studio-mm-architect",
+    "image_url": "https://images.adsttc.com/media/images/6943/ff03/9d4e/bd00/013b/bb19/newsletter/Galli_Accord_NY-177.jpg?1766064668",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T11:00:00.000Z",
+    "ingested_at": "2026-12-27T20:31:31.110Z"
+  },
+  {
+    "id": "2852faba-9123-483c-887b-4002e37eab39",
+    "title": "Cohouse BoGard",
+    "creator": "Groep 3",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189718/cohouse-bogard-groep-3",
+    "image_url": "https://images.adsttc.com/media/images/6b11/9178/1c13/4b00/01b8/77d3/newsletter/Groep3__Bogard-Klaas_Verdru-22.jpg?1796313495",
+    "typology": [
+      "Coliving"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T10:00:00.000Z",
+    "ingested_at": "2026-12-27T20:31:31.110Z"
   }
 ]
