@@ -47933,5 +47933,22 @@
     "material": [],
     "published_at": "2026-12-26T11:00:00.000Z",
     "ingested_at": "2026-12-26T21:38:58.775Z"
+  },
+  {
+    "id": "fe82efb6-d638-4c63-bf28-57ef0a8ea536",
+    "title": "Floating Forms House",
+    "creator": "MUAZ RAHMAN ARCHITECTS",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189922/floating-forms-house-muaz-rahman-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b16/d463/1c13/4b00/01b8/8496/newsletter/HFW1.jpg?1796658376",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-26T17:00:00.000Z",
+    "ingested_at": "2026-12-27T01:17:16.590Z"
   }
 ]
