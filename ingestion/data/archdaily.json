@@ -48120,5 +48120,107 @@
     "material": [],
     "published_at": "2026-12-27T21:00:00.000Z",
     "ingested_at": "2026-12-28T07:52:51.782Z"
+  },
+  {
+    "id": "19bb2325-21fa-47b7-a993-df0ebb2fd4ae",
+    "title": "Highbank Residence",
+    "creator": "Bohlin Cywinski Jackson",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190981/highbank-residence-bohlin-cywinski-jackson",
+    "image_url": "https://images.adsttc.com/media/images/6b32/6c16/3184/a500/0113/b2a2/newsletter/Highbank_Residence_BCJ_Nic_Lehoux_15.jpg?1798466794",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T12:00:00.000Z",
+    "ingested_at": "2026-12-28T18:47:18.446Z"
+  },
+  {
+    "id": "7715e531-8ea6-427b-a5d8-0534996526d6",
+    "title": "Stalk Tree-hugger Bar",
+    "creator": "RAD+ar (Research Artistic Design + architecture)",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1009052/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6540/2bae/08e4/4451/26e5/5493/newsletter/stalk-tree-hugger-bar-rad-plus-ar-research-artistic-design-plus-architecture_1.jpg?1698704315",
+    "typology": [
+      "Restaurants & Bars"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T10:00:00.000Z",
+    "ingested_at": "2026-12-28T18:47:18.447Z"
+  },
+  {
+    "id": "273b764b-8cd1-4c73-8a83-6d1164b03865",
+    "title": "Office in Nishikujo",
+    "creator": "ALIANA ARCHITECTS",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190597/office-in-nishikujo-aliana-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b25/5d86/3184/a500/0113/94d2/newsletter/001_2732.jpg?1797610905",
+    "typology": [
+      "Adaptive reuse"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T07:00:00.000Z",
+    "ingested_at": "2026-12-28T18:47:18.447Z"
+  },
+  {
+    "id": "bdcbdc10-70c0-4782-81c3-a2934322b19c",
+    "title": "3.DRITTEL",
+    "creator": "STEINBAUER architektur+design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1189124/rittel-steinbauer-architektur-plus-design",
+    "image_url": "https://images.adsttc.com/media/images/6b05/730a/94d7/ea00/019d/0562/newsletter/12_20260925-3Drittel-_MW-Architekturfotografie_GmbH-2.jpg?1795519426",
+    "typology": [
+      "Housing"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T06:00:00.000Z",
+    "ingested_at": "2026-12-28T18:47:18.447Z"
+  },
+  {
+    "id": "b0e2c1e8-554b-4274-9f0d-834f0d9ec5ca",
+    "title": "Bon-er-Bari - A Forest Retreat",
+    "creator": "Vitti Sthapati Brindo Ltd, Ehsan Khan",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190719/bon-er-bari-a-forest-retreat-vitti-sthapati-brindo-ltd-ehsan-khan",
+    "image_url": "https://images.adsttc.com/media/images/6b2a/8715/3184/a500/0113/a168/newsletter/02.jpg?1797949223",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T03:00:00.000Z",
+    "ingested_at": "2026-12-28T18:47:18.447Z"
+  },
+  {
+    "id": "da007b76-7f44-4f44-8eba-a870ef1621c6",
+    "title": "Bhairav House",
+    "creator": "Studio Blank Canvas",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190573/bhairav-house-studio-blank-canvas",
+    "image_url": "https://images.adsttc.com/media/images/6b25/42e2/3184/a500/0113/93b5/newsletter/1.jpg?1797604162",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T02:00:00.000Z",
+    "ingested_at": "2026-12-28T18:47:18.447Z"
   }
 ]

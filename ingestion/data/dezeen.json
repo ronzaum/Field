@@ -2264,5 +2264,28 @@
     "material": [],
     "published_at": "2026-12-27T11:00:00.000Z",
     "ingested_at": "2026-12-27T15:57:36.104Z"
+  },
+  {
+    "id": "3d7e75eb-fd92-4aa4-a360-698490053e62",
+    "title": "Folding timber shutters front Cotswolds coach house revamped",
+    "creator": "Stamp",
+    "location": "Shutters",
+    "country": "UK",
+    "year": null,
+    "source": "dezeen",
+    "source_url": "https://www.dezeen.com/2026/12/28/cotswold-coach-house-stamp/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2026/12/cotswold-coach-house-renovation-stamp-sq_dezeen_2364_col_0-1024x1024.jpg",
+    "typology": [
+      "Architecture",
+      "Exclusives",
+      "Residential architecture and interiors",
+      "Houses",
+      "Renovations",
+      "British houses",
+      "Cotswolds"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T11:00:00.000Z",
+    "ingested_at": "2026-12-28T18:47:18.670Z"
   }
 ]
