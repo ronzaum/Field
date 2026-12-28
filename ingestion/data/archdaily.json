@@ -48086,5 +48086,39 @@
     "material": [],
     "published_at": "2026-12-27T16:00:00.000Z",
     "ingested_at": "2026-12-28T00:47:40.113Z"
+  },
+  {
+    "id": "e64ac765-8a58-48cf-8d95-ff38cb4a85c2",
+    "title": "House of  Fictional Mountain",
+    "creator": "Chaoffice",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190896/house-of-fictional-mountain-chaoffice",
+    "image_url": "https://images.adsttc.com/media/images/6b30/87f7/3184/a500/0113/ad33/newsletter/Zhu_Yumeng-20-print.jpg?1798342689",
+    "typology": [
+      "Residential Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T00:00:00.000Z",
+    "ingested_at": "2026-12-28T07:52:51.781Z"
+  },
+  {
+    "id": "092a38c1-bd03-4750-bcc7-dc43efa9f70d",
+    "title": "Yohaku House",
+    "creator": "Container Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190708/yohaku-house-container-design",
+    "image_url": "https://images.adsttc.com/media/images/6b2a/7aaf/3184/a500/0113/9f73/newsletter/014_EijiTomita.jpg?1797946138",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T21:00:00.000Z",
+    "ingested_at": "2026-12-28T07:52:51.782Z"
   }
 ]
