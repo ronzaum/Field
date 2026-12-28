@@ -48052,5 +48052,39 @@
     "material": [],
     "published_at": "2026-12-27T10:00:00.000Z",
     "ingested_at": "2026-12-27T20:31:31.110Z"
+  },
+  {
+    "id": "9067ca6d-9187-46f8-8c55-d9c4a133d2d5",
+    "title": "Rost House",
+    "creator": "Cedrus Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190811/rost-house-cedrus-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b2b/eecc/70ad/ec54/dd7e/fbe3/newsletter/rost-house-cedrus-studio_27.jpg?1798041303",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T17:00:00.000Z",
+    "ingested_at": "2026-12-28T00:47:40.113Z"
+  },
+  {
+    "id": "d85ad469-9f17-420d-9a46-d5bbec81e0c8",
+    "title": "Aleph House",
+    "creator": "Estudio Galera",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190871/aleph-house-estudio-galera",
+    "image_url": "https://images.adsttc.com/media/images/6b2c/35a0/3184/a500/0113/ab5a/newsletter/Diego_Medina_-_07.jpg?1798059449",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-27T16:00:00.000Z",
+    "ingested_at": "2026-12-28T00:47:40.113Z"
   }
 ]
