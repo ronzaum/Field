@@ -48341,5 +48341,90 @@
     "material": [],
     "published_at": "2026-12-29T00:00:00.000Z",
     "ingested_at": "2026-12-29T10:39:05.589Z"
+  },
+  {
+    "id": "1fed0ae6-6958-4ca8-b829-2d245a54f549",
+    "title": "Hotel Palácio da Anunciada",
+    "creator": "Fragmentos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191035/hotel-palacio-da-anunciada-fragmentos",
+    "image_url": "https://images.adsttc.com/media/images/6b32/a59e/3184/a500/0113/b726/newsletter/Fragmentos_Pal_cio_da_Anunciada__Francisco_Nogueira_013.jpg?1798481376",
+    "typology": [
+      "Hotels"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T13:00:00.000Z",
+    "ingested_at": "2026-12-29T18:39:10.312Z"
+  },
+  {
+    "id": "1b5440e7-7d36-4afe-8ceb-bb234b5c08fc",
+    "title": "La Memoire Residence",
+    "creator": "Studio PHH Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1036507/la-memoire-residence-studio-phh-architects",
+    "image_url": "https://images.adsttc.com/media/images/6929/a4dd/049e/2200/0108/393d/newsletter/MEMOIR_1.jpg?1764336930",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T12:00:00.000Z",
+    "ingested_at": "2026-12-29T18:39:10.312Z"
+  },
+  {
+    "id": "1d6f3193-3195-46b0-bd0a-6fbb29a66672",
+    "title": "Erika and Willi’s Barn",
+    "creator": "Piertzovanis Toews",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1021942/erika-and-willis-barn-piertzovanis-toews",
+    "image_url": "https://images.adsttc.com/media/images/66fe/960d/2684/7b7a/6d14/e571/newsletter/erika-and-willis-barn-piertzovanis-toews_20.jpg?1727960620",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T10:00:00.000Z",
+    "ingested_at": "2026-12-29T18:39:10.313Z"
+  },
+  {
+    "id": "63f4e559-3afb-4c9e-9ab1-d456f16a48d9",
+    "title": "Columbarium and Burial Meadow in Prague - Hostivař",
+    "creator": "Bakyta architekti + Fertyk",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190950/columbarium-and-burial-meadow-in-prague-hostivar-bakyta-architekti-plus-fertyk",
+    "image_url": "https://images.adsttc.com/media/images/6b32/3d0d/3184/a500/0113/b081/newsletter/bakyta_architekti_matejhakar__L3A1743.jpg?1798454580",
+    "typology": [
+      "crematorium"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T07:00:00.000Z",
+    "ingested_at": "2026-12-29T18:39:10.313Z"
+  },
+  {
+    "id": "c9a51684-2e4c-4db4-995b-2aaa3cc48f90",
+    "title": "Inspire",
+    "creator": "Agence d’Architecture Bechu & Associés",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+    "image_url": "https://images.adsttc.com/media/images/6b21/1b56/6815/5500/01df/f35a/newsletter/_Nicolas_Grosmond_-_INSPIRE_-_SEPT2026--13.jpg?1797331832",
+    "typology": [
+      "Office buildings"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T06:00:00.000Z",
+    "ingested_at": "2026-12-29T18:39:10.313Z"
   }
 ]
