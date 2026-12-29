@@ -48222,5 +48222,73 @@
     "material": [],
     "published_at": "2026-12-28T02:00:00.000Z",
     "ingested_at": "2026-12-28T18:47:18.447Z"
+  },
+  {
+    "id": "8c116312-3d85-4e6d-93d7-5bd6ac855359",
+    "title": "Rodes Urban Technological Park",
+    "creator": "Ramón Esteve Estudio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191043/rodes-urban-technological-park-ramon-esteve-estudio",
+    "image_url": "https://images.adsttc.com/media/images/6b32/b9da/5068/a657/02b8/a534/newsletter/parque-tecnologico-urbano-de-rodes-ramon-esteve-estudio_3.jpg?1798486516",
+    "typology": [
+      "Adaptive reuse"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T19:00:00.000Z",
+    "ingested_at": "2026-12-29T02:15:00.522Z"
+  },
+  {
+    "id": "91ebb9e0-f33c-49d1-909c-41ee5fde7074",
+    "title": "Block House",
+    "creator": "mf+arquitetos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190860/block-house-mf-plus-arquitetos",
+    "image_url": "https://images.adsttc.com/media/images/6b2c/264f/5068/a657/02b8/9b53/newsletter/casa-bloco-mf-plus-arquitetos_20.jpg?1798055559",
+    "typology": [
+      "Residential Interiors"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T17:00:00.000Z",
+    "ingested_at": "2026-12-29T02:15:00.522Z"
+  },
+  {
+    "id": "1d71686b-251a-4463-9c92-73ce1d132ae4",
+    "title": "Colibrí Naturalistic Garden",
+    "creator": "Gladiola Estudio de Paisaje",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191015/colibri-naturalistic-garden-gladiola-estudio-de-paisaje",
+    "image_url": "https://images.adsttc.com/media/images/6b32/90f5/70ad/ec54/dd7f/058c/newsletter/jardin-naturalista-colibri-gladiola-estudio-de-paisaje_1.jpg?1798476038",
+    "typology": [
+      "Park"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T15:00:00.000Z",
+    "ingested_at": "2026-12-29T02:15:00.522Z"
+  },
+  {
+    "id": "0dd07751-92ac-404b-b6a2-18abd1379670",
+    "title": "Coleja House",
+    "creator": "António Cruz Lopes",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190734/coleja-house-antonio-cruz-lopes",
+    "image_url": "https://images.adsttc.com/media/images/6b32/5aaf/70ad/ec54/dd7f/037f/newsletter/casa-coleja-antonio-cruz-lopes_33.jpg?1798462135",
+    "typology": [
+      "Adaptive reuse"
+    ],
+    "material": [],
+    "published_at": "2026-12-28T13:00:00.000Z",
+    "ingested_at": "2026-12-29T02:15:00.522Z"
   }
 ]
