@@ -48477,5 +48477,39 @@
     "material": [],
     "published_at": "2026-12-29T15:00:00.000Z",
     "ingested_at": "2026-12-30T00:16:47.078Z"
+  },
+  {
+    "id": "f9041e0e-7b5d-4203-9bd7-e5acc8e6df16",
+    "title": "Yu-Cheng Sheltered Workshop Campus",
+    "creator": "JJP Architects & Planners",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190699/yu-cheng-sheltered-workshop-campus-jjp-architects-and-planners",
+    "image_url": "https://images.adsttc.com/media/images/6b2a/6b90/3184/a500/0113/9dd3/newsletter/YCcampus04_TL_Tsai.jpg?1797942183",
+    "typology": [
+      "Commercial Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T02:00:00.000Z",
+    "ingested_at": "2026-12-30T07:44:58.476Z"
+  },
+  {
+    "id": "fad6726d-fc0b-4d43-835e-ff6f29f6eff1",
+    "title": "CUHK Art Museum Gallery Renovation",
+    "creator": "Canalside Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191058/cuhk-art-museum-gallery-renovation-canalside-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b33/aea1/3184/a500/0113/ed7a/newsletter/01_Gallery_1_overview__landscape__Francis_Lam.jpg?1798549213",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T00:00:00.000Z",
+    "ingested_at": "2026-12-30T07:44:58.476Z"
   }
 ]

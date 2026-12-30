@@ -16737,5 +16737,47 @@
     "material": [],
     "published_at": "2026-12-28T09:16:13.000Z",
     "ingested_at": "2026-12-28T18:47:19.502Z"
+  },
+  {
+    "id": "2ed7bc54-9bf8-4e29-b3fc-85f96611b104",
+    "title": "brick and glass-block screen revive former seoul mill turned into design headquarters by studio heech",
+    "creator": "Heechan Park – Studio Heech",
+    "location": "Seoul",
+    "country": "South Korea",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/brick-glass-block-screen-former-seoul-mill-765-design-headquarters-studio-heech/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/brick-glass-block-screen-seoul-mill-765-design-headquarters-studio-heech-designboom-700-500x400-22b08q85r144.jpg",
+    "typology": [
+      "architecture",
+      "readers",
+      "architecture in korea",
+      "brick architecture",
+      "glass art and design",
+      "renovation and restoration architecture and design",
+      "where people work"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T07:25:58.000Z",
+    "ingested_at": "2026-12-30T07:44:59.181Z"
+  },
+  {
+    "id": "08689491-0730-4354-a6a8-6ae786a6d035",
+    "title": "TOP 10: 2026’s most innovative homes under 65 sqm",
+    "creator": "Iñaki Laguardia",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/top-10-homes-under-65-sqm-of-2026/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/top-10-the-most-inventive-homes-under-50-sqm-of-2026-designboom-1-copy-2-1-500x400-22b08q85r071.jpg",
+    "typology": [
+      "architecture",
+      "spaces under 50 sqm",
+      "TOP 10 LISTS OF 2026 - BIG STORIES"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T21:25:20.000Z",
+    "ingested_at": "2026-12-30T07:44:59.187Z"
   }
 ]
