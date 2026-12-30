@@ -48426,5 +48426,56 @@
     "material": [],
     "published_at": "2026-12-29T06:00:00.000Z",
     "ingested_at": "2026-12-29T18:39:10.313Z"
+  },
+  {
+    "id": "d8017317-0ed3-4450-a0c9-549b1fee8b6a",
+    "title": "Teodoro García I",
+    "creator": "Estudio PB.",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191087/teodoro-garcia-i-estudio-pb",
+    "image_url": "https://images.adsttc.com/media/images/6b34/374b/5068/a657/02b8/a7bd/newsletter/teodoro-garcia-i-estudio-pb_52.jpg?1798584175",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T19:00:00.000Z",
+    "ingested_at": "2026-12-30T00:16:47.077Z"
+  },
+  {
+    "id": "9f2a61a4-9677-49db-841f-9210b3afe856",
+    "title": "RR House",
+    "creator": "Fernandes Atem Arquitetos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191021/rr-house-fernandes-atem-arquitetos",
+    "image_url": "https://images.adsttc.com/media/images/6b32/951d/3184/a500/0113/b56a/newsletter/IMG_0262_AD.jpg?1798477116",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T17:00:00.000Z",
+    "ingested_at": "2026-12-30T00:16:47.077Z"
+  },
+  {
+    "id": "a55f12a3-94eb-4828-80f7-3b731be9df69",
+    "title": "Intervention in the Palace of the Dukes of San Carlos",
+    "creator": "Bulnes + Elliott Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191081/intervention-in-the-palace-of-the-dukes-of-san-carlos-bulnes-plus-elliott-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/6b32/94c5/3184/a500/0113/b560/newsletter/JUANCA_LAGARES_02.jpg?1798477126",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-29T15:00:00.000Z",
+    "ingested_at": "2026-12-30T00:16:47.078Z"
   }
 ]
