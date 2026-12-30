@@ -48511,5 +48511,56 @@
     "material": [],
     "published_at": "2026-12-30T00:00:00.000Z",
     "ingested_at": "2026-12-30T07:44:58.476Z"
+  },
+  {
+    "id": "352cfe5d-aaed-4b1c-a211-299e981ea2de",
+    "title": "Stone Veil Residence",
+    "creator": "BLANKPAGE Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190912/stone-veil-residence-blankpage-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b31/e010/3184/a500/0113/ae67/newsletter/DSCF0769_copy.jpg?1798430777",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T07:00:00.000Z",
+    "ingested_at": "2026-12-30T15:54:30.425Z"
+  },
+  {
+    "id": "b04090dc-64a6-4642-be92-1d8b0eab829a",
+    "title": "EOS Hotel",
+    "creator": "Not a Number Architects + Yellow Lab + Pavlidou Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190311/eos-hotel-not-a-number-architects-plus-yellow-lab-plus-pavlidou-architects",
+    "image_url": "https://images.adsttc.com/media/images/6b21/4c3c/6815/5500/01df/f456/newsletter/Not_A_Number_EOS_Santorini_-_photo_by_alex_shoots_buildings__10_of_36_.jpg?1797344338",
+    "typology": [
+      "Hotels"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T06:00:00.000Z",
+    "ingested_at": "2026-12-30T15:54:30.425Z"
+  },
+  {
+    "id": "c8094f2a-65cc-45c8-a3b8-39455609bdd4",
+    "title": "Project Residence 1916",
+    "creator": "Minimalist Architecture & Design Studio",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190733/project-residence-1916-minimalist-architecture-and-design-studio",
+    "image_url": "https://images.adsttc.com/media/images/6b2a/8de1/3184/a500/0113/a205/newsletter/01.jpg?1797950981",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T03:00:00.000Z",
+    "ingested_at": "2026-12-30T15:54:30.425Z"
   }
 ]

@@ -16779,5 +16779,67 @@
     "material": [],
     "published_at": "2026-12-29T21:25:20.000Z",
     "ingested_at": "2026-12-30T07:44:59.187Z"
+  },
+  {
+    "id": "1167ed7a-68ea-4990-b32c-4e7162b06c4d",
+    "title": "‘naked in the bath, we are all the same’: yuval zohar on japan’s onsen culture",
+    "creator": "thomai tsimpou",
+    "location": "Dogo Onsen",
+    "country": "Japan",
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/naked-bath-all-same-yuval-zohar-japan-onsen-culture-sauna-channel-film-interview-designboom-700-500x400-22b08q85r310.jpg",
+    "typology": [
+      "architecture",
+      "interviews",
+      "ALTARS AND APPETITES",
+      "architecture in japan",
+      "architecture interviews",
+      "films",
+      "spas and resorts"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T11:15:23.000Z",
+    "ingested_at": "2026-12-30T15:54:31.277Z"
+  },
+  {
+    "id": "5ccdbf01-91cc-4cf4-adba-3217d6de9033",
+    "title": "ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office",
+    "creator": "ROAR",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/readers/roar-white-case-law-office-chicago-interior-design/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/roar-white-case-law-office-chicago-interior-design-designboom700-500x400-22b08q85r613.jpg",
+    "typology": [
+      "architecture",
+      "interiors",
+      "readers",
+      "where people work"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T10:00:00.000Z",
+    "ingested_at": "2026-12-30T15:54:31.283Z"
+  },
+  {
+    "id": "5944199b-5e3d-4944-af6b-65851ad059ca",
+    "title": "beyond buildings, sharjah architecture triennial 2026 frames architecture as a civic practice",
+    "creator": "mariana rodrigues",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "designboom",
+    "source_url": "https://www.designboom.com/architecture/beyond-buildings-sharjah-architecture-triennial-2026-frames-architecture-as-a-civic-practice/",
+    "image_url": "https://www.designboom.com/wp-content/uploads/2026/12/sharjah-architecture-designboom-700-500x400-22b08q85r380.jpg",
+    "typology": [
+      "architecture",
+      "featured",
+      "art and architecture in the united arab emirates"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T08:00:09.000Z",
+    "ingested_at": "2026-12-30T15:54:31.290Z"
   }
 ]
