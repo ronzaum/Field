@@ -48630,5 +48630,39 @@
     "material": [],
     "published_at": "2026-12-30T10:00:00.000Z",
     "ingested_at": "2026-12-30T21:55:10.610Z"
+  },
+  {
+    "id": "769f6375-1021-4d3e-9715-16ad757e2290",
+    "title": "ONTO Álvaro Obregón",
+    "creator": "CRB Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191124/onto-alvaro-obregon-crb-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/6b35/9794/3184/a500/0113/f2bf/newsletter/01.__lvaro_Obreg_n_CRB_Arturo_Arrieta_1.jpg?1798674423",
+    "typology": [
+      "Mixed Use Architecture"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T19:00:00.000Z",
+    "ingested_at": "2026-12-31T02:19:49.580Z"
+  },
+  {
+    "id": "fa36fe07-0dbb-4172-be24-6c042b3e775d",
+    "title": "Prism House",
+    "creator": "PS | Pascali Semerdjian Arquitetos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191026/prism-house-ps-pascali-semerdjian-arquitetos",
+    "image_url": "https://images.adsttc.com/media/images/6b32/9b62/3184/a500/0113/b5d3/newsletter/_DSF3202.jpg?1798478809",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-30T17:00:00.000Z",
+    "ingested_at": "2026-12-31T02:19:49.580Z"
   }
 ]
