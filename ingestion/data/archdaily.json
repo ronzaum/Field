@@ -48715,5 +48715,90 @@
     "material": [],
     "published_at": "2026-12-31T00:00:00.000Z",
     "ingested_at": "2026-12-31T10:26:05.022Z"
+  },
+  {
+    "id": "92c87a7a-9457-427e-b25c-88daf94fdb28",
+    "title": "House Eira do Cruzeiro",
+    "creator": "NOVA",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1036803/eira-do-cruzeiro-nova",
+    "image_url": "https://images.adsttc.com/media/images/6938/0e5e/e123/2a00/01c3/83ca/newsletter/ffebaa24-7e9f-4deb-b896-196d7a94d9f7_rw_3840.jpg?1765281434",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2026-12-31T13:00:00.000Z",
+    "ingested_at": "2026-12-31T18:31:26.233Z"
+  },
+  {
+    "id": "041ce631-2d9b-4176-99e8-0172bd187e42",
+    "title": "Falcon Ledge Residence",
+    "creator": "Alterstudio Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1036575/falcon-ledge-residence-alterstudio-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6931/8853/243c/4d5a/4987/67e1/newsletter/falcon-ledge-residence-alterstudio-architecture_18.jpg?1764853876",
+    "typology": [
+      "Sustainability"
+    ],
+    "material": [],
+    "published_at": "2026-12-31T12:00:00.000Z",
+    "ingested_at": "2026-12-31T18:31:26.233Z"
+  },
+  {
+    "id": "ec4e0151-66b1-4bdd-a93e-ad70a7dcf4ea",
+    "title": "The Reinvention of the DRIEAT Headquarters in Paris",
+    "creator": "AIA Life Designers + Atelier Phileas",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190773/the-reinvention-of-the-drieat-headquarters-in-paris-aia-life-designers-plus-atelier-phileas",
+    "image_url": "https://images.adsttc.com/media/images/6b2b/9f70/3184/a500/0113/a4fd/newsletter/AIA-PHILEAS--bureaux--paris-15--IMP-C-023.jpg?1798021049",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2026-12-31T10:00:00.000Z",
+    "ingested_at": "2026-12-31T18:31:26.234Z"
+  },
+  {
+    "id": "63444a10-b40d-4bd4-95d5-456446e228de",
+    "title": "BUDA pavilion",
+    "creator": "Pezo von Ellrichshausen",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191070/buda-pavilion-pezo-von-ellrichshausen",
+    "image_url": "https://images.adsttc.com/media/images/6b33/c634/3184/a500/0113/ee8c/newsletter/PVE_BUDA_03.jpg?1798555215",
+    "typology": [
+      "Pavilion"
+    ],
+    "material": [],
+    "published_at": "2026-12-31T07:00:00.000Z",
+    "ingested_at": "2026-12-31T18:31:26.234Z"
+  },
+  {
+    "id": "34c5b098-c9ab-458f-8886-b51c210bc8fd",
+    "title": "UNIC Athens Campus Medical Building",
+    "creator": "buerger katsota architects + Michael Cosmas Architecture",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190986/unic-athens-campus-medical-building-buerger-katsota-architects-plus-michael-cosmas-architecture",
+    "image_url": "https://images.adsttc.com/media/images/6b32/704f/70ad/ec54/dd7f/04ae/newsletter/unic-athens-campus-medical-building-buerger-katsota-architects_1.jpg?1798467723",
+    "typology": [
+      "Adaptive reuse"
+    ],
+    "material": [],
+    "published_at": "2026-12-31T06:00:00.000Z",
+    "ingested_at": "2026-12-31T18:31:26.234Z"
   }
 ]
