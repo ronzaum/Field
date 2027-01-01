@@ -48885,5 +48885,73 @@
     "material": [],
     "published_at": "2026-12-31T19:00:00.000Z",
     "ingested_at": "2027-01-01T07:58:25.349Z"
+  },
+  {
+    "id": "ef9ff8a8-dbf7-4a78-92fd-e30d019cdc0d",
+    "title": "Lakeside Gallery Residence",
+    "creator": "Atelier Échelle",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1027961/lakeside-gallery-residence-atelier-echelle",
+    "image_url": "https://images.adsttc.com/media/images/67d3/28ce/5165/5001/7bc8/8ec5/newsletter/lakeside-gallery-residence-atelier-echelle_1.jpg?1741891813",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T10:00:00.000Z",
+    "ingested_at": "2027-01-01T16:32:33.139Z"
+  },
+  {
+    "id": "84d32692-d792-4f91-b8b2-07243768f37a",
+    "title": "Circle Club",
+    "creator": "Studionomad",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190910/circle-club-studionomad",
+    "image_url": "https://images.adsttc.com/media/images/6b31/de01/3184/a500/0113/ae2f/newsletter/Nomad_PickleBall_01.jpg?1798430228",
+    "typology": [
+      "Sports Architecture"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T07:00:00.000Z",
+    "ingested_at": "2027-01-01T16:32:33.139Z"
+  },
+  {
+    "id": "c2332173-f4f8-4b34-9282-ea33f7b1271e",
+    "title": "Nuovo Cam.Polo",
+    "creator": "INOUTarchitettura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190509/nuovo-caolo-inoutarchitettura",
+    "image_url": "https://images.adsttc.com/media/images/6b24/0ef9/3da7/2700/0111/142a/newsletter/SIMONE_BOSSI___2026_-105.jpg?1797525321",
+    "typology": [
+      "Adaptive reuse"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T06:00:00.000Z",
+    "ingested_at": "2027-01-01T16:32:33.139Z"
+  },
+  {
+    "id": "e8459b3d-b032-4a7a-8e72-efd20a0a5ccf",
+    "title": "Dapur Naga Communal Kitchen and Dining Space",
+    "creator": "Bamboo U",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1022886/dapur-naga-communal-kitchen-and-dining-space-bamboo-u",
+    "image_url": "https://images.adsttc.com/media/images/671f/fca1/1aab/c500/014b/721c/newsletter/DAPUR_NAGA_-_23_-_IMG_2195.jpg?1730149560",
+    "typology": [
+      "Hospitality Architecture"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T03:00:00.000Z",
+    "ingested_at": "2027-01-01T16:32:33.140Z"
   }
 ]
