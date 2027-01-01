@@ -48953,5 +48953,56 @@
     "material": [],
     "published_at": "2027-01-01T03:00:00.000Z",
     "ingested_at": "2027-01-01T16:32:33.140Z"
+  },
+  {
+    "id": "cb88047d-808c-4585-a9c3-f564e8b675db",
+    "title": "Sōko Restaurant",
+    "creator": "CAAM Arquitectos",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1028934/soko-restaurant-caam-arquitectos",
+    "image_url": "https://images.adsttc.com/media/images/67f6/896d/080a/9a01/8669/499f/newsletter/soko-caam-arquitectos_1.jpg?1744210328",
+    "typology": [
+      "Restaurant"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T15:00:00.000Z",
+    "ingested_at": "2027-01-01T22:37:14.880Z"
+  },
+  {
+    "id": "13799daf-a4b6-4b39-98e9-0079a83423c7",
+    "title": "House of Verdizela",
+    "creator": "Estúdio AMATAM",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1035903/house-of-verdizela-estudio-amatam",
+    "image_url": "https://images.adsttc.com/media/images/6912/7623/3dc8/e601/7e27/b2a6/newsletter/casa-da-verdizela-estudio-amatam_10.jpg?1762817596",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T13:00:00.000Z",
+    "ingested_at": "2027-01-01T22:37:14.880Z"
+  },
+  {
+    "id": "b2d7f387-c547-45c4-a5e5-8705f08c6544",
+    "title": "NAU House",
+    "creator": "MUKA Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/996175/nau-house-muka-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/63e6/406a/805c/6125/5309/4197/newsletter/casa-nau-muka-arquitectura_2.jpg?1676034194",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T12:00:00.000Z",
+    "ingested_at": "2027-01-01T22:37:14.881Z"
   }
 ]
