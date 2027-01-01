@@ -48834,5 +48834,56 @@
     "material": [],
     "published_at": "2026-12-31T15:00:00.000Z",
     "ingested_at": "2027-01-01T00:08:49.103Z"
+  },
+  {
+    "id": "70811ae0-3ad4-4358-a421-331e46203f2c",
+    "title": "Bibury Building",
+    "creator": "Cho and Partners",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190942/bibury-building-cho-and-partners",
+    "image_url": "https://images.adsttc.com/media/images/6b32/3579/3184/a500/0113/aff4/newsletter/02_Bibury_Front_Day_ChoAndPartners_DahaePark.jpg?1798452669",
+    "typology": [
+      "Mixed Use Architecture"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T02:00:00.000Z",
+    "ingested_at": "2027-01-01T07:58:25.348Z"
+  },
+  {
+    "id": "b756b350-babe-4a1f-b69a-33421365cc6b",
+    "title": "Gaochuang WORLD Industrial Park",
+    "creator": "gad",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191091/gaochuang-world-industrial-park-gad",
+    "image_url": "https://images.adsttc.com/media/images/6b34/a284/70ad/ec54/dd7f/0a22/newsletter/gaochuang-world-industrial-park-gad_33.jpg?1798611593",
+    "typology": [
+      "Industrial Architecture"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T00:00:00.000Z",
+    "ingested_at": "2027-01-01T07:58:25.349Z"
+  },
+  {
+    "id": "e15eef36-3827-4009-ae77-003b2028cefb",
+    "title": "CV House",
+    "creator": "WINTERI Arquitectura",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191133/cv-house-winteri-arquitectura",
+    "image_url": "https://images.adsttc.com/media/images/6b35/ad7f/70ad/ec54/dd7f/0d1d/newsletter/casa-cv-winteri-arquitectura_8.jpg?1798679949",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2026-12-31T19:00:00.000Z",
+    "ingested_at": "2027-01-01T07:58:25.349Z"
   }
 ]
