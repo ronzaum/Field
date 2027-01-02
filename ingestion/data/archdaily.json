@@ -49004,5 +49004,22 @@
     "material": [],
     "published_at": "2027-01-01T12:00:00.000Z",
     "ingested_at": "2027-01-01T22:37:14.881Z"
+  },
+  {
+    "id": "083c5b12-a22b-4e6c-a6e4-9478c42a22f4",
+    "title": "Planalto House",
+    "creator": "Grupo CRBN",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1191146/planalto-house-grupo-crbn",
+    "image_url": "https://images.adsttc.com/media/images/6b35/a947/3184/a500/0113/f35d/newsletter/BS-Casa_Pinguinos_II-CRBN-140.jpg?1798678993",
+    "typology": [
+      "Houses"
+    ],
+    "material": [],
+    "published_at": "2027-01-01T19:00:00.000Z",
+    "ingested_at": "2027-01-02T03:12:43.085Z"
   }
 ]
