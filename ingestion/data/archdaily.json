@@ -49021,5 +49021,56 @@
     "material": [],
     "published_at": "2027-01-01T19:00:00.000Z",
     "ingested_at": "2027-01-02T03:12:43.085Z"
+  },
+  {
+    "id": "a4b36b93-795b-4150-98b0-3f9c2b64d95d",
+    "title": "The Packer Collegiate Institute Garden House School",
+    "creator": "WXY Architecture + Urban Design",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1037211/the-packer-collegiate-institute-garden-house-school-wxy-architecture-plus-urban-design",
+    "image_url": "https://images.adsttc.com/media/images/6944/0129/9d4e/bd00/013b/bb34/newsletter/Copy_of_Packer_Collegiate_Garden_House_WXY_Albert_Vecerka-Esto-1.jpg?1766064480",
+    "typology": [
+      "Educational Architecture"
+    ],
+    "material": [],
+    "published_at": "2027-01-02T11:00:00.000Z",
+    "ingested_at": "2027-01-02T18:02:34.851Z"
+  },
+  {
+    "id": "f5ee1b01-8f8b-4096-b13d-94317899c21a",
+    "title": "The Avber House",
+    "creator": "OFIS Architects",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1037584/the-avber-house-ofis-architects",
+    "image_url": "https://images.adsttc.com/media/images/695e/c323/dcd0/8154/e31f/86e6/newsletter/the-avber-house-ofis-architects_4.jpg?1767818035",
+    "typology": [
+      "Renovation"
+    ],
+    "material": [],
+    "published_at": "2027-01-02T10:00:00.000Z",
+    "ingested_at": "2027-01-02T18:02:34.851Z"
+  },
+  {
+    "id": "59839c31-d130-4edf-b5c9-51ac0b161ba0",
+    "title": "MONDO",
+    "creator": "Agence d’Architecture Bechu & Associés",
+    "location": null,
+    "country": null,
+    "year": null,
+    "source": "archdaily",
+    "source_url": "https://www.archdaily.com/1190296/mondo-agence-darchitecture-bechu-and-associes",
+    "image_url": "https://images.adsttc.com/media/images/6b21/1c77/6815/5500/01df/f367/newsletter/Bechu___Associes_-_MONDO_-__Nicolas_Grosmond___2_.jpg?1797332142",
+    "typology": [
+      "Refurbishment"
+    ],
+    "material": [],
+    "published_at": "2027-01-02T06:00:00.000Z",
+    "ingested_at": "2027-01-02T18:02:34.851Z"
   }
 ]
